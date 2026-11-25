@@ -1,0 +1,130 @@
+{
+ "task_id": "research-compliance-review",
+ "skill_name": "research-compliance-review",
+ "title": "学术规范与合规检查 (academic integrity and compliance check)",
+ "title_cn": "学术规范与合规检查",
+ "scope": "Academic integrity, citation norms, privacy, copyright, ethics and submission requirements.",
+ "scan_focus": "declarations, privacy, citations, structure",
+ "facets": [
+  {
+   "id": "IN",
+   "name": "Academic integrity",
+   "definition": "Declarations and authorship.",
+   "checks": [
+    {
+     "id": "IN1",
+     "text": "Competing interests statement present and specific"
+    },
+    {
+     "id": "IN2",
+     "text": "Funding statement present and consistent with acknowledgements/role of funder"
+    },
+    {
+     "id": "IN3",
+     "text": "Author contributions / authorship statement"
+    },
+    {
+     "id": "IN4",
+     "text": "Duplicate publication or data/text/image reuse signals visible in the material"
+    }
+   ]
+  },
+  {
+   "id": "CN",
+   "name": "Citation norms",
+   "definition": "References real, resolvable, consistently formatted.",
+   "checks": [
+    {
+     "id": "CN1",
+     "text": "In-text citations and reference list correspond"
+    },
+    {
+     "id": "CN2",
+     "text": "Reference metadata complete and format consistent"
+    },
+    {
+     "id": "CN3",
+     "text": "Statements attributed to the right source (no misattribution / secondary citing)"
+    }
+   ]
+  },
+  {
+   "id": "PD",
+   "name": "Privacy and data",
+   "definition": "Personal data and data access.",
+   "checks": [
+    {
+     "id": "PD1",
+     "text": "No identifiable personal information (names, initials, exact dates, IDs, locations, faces)"
+    },
+    {
+     "id": "PD2",
+     "text": "Data availability statement and stated access restrictions"
+    },
+    {
+     "id": "PD3",
+     "text": "Use of restricted / unpublished / third-party data is authorised"
+    }
+   ]
+  },
+  {
+   "id": "CP",
+   "name": "Copyright and licences",
+   "definition": "Third-party material.",
+   "checks": [
+    {
+     "id": "CP1",
+     "text": "Reproduced/adapted figures, tables or images credited with permission/licence"
+    },
+    {
+     "id": "CP2",
+     "text": "Software, code and datasets cited with version/licence"
+    }
+   ]
+  },
+  {
+   "id": "ET",
+   "name": "Research ethics",
+   "definition": "Human/animal research oversight.",
+   "checks": [
+    {
+     "id": "ET1",
+     "text": "Ethics approval with committee name and approval number (if humans/animals)"
+    },
+    {
+     "id": "ET2",
+     "text": "Informed consent (or a justified waiver), including guardians for minors"
+    },
+    {
+     "id": "ET3",
+     "text": "Trial registration for clinical trials"
+    },
+    {
+     "id": "ET4",
+     "text": "Risk/benefit and vulnerable-group statements consistent with the actual design"
+    }
+   ]
+  },
+  {
+   "id": "SB",
+   "name": "Submission requirements",
+   "definition": "Target-journal and reporting guidelines.",
+   "checks": [
+    {
+     "id": "SB1",
+     "text": "Target journal/conference guideline items mapped to the manuscript (not_applicable if none supplied)"
+    },
+    {
+     "id": "SB2",
+     "text": "Reporting guideline for the design followed or cited (CONSORT/STROBE/PRISMA/ARRIVE/...)"
+    }
+   ]
+  }
+ ],
+ "boundaries": [
+  "Judged only from the supplied material; cited papers that were not supplied are not read, so citation-support judgements about them rely on the reference entry and the citing sentence and are marked needs_review.",
+  "Figures are images the model cannot view; figure content is judged from captions and text only.",
+  "Retraction/correction status and journal policies are not looked up online; only what the material states is used.",
+  "Out of scope: language polishing, translation, plagiarism/similarity checking, typesetting, re-analysis of raw data."
+ ]
+}

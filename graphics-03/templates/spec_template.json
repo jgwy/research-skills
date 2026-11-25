@@ -1,0 +1,76 @@
+{
+ "figure_id": "figure",
+ "title": "<figure title from the workorder>",
+ "subtitle": "<source / figure number>",
+ "species": "human",
+ "compartments": [
+  {
+   "id": "extracellular",
+   "label": "Extracellular space"
+  },
+  {
+   "id": "membrane",
+   "label": "Plasma membrane",
+   "kind": "membrane"
+  },
+  {
+   "id": "cytoplasm",
+   "label": "Cytoplasm"
+  },
+  {
+   "id": "nucleus",
+   "label": "Nucleus",
+   "kind": "nucleus"
+  }
+ ],
+ "entities": [
+  {
+   "id": "A",
+   "label": "A",
+   "type": "protein",
+   "compartment": "cytoplasm",
+   "aliases": [],
+   "source": {
+    "file": "<input-relative path>",
+    "locator": "<page/section/line>",
+    "quote": "<verbatim clause>"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "from": "A",
+   "to": "B",
+   "type": "activation",
+   "evidence": "direct",
+   "source": {
+    "file": "<path>",
+    "locator": "<locator>",
+    "quote": "<verbatim clause>"
+   }
+  }
+ ],
+ "data_encoding": {},
+ "requirements": {
+  "required_entities": [],
+  "required_edges": []
+ },
+ "export": {
+  "formats": [
+   "svg",
+   "png",
+   "pdf"
+  ],
+  "dpi": 300,
+  "width_mm": 180
+ },
+ "style": {
+  "flow": "vertical",
+  "font_size": 13
+ },
+ "decisions": [],
+ "notes": [],
+ "exceptions": [],
+ "uncertainty": []
+}

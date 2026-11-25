@@ -1,0 +1,29 @@
+{
+  "case_id": "EXAMPLE-SYNTH-01",
+  "paragraphs": [
+    {
+      "paragraph_id": "EX-01",
+      "type": "paragraph",
+      "section": "Abstract",
+      "text": "An invented study: catalyst B gave a yield of 91% at 80 °C. Catalyst B may remain stable for longer runs."
+    },
+    {
+      "paragraph_id": "EX-02",
+      "type": "paragraph",
+      "section": "Methods",
+      "text": "All reactions used 2 mol% catalyst and were run in triplicate (n = 3) for 4 h."
+    },
+    {
+      "paragraph_id": "EX-03",
+      "type": "table",
+      "section": "Results",
+      "text": "Table 1. Yield (%) by temperature.\n| Catalyst | 60 °C | 80 °C |\n| A | 55±3 | 72±4 |\n| B | 70±2 | 89±2† |\n† three batches; ± is the range."
+    },
+    {
+      "paragraph_id": "EX-04",
+      "type": "paragraph",
+      "section": "Discussion",
+      "text": "The stability of catalyst B beyond 4 h was not tested; it might degrade in longer runs."
+    }
+  ]
+}

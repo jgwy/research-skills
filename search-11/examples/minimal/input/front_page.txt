@@ -1,0 +1,10 @@
+(12) United States Patent    Example
+(10) Patent No.: US 1,234,567 B2
+(45) Date of Patent: Jun. 12, 2001
+(54) PLACEHOLDER WIDGET
+(21) Appl. No.: 09/000,001
+(22) Filed: Oct. 20, 1998
+(57) ABSTRACT A placeholder widget used only to illustrate the skill.
+What is claimed is:
+1. A widget comprising a frame and a lever.
+2. The widget of claim 1, further comprising a spring.

@@ -1,0 +1,36 @@
+{
+ "claims": [
+  {
+   "claim_id": "T1",
+   "text": "Supplement Z significantly improved grip strength over placebo after 12 weeks."
+  },
+  {
+   "claim_id": "T2",
+   "text": "Supplement Z improved grip strength by 2.1 kg more than placebo."
+  },
+  {
+   "claim_id": "T3",
+   "text": "Supplement Z significantly improved walking speed."
+  },
+  {
+   "claim_id": "T4",
+   "text": "Supplement Z prevents muscle loss in older adults."
+  },
+  {
+   "claim_id": "T5",
+   "text": "Supplement Z improves grip strength in adults with diabetes."
+  },
+  {
+   "claim_id": "T6",
+   "text": "The trial showed that supplement Z reduces falls."
+  },
+  {
+   "claim_id": "T7",
+   "text": "Supplement Z improves grip strength in older adults."
+  },
+  {
+   "claim_id": "T8",
+   "text": "Z improved grip strength in a 12-week trial of 120 adults and reduced adverse events compared with placebo."
+  }
+ ]
+}

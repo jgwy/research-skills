@@ -1,0 +1,20 @@
+{
+  "case_id": "EXAMPLE-SYNTHETIC",
+  "task_instruction": "Synthetic example: verify the claims in claims-to-verify.json against material.json.",
+  "output_contract": {
+    "case_id": "keep",
+    "status": "answered|partial|insufficient_evidence|input_error",
+    "result": "main result",
+    "claims": "kind, evidence, source_id, location",
+    "uncertainties": "not reported, conflicts, review items"
+  },
+  "source": {
+    "paper_id": "SYN-A",
+    "title": "Synthetic note on reminder R (invented for this example)",
+    "doi": null
+  },
+  "supplied_files": [
+    "material.json",
+    "claims-to-verify.json"
+  ]
+}

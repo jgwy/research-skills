@@ -1,0 +1,17 @@
+{
+ "about": "Style presets used by figkit.py. Values are the publisher's artwork guidance as commonly stated (single/double column width, minimum font size, line weight); verify against the current author guide of the target journal and override any value in spec.style. Sources: Nature 'Final artwork guidelines' (89/183 mm, 5-7 pt sans-serif), Cell Press 'Figure guidelines' (85/174 mm, 6-8 pt Arial), Science (55/120/183 mm, Helvetica), PLOS ONE (TIFF/EPS 300-600 dpi, Arial/Times 8-12 pt), ACS (3.25/7 in, Helvetica/Arial 4.5 pt minimum). Status: compiled from memory of those guides, version not pinned.",
+ "presets": {
+  "generic":  {"font_family": ["Arial", "Liberation Sans", "Helvetica", "DejaVu Sans"], "font_size_pt": 8, "panel_label_size_pt": 9, "line_width_pt": 0.75, "marker_size": 3.5, "width_mm": 120, "height_mm": 80, "max_width_mm": 183, "dpi": 600},
+  "nature":   {"font_family": ["Arial", "Liberation Sans", "Helvetica", "DejaVu Sans"], "font_size_pt": 7, "panel_label_size_pt": 8, "line_width_pt": 0.5, "marker_size": 3, "width_mm": 89, "height_mm": 65, "max_width_mm": 183, "dpi": 600, "column_widths_mm": [89, 120, 183]},
+  "cell":     {"font_family": ["Arial", "Liberation Sans", "DejaVu Sans"], "font_size_pt": 7, "panel_label_size_pt": 9, "line_width_pt": 0.5, "marker_size": 3, "width_mm": 85, "height_mm": 65, "max_width_mm": 174, "dpi": 600, "column_widths_mm": [85, 114, 174]},
+  "science":  {"font_family": ["Helvetica", "Arial", "Liberation Sans", "DejaVu Sans"], "font_size_pt": 7, "panel_label_size_pt": 9, "line_width_pt": 0.5, "marker_size": 3, "width_mm": 55, "height_mm": 50, "max_width_mm": 183, "dpi": 600, "column_widths_mm": [55, 120, 183]},
+  "plos":     {"font_family": ["Arial", "Liberation Sans", "DejaVu Sans"], "font_size_pt": 8, "panel_label_size_pt": 10, "line_width_pt": 0.75, "marker_size": 3.5, "width_mm": 132, "height_mm": 90, "max_width_mm": 190, "dpi": 600},
+  "acs":      {"font_family": ["Helvetica", "Arial", "Liberation Sans", "DejaVu Sans"], "font_size_pt": 7, "panel_label_size_pt": 8, "line_width_pt": 0.6, "marker_size": 3, "width_mm": 82.5, "height_mm": 60, "max_width_mm": 178, "dpi": 600},
+  "slide":    {"font_family": ["Arial", "Liberation Sans", "Noto Sans CJK SC", "DejaVu Sans"], "font_size_pt": 14, "panel_label_size_pt": 16, "line_width_pt": 1.5, "marker_size": 6, "width_mm": 254, "height_mm": 143, "max_width_mm": 338, "dpi": 200},
+  "chinese":  {"font_family": ["Noto Sans CJK SC", "Source Han Sans SC", "SimHei", "Arial", "DejaVu Sans"], "font_size_pt": 8, "panel_label_size_pt": 9, "line_width_pt": 0.75, "marker_size": 3.5, "width_mm": 120, "height_mm": 80, "max_width_mm": 183, "dpi": 600}
+ },
+ "palettes": {
+  "okabe_ito": ["#0072B2", "#E69F00", "#009E73", "#D55E00", "#CC79A7", "#56B4E9", "#F0E442", "#000000"],
+  "grey_scale": ["#000000", "#555555", "#999999", "#CCCCCC"]
+ }
+}

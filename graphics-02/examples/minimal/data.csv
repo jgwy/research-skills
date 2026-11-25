@@ -1,0 +1,7 @@
+treatment,replicate,signal_au
+Control,1,1.02
+Control,2,0.95
+Control,3,1.05
+Drug X,1,2.31
+Drug X,2,2.08
+Drug X,3,2.47

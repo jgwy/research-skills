@@ -1,0 +1,9 @@
+{
+ "case_id": "EX1",
+ "topic_title": "学位论文与长文档写作 (synthetic example)",
+ "source": {"paper_id": "EX1-PAPER", "title": "Synthetic example: curing temperature and tensile strength of a model epoxy (invented data)"},
+ "task_instruction": "Synthetic example. Add one source-grounded editorial annotation at each target; keep all original blocks unchanged.",
+ "output_contract": {"case_id": "keep", "deliverable": "editable manuscript", "preserved_facts": "unchanged facts", "evidence_map": "claim -> source", "change_log": "changes, reasons, confirmations"},
+ "organizer_edit_workorder": {"id": "EX1-WORKORDER", "project_mode": "complete_source_chapters", "target_ids": ["EX1-P003", "EX1-P007"],
+  "task": "Add one substantive source-grounded editorial annotation at each target."}
+}

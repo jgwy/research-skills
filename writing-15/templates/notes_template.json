@@ -1,0 +1,26 @@
+{
+ "summary": "<2-3 sentences: what was revised, at which targets, how verified>",
+ "summary_zh": "<one Chinese sentence with the same content>",
+ "terminology": [
+  {"term": "<term or abbreviation>", "definition": "<as defined in the source>", "defined_in": "<block id>", "used_in": ["<ids>"], "consistent": true, "note": "<variants or different meanings, if any>"}
+ ],
+ "scientific_conditions": [
+  {"condition": "<sample, duration, material, method, standard or statistic that bounds a target claim>", "blocks": ["<ids>"], "quote": "<verbatim>"}
+ ],
+ "consistency": [
+  {"check": "<what you compared>", "blocks": ["<ids>"], "finding": "<consistent / differs: how>", "action": "<annotated / flagged / none>"}
+ ],
+ "source_conflicts": [
+  {"blocks": ["<ids>"], "description": "<two statements that disagree; both left unchanged>"}
+ ],
+ "manual_confirmations": [
+  {"item": "<what a human must confirm>", "why": "<why the material cannot settle it>", "blocks": ["<ids>"]}
+ ],
+ "unresolved": ["<open issue>"],
+ "uncertainty": ["<statement of uncertainty>"],
+ "material_gaps": ["<information the material does not report>"],
+ "limits": ["<limits of this run>"],
+ "evidence": [
+  {"claim": "<a key claim in an annotation or note>", "quote": "<verbatim>", "source_location": "<block id>"}
+ ]
+}

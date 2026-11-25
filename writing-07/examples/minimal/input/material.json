@@ -1,0 +1,44 @@
+{
+ "material_version": "synthetic-example",
+ "case_id": "EX",
+ "paragraphs": [
+  {
+   "paragraph_id": "EX-P001",
+   "section": "Abstract",
+   "text": "We tested a toy rain-gauge filter on 12 synthetic storms. The filter reduced the mean absolute error from 4.0 mm to 2.5 mm."
+  },
+  {
+   "paragraph_id": "EX-P002",
+   "section": "Introduction",
+   "text": "Threshold filters remove spikes but miss slow drifts [1]. Median filters handle drifts but blur short storms [2,3]."
+  },
+  {
+   "paragraph_id": "EX-P003",
+   "section": "Introduction",
+   "text": "Learning-based filters need labelled storms, which small networks rarely have [4]."
+  },
+  {
+   "paragraph_id": "EX-P004",
+   "section": "Results",
+   "text": "Table 1. Mean absolute error (mm) on 12 synthetic storms: raw 4.0; median filter 3.1; toy filter 2.5."
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "EX-R01",
+   "text": "1 Alpha A, Beta B. A threshold filter for gauges. Toy Journal. 2001;1:1-2."
+  },
+  {
+   "ref_id": "EX-R02",
+   "text": "2 Gamma C. Median filtering of gauge data. Toy Journal. 2005;2:3-4."
+  },
+  {
+   "ref_id": "EX-R03",
+   "text": "3 Delta D, Eps E. Drift in gauges. Toy Letters. 2010;3:5-6."
+  },
+  {
+   "ref_id": "EX-R04",
+   "text": "4 Zeta Z. Learning to clean gauges. Toy Review. 2020;4:7-8."
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "case_id": "EXAMPLE-NOT-A-TEST-CASE",
+ "task_instruction": "SYNTHETIC EXAMPLE (fictitious works). Convert the manuscript to GB/T 7714-2015 numeric citations, delete the paragraph that cites the review, merge duplicate library records, fill the [CITATION NEEDED] placeholder from the library, and list items needing confirmation.",
+ "output_contract": {"case_id": "keep verbatim", "deliverable": "revised manuscript + reference list", "evidence_map": "citation -> record map", "change_log": "edits and open items"},
+ "source": {"title": "Synthetic example", "doi": null}
+}

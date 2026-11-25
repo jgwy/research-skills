@@ -1,0 +1,77 @@
+[
+ {
+  "field_id": "E1",
+  "status": "reported",
+  "value": "2 mol%",
+  "unit": "mol%",
+  "statement_type": "method_parameter",
+  "condition": "all reactions",
+  "evidence": [
+   {
+    "id": "EX-02",
+    "quote": "All reactions used 2 mol% catalyst"
+   }
+  ]
+ },
+ {
+  "field_id": "E2",
+  "status": "source_conflict",
+  "value": "abstract: 91%; Table 1: 89±2†",
+  "unit": "%",
+  "statistic": "mean ± range over three batches (footnote †)",
+  "condition": "catalyst B, 80 °C, 4 h",
+  "comparator": "catalyst A at 80 °C (72±4)",
+  "statement_type": "measured_result",
+  "reason": "abstract and Table 1 disagree",
+  "evidence": [
+   {
+    "id": "EX-01",
+    "quote": "catalyst B gave a yield of 91% at 80 °C",
+    "value": "91%"
+   },
+   {
+    "id": "EX-03",
+    "quote": "B | 70±2 | 89±2†",
+    "value": "89±2†",
+    "where": "Table 1 row B, column 80 °C"
+   }
+  ]
+ },
+ {
+  "field_id": "E3",
+  "status": "reported",
+  "value": "n = 3",
+  "unit": "replicates",
+  "statement_type": "method_parameter",
+  "evidence": [
+   {
+    "id": "EX-02",
+    "quote": "run in triplicate (n = 3)"
+   }
+  ]
+ },
+ {
+  "field_id": "E4",
+  "status": "not_reported",
+  "reason": "no turnover frequency or TOF stated in any unit",
+  "searched": [
+   "turnover",
+   "TOF",
+   "h-1|h\\^-1|s-1"
+  ]
+ },
+ {
+  "field_id": "E5",
+  "status": "reported",
+  "value": "not tested beyond 4 h; might degrade in longer runs",
+  "statement_type": "speculation",
+  "evidence": [
+   {
+    "id": "EX-04",
+    "quote": "The stability of catalyst B beyond 4 h was not tested; it might degrade in longer runs."
+   }
+  ],
+  "note": "abstract wording 'may remain stable' is also hedged",
+  "cross_check": "agrees: abstract also hedged ('may remain stable', EX-01)"
+ }
+]

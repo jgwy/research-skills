@@ -1,0 +1,40 @@
+{
+ "_note": "EXAMPLE ONLY - invented field names; write your own rules from the case dictionary",
+ "name": "cleaned",
+ "input": "/input/table.csv",
+ "sentinels": [
+  -999
+ ],
+ "missing_tokens": [
+  "pending"
+ ],
+ "columns": {
+  "sample_id": {
+   "type": "id",
+   "why": "dictionary: key"
+  },
+  "unit": {
+   "type": "keep"
+  },
+  "value": {
+   "type": "number",
+   "unit_column": "unit",
+   "unit_map": {
+    "kPa": 1,
+    "hPa": 0.1
+   },
+   "unit_to": "kPa",
+   "valid_min": 0,
+   "why": "dictionary: target unit kPa; QC: non-negative"
+  }
+ },
+ "dedup": {
+  "key": [
+   "sample_id"
+  ],
+  "keep": "first"
+ },
+ "outliers": {
+  "method": "none"
+ }
+}

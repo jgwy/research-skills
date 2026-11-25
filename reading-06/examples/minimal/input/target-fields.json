@@ -1,0 +1,29 @@
+{
+  "fields": [
+    {
+      "field_id": "E1",
+      "name": "catalyst_loading",
+      "description": "Catalyst loading used in the main runs"
+    },
+    {
+      "field_id": "E2",
+      "name": "yield_at_80C",
+      "description": "Product yield at 80 \u00b0C with catalyst B, with its spread as reported"
+    },
+    {
+      "field_id": "E3",
+      "name": "number_of_replicates",
+      "description": "Number of independent replicates"
+    },
+    {
+      "field_id": "E4",
+      "name": "turnover_frequency",
+      "description": "Turnover frequency of catalyst B"
+    },
+    {
+      "field_id": "E5",
+      "name": "stability_claim",
+      "description": "Authors' statement on long-term catalyst stability and how firmly it is stated"
+    }
+  ]
+}

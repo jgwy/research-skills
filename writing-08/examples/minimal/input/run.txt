@@ -1,0 +1,3 @@
+# SYNTHETIC session sheet
+[batch 1] rig=cube-rig bath=A paddle_rpm=47 salt_percent=18 bath_c=11 status=done
+[batch 2] rig=cube-rig bath=B paddle_rpm=47 salt_percent=18 bath_c=11 status=done

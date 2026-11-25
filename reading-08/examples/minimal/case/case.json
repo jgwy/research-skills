@@ -1,0 +1,6 @@
+{
+ "case_id": "EX01",
+ "task_instruction": "SYNTHETIC EXAMPLE. Convert the formula in artifacts/source-formulas.json to LaTeX, give a variable table with definitions, units and source paragraphs, state assumptions, and re-compute the reported deflection.",
+ "output_contract": {"case_id": "keep", "status": "answered|partial|insufficient_evidence|input_error", "result": "main result",
+                     "claims": "kind, evidence, source_id, location", "uncertainties": "not reported / undeterminable / conflicts"}
+}

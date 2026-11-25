@@ -1,0 +1,29 @@
+{
+ "case_id": "TRAPSET-SYNTHETIC",
+ "task_instruction": "Synthetic benchmark (invented source): verify every claim in claims-to-verify.json.",
+ "output_contract": {
+  "case_id": "keep",
+  "status": "answered|partial|insufficient_evidence|input_error",
+  "result": "main result",
+  "claims": "kind, evidence, source_id, location",
+  "uncertainties": "not reported, conflicts, review items"
+ },
+ "sources": [
+  {
+   "paper_id": "SYN-B",
+   "file": "material.json",
+   "title": "Invented trial of supplement Z (synthetic, for benchmarking only)"
+  },
+  {
+   "paper_id": "SYN-C",
+   "file": "second_source.json",
+   "title": "Invented replication of supplement Z (synthetic)",
+   "availability": "abstract only"
+  }
+ ],
+ "supplied_files": [
+  "material.json",
+  "second_source.json",
+  "claims-to-verify.json"
+ ]
+}

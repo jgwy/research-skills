@@ -1,0 +1,20 @@
+{
+ "brief": {
+  "length": {
+   "min": 200,
+   "max": 400,
+   "unit": "han_chars"
+  },
+  "length_assumption": "instruction says 'about 300'; read as 200-400 for a short note"
+ },
+ "conflicts": [],
+ "human_checks": [
+  "confirm the wording 少掉六成 for 62%",
+  "confirm the title is acceptable to the authors"
+ ],
+ "material_gaps": [
+  "no field-exposure data",
+  "no cost data"
+ ],
+ "edits": []
+}

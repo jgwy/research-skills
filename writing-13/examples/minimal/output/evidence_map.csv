@@ -1,0 +1,39 @@
+﻿section,paragraph,claim,kind,status,statement,source_file,page,source_block,quote,verification
+立项依据,BG1,C4,cited,原文引用的他人文献,原文引用文献[3]指出，坡地表层持水受入渗能力而非蒸发限制。,material.json,0,EX-P004,"infiltration capacity, not evaporation, limits topsoil water retention",exact-hint
+立项依据,BG1,C1,published,已发表结果（归原作者）,原作者报道，5 t/ha秸秆覆盖使旱期表层土壤含水量较裸地小区提高12%（每组n = 5）。,material.json,0,EX-P001,topsoil moisture during dry spells increased by 12% relative to bare plots (n = 5 per group),exact-hint
+立项依据,BG1,C2,published,已发表结果（归原作者）,原作者观察到坡地小区仍以地表径流为主要失水途径，覆盖未改变该途径。,material.json,0,EX-P002,the mulch did not change this loss pathway,exact-hint
+立项依据,BG2,C3,published,已发表结果（归原作者）,原文未测试5 t/ha以外的覆盖量，也未做多年观测。,material.json,0,EX-P003,"We did not test mulch rates other than 5 t/ha, nor multi-year effects",exact-hint
+立项依据,BG2,X1,plan-ref,材料缺口,,,,plan blocks,,n/a
+立项依据,BG2,H1,plan-ref,人工确认项,,,,plan blocks,,n/a
+科学问题,SQ1,C2,published,已发表结果（归原作者）,原作者观察到坡地小区仍以地表径流为主要失水途径，覆盖未改变该途径。,material.json,0,EX-P002,the mulch did not change this loss pathway,exact-hint
+科学问题,SQ1,C4,cited,原文引用的他人文献,原文引用文献[3]指出，坡地表层持水受入渗能力而非蒸发限制。,material.json,0,EX-P004,"infiltration capacity, not evaporation, limits topsoil water retention",exact-hint
+科学问题,SQ1,X1,plan-ref,材料缺口,,,,plan blocks,,n/a
+科学问题,SQ1,G1,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+科学问题,SQ1,G2,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+研究目标,GO1,G1,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+研究目标,GO1,K1,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+研究目标,GO1,G2,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+研究目标,GO1,K2,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+研究内容,RC1,WP1,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+研究内容,RC1,G1,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+研究内容,RC1,C1,published,已发表结果（归原作者）,原作者报道，5 t/ha秸秆覆盖使旱期表层土壤含水量较裸地小区提高12%（每组n = 5）。,material.json,0,EX-P001,topsoil moisture during dry spells increased by 12% relative to bare plots (n = 5 per group),exact-hint
+研究内容,RC1,WP2,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+研究内容,RC1,G2,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+创新点,IN1,C3,published,已发表结果（归原作者）,原文未测试5 t/ha以外的覆盖量，也未做多年观测。,material.json,0,EX-P003,"We did not test mulch rates other than 5 t/ha, nor multi-year effects",exact-hint
+创新点,IN1,C2,published,已发表结果（归原作者）,原作者观察到坡地小区仍以地表径流为主要失水途径，覆盖未改变该途径。,material.json,0,EX-P002,the mulch did not change this loss pathway,exact-hint
+创新点,IN1,G2,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+创新点,IN1,R2,plan-ref,风险,,,,plan blocks,,n/a
+创新点,IN1,C1,published,已发表结果（归原作者）,原作者报道，5 t/ha秸秆覆盖使旱期表层土壤含水量较裸地小区提高12%（每组n = 5）。,material.json,0,EX-P001,topsoil moisture during dry spells increased by 12% relative to bare plots (n = 5 per group),exact-hint
+技术路线,TR1,G1,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+技术路线,TR1,WP1,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+技术路线,TR1,M1,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+技术路线,TR1,C1,published,已发表结果（归原作者）,原作者报道，5 t/ha秸秆覆盖使旱期表层土壤含水量较裸地小区提高12%（每组n = 5）。,material.json,0,EX-P001,topsoil moisture during dry spells increased by 12% relative to bare plots (n = 5 per group),exact-hint
+技术路线,TR1,G2,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+技术路线,TR1,WP2,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+技术路线,TR1,M2,plan-ref,拟开展/计划要素,,,,plan blocks,,n/a
+技术路线,TR1,R1,plan-ref,风险,,,,plan blocks,,n/a
+技术路线,TR1,R3,plan-ref,风险,,,,plan blocks,,n/a
+研究基础与可行性,FD1,C1,published,已发表结果（归原作者）,原作者报道，5 t/ha秸秆覆盖使旱期表层土壤含水量较裸地小区提高12%（每组n = 5）。,material.json,0,EX-P001,topsoil moisture during dry spells increased by 12% relative to bare plots (n = 5 per group),exact-hint
+研究基础与可行性,FD1,C2,published,已发表结果（归原作者）,原作者观察到坡地小区仍以地表径流为主要失水途径，覆盖未改变该途径。,material.json,0,EX-P002,the mulch did not change this loss pathway,exact-hint
+研究基础与可行性,FD1,H1,plan-ref,人工确认项,,,,plan blocks,,n/a
+研究基础与可行性,FD1,H2,plan-ref,人工确认项,,,,plan blocks,,n/a

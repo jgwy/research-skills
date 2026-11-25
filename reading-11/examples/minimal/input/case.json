@@ -1,0 +1,7 @@
+{
+ "case_id": "EX01",
+ "topic_title": "Reading benchmark (SYNTHETIC EXAMPLE, not a formal case)",
+ "task_instruction": "Draft a four-item source-conditioned benchmark from material.json: task, input material, reference answer, 0/1/2 rule, evidence location, difficulty, data license. (1) numeric extraction from EX01-P003; (2) method condition from EX01-P002; (3) claim check on EX01-P004; (4) not reported: long-term stability beyond 30 days.",
+ "output_contract": {"case_id": "keep", "status": "answered|partial|insufficient_evidence|input_error", "result": "main result", "claims": "kind, evidence, source_id, location", "uncertainties": "not reported, undeterminable, conflicts"},
+ "source": {"title": "A synthetic note on a toy catalyst", "license": "CC0 (synthetic text written for this example)"}
+}

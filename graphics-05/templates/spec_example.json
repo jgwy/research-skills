@@ -1,0 +1,41 @@
+{
+ "_comment": "EXAMPLE ONLY: an invented study (catalyst 'Q-7' and all values are made up) showing the spec shape. Never reuse its content; every real value must come from /input.",
+ "title": "Single-atom Q-7 sites double photocatalytic hydrogen evolution",
+ "subtitle": "Invented example: carbon nitride sheets with dispersed Q-7 atoms, visible light, n = 3 batches",
+ "canvas": {"width_mm": 180, "height_mm": 90, "dpi": 300},
+ "groups": {
+  "plain": {"label": "Plain sheets", "source": "data/rates.csv row 1"},
+  "q7": {"label": "Q-7 sites", "source": "data/rates.csv row 2"}
+ },
+ "panels": [
+  {"role": "question", "heading": "Problem", "text": "Charge carriers recombine before reaching surface sites.",
+   "source": "paper.pdf p1 Introduction para 2",
+   "entities": [{"id": "sheet", "label": "Carbon nitride sheet", "kind": "material", "group": "plain", "source": "paper.pdf p1"}]},
+  {"role": "method", "heading": "Approach", "text": "Anchor isolated Q-7 atoms on the sheets.",
+   "entities": [{"id": "light", "label": "Visible light", "kind": "generic", "source": "paper.pdf p2 Methods"},
+                {"id": "site", "label": "Q-7 single-atom site", "kind": "catalyst", "group": "q7", "note": "0.4 wt%", "source": "paper.pdf p8 Table 5"},
+                {"id": "h2", "label": "H2 gas", "kind": "molecule", "source": "paper.pdf p3"}],
+   "relations": [{"from": "light", "to": "site", "type": "activates", "label": "excites", "source": "paper.pdf p4 Fig. 6 legend"},
+                 {"from": "site", "to": "h2", "type": "produces", "label": "reduces protons", "source": "paper.pdf p3"}]},
+  {"role": "results", "heading": "Key result",
+   "chart": {"type": "bar", "title": "H2 evolution rate", "unit": "mmol g⁻¹ h⁻¹", "axis_label": "Rate",
+             "note": "mean ± SD, n = 3 batches", "source": "data/rates.csv",
+             "series": [{"label": "Plain", "value": 1.2, "err": 0.1, "group": "plain", "source": "rates.csv row 1"},
+                        {"label": "Q-7", "value": 2.5, "err": 0.2, "group": "q7", "source": "rates.csv row 2"}]}},
+  {"role": "conclusion", "heading": "Conclusion", "text": "Isolated Q-7 sites speed charge separation and double H2 output.",
+   "source": "paper.pdf p5 Conclusion", "quote": "double H2 output",
+   "bullets": [{"text": "Stable for 5 cycles", "source": "paper.pdf p4"}]}
+ ],
+ "requirements": [
+  {"item": "light -> Q-7 site -> H2 chain", "covered_by": ["light->site", "site->h2"]},
+  {"item": "chart of the H2 rates", "covered_by": ["chart"]},
+  {"item": "turnover number", "exception": "not reported in the invented example sources"}
+ ],
+ "legend_notes": ["Bars: mean ± SD"],
+ "footer": "Source: paper.pdf and data/rates.csv (invented example)",
+ "caption": "Graphical abstract (example). Rates from rates.csv; cycling data in the caption only.",
+ "caption_only": ["Cycling stability curve: caption only"],
+ "source_files": ["/input/paper.pdf", "/input/data/rates.csv"],
+ "uncertainty": ["Mechanism (charge separation) is an interpretation"],
+ "exceptions": []
+}

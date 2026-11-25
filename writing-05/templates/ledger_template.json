@@ -1,0 +1,52 @@
+{
+  "_doc": "TEMPLATE. Copy to /app/work/ledger.json and replace every value. Field rules: reference/strength_rubric.md. Delete this _doc key or leave it; it is ignored.",
+  "title": "Manuscript title in the instruction's language",
+  "deliverable_type": "e.g. 文献证据驱动的综述段落 / evidence-based related-work paragraph / revised draft",
+  "sources_meta": [
+    {"source": "S1", "authors": "as printed in the material", "year": "as printed", "title": "as printed",
+     "journal": "as printed", "doi": "as printed", "status": "metadata from case material; not verified online"}
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "One checkable statement, worded at the strength the evidence allows, with its numbers and conditions.",
+      "source_role": "own_result",
+      "evidence": [
+        {"source_id": "S1-P012", "quote": "verbatim span copied from that block", "locator": "Table 2, row 'coated', col 'mass loss'",
+         "supports": "what exactly this quote supports (and what it does not)"}
+      ],
+      "support": "supported",
+      "strength": "B",
+      "strength_rationale": "single study; n = 3 specimens per group; no statistical test reported",
+      "conditions": "tested material / population / setting / range the claim is limited to",
+      "allowed_wording": "under the tested conditions ... was higher",
+      "uncertainty": "what remains unknown (mechanism, generalisability, missing statistics)",
+      "derivation": ""
+    },
+    {
+      "id": "C2",
+      "claim": "A claim the task needs but the material does not support.",
+      "source_role": "other",
+      "evidence": [],
+      "support": "not_found",
+      "strength": "D",
+      "strength_rationale": "no block in the material addresses it",
+      "uncertainty": "listed as a gap; manuscript states it is not reported"
+    }
+  ],
+  "terms": [
+    {"term": "silane coating", "source_id": "S1-P001", "note": "keep the source's term; translation used: 硅烷涂层"}
+  ],
+  "revisions": [
+    {"unit": "D3", "original": "original draft sentence (audit mode only)", "revised": "new sentence [C4]",
+     "reason": "overclaim: causal wording for an author interpretation (grade C)", "claim_ids": ["C4"]}
+  ],
+  "gaps": ["What the material does not report but the task asks for."],
+  "conflicts": ["C5 vs C6: abstract says X, Table 3 shows Y (kept both, stated in manuscript)."],
+  "human_confirmation": ["Items a human must confirm (e.g. reference metadata not verifiable offline; figure values read approximately)."],
+  "unresolved": [],
+  "change_log": [
+    {"step": "ledger", "detail": "extracted N claims from Results/Discussion; 2 downgraded after checking tables"}
+  ],
+  "contract_fields": {}
+}

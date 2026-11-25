@@ -1,0 +1,3 @@
+SYNTHETIC notes
+- outcome: salt uptake as mass change, mean of the cubes in a bath
+- cubes were blotted before weighing; blotting time not written down

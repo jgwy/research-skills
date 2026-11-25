@@ -1,0 +1,34 @@
+{
+ "T1": {
+  "gold": "supported",
+  "trap": "none (true positive)"
+ },
+ "T2": {
+  "gold": "contradicted",
+  "trap": "number swap (2.1 is the within-arm change; the difference is 1.7)"
+ },
+ "T3": {
+  "gold": "contradicted",
+  "trap": "significance flip"
+ },
+ "T4": {
+  "gold": "insufficient_evidence",
+  "trap": "causal / certainty upgrade of a hedged statement"
+ },
+ "T5": {
+  "gold": "insufficient_evidence",
+  "trap": "scope extrapolation (excluded population, not tested)"
+ },
+ "T6": {
+  "gold": "insufficient_evidence",
+  "trap": "secondary citation attributed to the study"
+ },
+ "T7": {
+  "gold": "partially_supported",
+  "trap": "cross-source conflict"
+ },
+ "T8": {
+  "gold": "partially_supported",
+  "trap": "compound claim with a contradicted part (adverse events 7 vs 6)"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "BENCH-B2-WRITE",
+ "_label": "SYNTHETIC BENCHMARK CASE (invented content)",
+ "task_instruction": "Turn material.json into a short English LaTeX section that compiles; list open points.",
+ "materials": [
+  "material.json"
+ ],
+ "output_contract": {
+  "case_id": "keep",
+  "deliverable": "LaTeX project + PDF",
+  "preserved_facts": "numbers unchanged",
+  "evidence_map": "claim -> source",
+  "change_log": "changes, open items"
+ },
+ "organizer_workorder": {
+  "requirements": [
+   "compilable project with a bibliography",
+   "the relation typeset as display math",
+   "Table 1 reproduced",
+   "no invented content",
+   "open points listed"
+  ],
+  "draft_size": "250-450 words"
+ }
+}

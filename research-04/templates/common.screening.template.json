@@ -1,0 +1,50 @@
+{
+ "_note": "criteria first (copied from the case protocol when it gives them, ids verbatim), then ONE decision per record id AND per source id not covered by a record. Shape only; values are placeholders.",
+ "criteria": [
+  {
+   "id": "IC1",
+   "type": "include",
+   "text": "<condition copied or derived from the case protocol>",
+   "basis": "case.json protocol.inclusion[0]"
+  },
+  {
+   "id": "EC1",
+   "type": "exclude",
+   "text": "<exclusion condition>",
+   "basis": "case.json protocol.exclusion[0]"
+  },
+  {
+   "id": "EC-DUP",
+   "type": "exclude",
+   "text": "repeat or other version of a record already kept",
+   "basis": "standard rule"
+  }
+ ],
+ "decisions": [
+  {
+   "id": "R1",
+   "source": "S1",
+   "stage1": "include",
+   "stage2": "include",
+   "criterion": "IC1",
+   "reason": "<why, naming what the record/full text says>",
+   "pid": "<anchor if from full text>"
+  },
+  {
+   "id": "R2",
+   "source": "",
+   "stage1": "include",
+   "stage2": "not_retrievable",
+   "criterion": "IC1",
+   "reason": "record has no full text in /input; abstract only"
+  },
+  {
+   "id": "R3",
+   "source": "S3",
+   "stage1": "exclude",
+   "stage2": "",
+   "criterion": "EC1",
+   "reason": "<reason>"
+  }
+ ]
+}

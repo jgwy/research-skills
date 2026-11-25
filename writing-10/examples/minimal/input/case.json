@@ -1,0 +1,7 @@
+{
+  "case_id": "EXAMPLE-ONLY",
+  "task_instruction": "Synthetic example: revise the baseline according to the comments and draft a response letter.",
+  "output_contract": {"case_id": "keep", "deliverable": "revised manuscript + response letter",
+                      "preserved_facts": "numbers unchanged", "evidence_map": "comment -> location", "change_log": "edits"},
+  "materials": [{"file": "materials/manuscript-baseline.md"}, {"file": "materials/reviewer-comments.md"}]
+}

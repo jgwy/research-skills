@@ -1,0 +1,7 @@
+== Paired comparison: output_after_W - output_before_W (n = 12 panels) ==
+mean difference 18.13 W; SE of difference 1.72 W; 95% CI 14.34 to 21.91 W
+t = 10.55, df = 11, two-sided p = 4.3e-07
+
+== Ordinary least squares: gain_W ~ dust_load_g_per_m2 (n = 12) ==
+slope 2.53 W per g/m2 (SE 0.46); intercept 2.56 W
+R^2 = 0.753; F(1, 10) = 30.4; p = 0.00026

@@ -1,0 +1,39 @@
+{
+  "_rules": [
+    "Write TWO files: /app/work/notes_card.json (keys language, paper, card, not_reported, conflicts, summary) and /app/work/notes_sections.json (keys sections, knowledge_points, optional section_outline). Copy the shapes below; drop the _comment keys.",
+    "ITEM = {text, ids, quote, condition?, value?, origin?}. origin: omit for what THIS paper states; \"inferred\" for your own inference (arithmetic, an attribution or condition the paper does not state, a combination of paragraphs); \"cited\" for a cited study's result or an instrument property taken from another study. text: the note, in the language of the task instruction, one idea per item. ids: anchor ids from the chunks, most specific first. quote: VERBATIM span (6-15 words) copied from the text of ids[0]; never translate or paraphrase a quote; use '...' only to join two verbatim pieces of the same unit.",
+    "Every number in text/value must appear in the cited units (finalize checks); keep units, signs, p-values, CI and n exactly; say which group/condition a number belongs to.",
+    "condition: the premise that makes the statement hold (population, setting, dose, temperature, model assumption, dataset, time window). Leave empty only if the paper states none.",
+    "A card field the paper does not report: leave its list empty and add {field, item, checked:[ids you looked at]} to not_reported. Never fill a gap from general knowledge.",
+    "Sections: one entry per section-map row (sec_id from digest.md) in the paper's order, except back_matter rows; purpose = the section's job in the argument; link_next = how it hands over to the next section.",
+    "knowledge_points: 12-20 distinct entries (concepts, variables with units, methods, metrics, datasets/materials, named results, abbreviations); merge synonyms into one entry with aliases; one definition per entry taken from the paper.",
+    "conflicts: one record per real disagreement: {kind, item, a_id, a_quote, b_id, b_quote, why_same} (flat, no nested objects). kind = value | arithmetic | unit | figure_ref | label | count | direction | scope | timing | representation. a_quote/b_quote are VERBATIM from their units (finalize checks both). why_same = one line showing both statements refer to the SAME quantity, group, condition and time point (if they do not, it is not a conflict - drop it). Same fact in different wording or rounding = kind representation."
+  ],
+  "notes_card.json": {
+    "language": "zh",
+    "paper": {"title": "", "authors": "", "year": "", "venue": "", "doi": "", "study_type": "", "field": ""},
+    "card": {
+      "research_question": [{"text": "", "ids": ["P001"], "quote": "", "condition": ""}],
+      "background_gap": [],
+      "data": [{"text": "", "ids": [], "quote": "", "value": "n = ..."}],
+      "methods": [],
+      "conditions": [],
+      "key_findings": [{"text": "", "ids": [], "quote": "", "condition": "", "value": ""}],
+      "conclusions": [],
+      "limitations": [{"text": "", "ids": [], "quote": ""}, {"text": "", "ids": [], "quote": "", "origin": "inferred"}],
+      "future_work": []
+    },
+    "not_reported": [{"field": "data", "item": "", "checked": ["P010"]}],
+    "conflicts": [{"kind": "value", "item": "", "a_id": "P001", "a_quote": "", "b_id": "P030", "b_quote": "", "why_same": ""}],
+    "summary": "3-5 sentences: question, approach, main result with its condition, main limitation"
+  },
+  "notes_sections.json": {
+    "section_outline": "_comment: OPTIONAL, only when the digest's section map is wrong or inferred: [{title, role, first, last}] covering the paper in order",
+    "sections": [
+      {"sec_id": "S02", "title": "", "purpose": "", "summary": "", "points": [{"text": "", "ids": [], "quote": ""}], "link_next": ""}
+    ],
+    "knowledge_points": [
+      {"term": "", "type": "concept|variable|method|metric|dataset|material|result|abbreviation", "definition": "", "aliases": [], "ids": [], "quote": ""}
+    ]
+  }
+}

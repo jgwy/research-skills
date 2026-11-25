@@ -1,0 +1,11 @@
+{
+ "case_id": "EXAMPLE-NOT-A-TEST-CASE",
+ "task_instruction": "SYNTHETIC EXAMPLE. Write a short Introduction with related work (background, related work grouped by route, gap, contributions), about 100-300 words, numeric citations as in the reference list.",
+ "output_contract": {
+  "case_id": "keep",
+  "deliverable": "editable text",
+  "preserved_facts": "numbers and sources unchanged",
+  "evidence_map": "claim to source locator",
+  "change_log": "actions, human confirmation, open items"
+ }
+}

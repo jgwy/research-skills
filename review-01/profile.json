@@ -1,0 +1,161 @@
+{
+ "task_id": "manuscript-quality-review",
+ "skill_name": "manuscript-quality-review",
+ "title": "论文质量审查 (manuscript quality review)",
+ "title_cn": "论文质量审查",
+ "scope": "Whole-manuscript quality, structural completeness, factual consistency and publishability.",
+ "scan_focus": "structure, numbers, citations, stats, logic, declarations",
+ "facets": [
+  {
+   "id": "ST",
+   "name": "Structure and completeness",
+   "definition": "Sections present and doing their job; abstract mirrors the body; conclusions answer the stated aims.",
+   "checks": [
+    {
+     "id": "ST1",
+     "text": "Required sections present and in a usable order (IMRaD or the field's equivalent)"
+    },
+    {
+     "id": "ST2",
+     "text": "Abstract matches the body (aims, design, key numbers, conclusions)"
+    },
+    {
+     "id": "ST3",
+     "text": "Conclusions answer the aims/questions stated in the introduction"
+    },
+    {
+     "id": "ST4",
+     "text": "No hollow key part (methods detailed enough to repeat; limitations stated)"
+    }
+   ]
+  },
+  {
+   "id": "FC",
+   "name": "Factual and numeric consistency",
+   "definition": "The manuscript agrees with itself.",
+   "checks": [
+    {
+     "id": "FC1",
+     "text": "Numbers agree across abstract, text, tables and captions"
+    },
+    {
+     "id": "FC2",
+     "text": "Sample sizes / group counts / percentages are consistent and arithmetically correct"
+    },
+    {
+     "id": "FC3",
+     "text": "Terms, abbreviations and definitions are used consistently"
+    }
+   ]
+  },
+  {
+   "id": "CS",
+   "name": "Citation support",
+   "definition": "Citations exist, resolve and fit what they are cited for.",
+   "checks": [
+    {
+     "id": "CS1",
+     "text": "Every in-text citation resolves to a reference entry and vice versa"
+    },
+    {
+     "id": "CS2",
+     "text": "Statements presented as established facts carry a citation"
+    },
+    {
+     "id": "CS3",
+     "text": "Cited statements plausibly match the cited work (needs_review when the cited work is not supplied)"
+    }
+   ]
+  },
+  {
+   "id": "MD",
+   "name": "Method design",
+   "definition": "The design can answer the question.",
+   "checks": [
+    {
+     "id": "MD1",
+     "text": "Controls / comparators appropriate to the question"
+    },
+    {
+     "id": "MD2",
+     "text": "Sample and sampling described and adequate for the claims"
+    },
+    {
+     "id": "MD3",
+     "text": "Measures / metrics valid for the question"
+    },
+    {
+     "id": "MD4",
+     "text": "Replication, randomisation, blinding where the design needs them"
+    }
+   ]
+  },
+  {
+   "id": "SR",
+   "name": "Statistical reporting",
+   "definition": "Analyses named, appropriate and fully reported.",
+   "checks": [
+    {
+     "id": "SR1",
+     "text": "Tests/models named and suited to the data structure"
+    },
+    {
+     "id": "SR2",
+     "text": "Effect sizes with CI or dispersion, exact p values, test statistics"
+    },
+    {
+     "id": "SR3",
+     "text": "Multiple comparisons, assumptions and missing data handled"
+    }
+   ]
+  },
+  {
+   "id": "AC",
+   "name": "Argument chain",
+   "definition": "Hypothesis -> data -> conclusion holds.",
+   "checks": [
+    {
+     "id": "AC1",
+     "text": "Conclusions stay within the data (no extrapolation beyond sample/conditions)"
+    },
+    {
+     "id": "AC2",
+     "text": "Causal wording matches the design (association vs causation)"
+    },
+    {
+     "id": "AC3",
+     "text": "Alternative explanations and limitations addressed"
+    }
+   ]
+  },
+  {
+   "id": "AN",
+   "name": "Academic norms",
+   "definition": "Declarations and permissions.",
+   "checks": [
+    {
+     "id": "AN1",
+     "text": "Data (and code) availability statement"
+    },
+    {
+     "id": "AN2",
+     "text": "Ethics approval and consent where humans/animals are involved"
+    },
+    {
+     "id": "AN3",
+     "text": "Competing interests and funding statements"
+    },
+    {
+     "id": "AN4",
+     "text": "Third-party material permissions / reporting guideline"
+    }
+   ]
+  }
+ ],
+ "boundaries": [
+  "Judged only from the supplied material; cited papers that were not supplied are not read, so citation-support judgements about them rely on the reference entry and the citing sentence and are marked needs_review.",
+  "Figures are images the model cannot view; figure content is judged from captions and text only.",
+  "Retraction/correction status and journal policies are not looked up online; only what the material states is used.",
+  "Out of scope: language polishing, translation, plagiarism/similarity checking, typesetting, re-analysis of raw data."
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "sources": [
+  {
+   "source_id": "SYN-A",
+   "role": "primary",
+   "doi": "10.0000/synthetic-a",
+   "title": "Synthetic paper A: widget coating W1 and corrosion rate (invented)",
+   "authors": [
+    "A. Example",
+    "B. Example"
+   ],
+   "license": "CC0 synthetic",
+   "files": [
+    "primary-material.json"
+   ]
+  },
+  {
+   "source_id": "SYN-B",
+   "role": "secondary",
+   "doi": "10.0000/synthetic-b",
+   "title": "Synthetic paper B: coating W2 in salt spray (invented)",
+   "authors": [
+    "C. Example"
+   ],
+   "license": "CC0 synthetic",
+   "files": [
+    "secondary-material.json"
+   ]
+  }
+ ]
+}

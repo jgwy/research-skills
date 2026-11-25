@@ -1,0 +1,8 @@
+{"summary": "Two editorial annotations (EX1-P007 limitation, EX1-P003 citation fit) added; all original blocks preserved.",
+ "summary_zh": "示例：在两个目标段落各加一条有原文依据的编辑批注，原文未改动。",
+ "terminology": [{"term": "TS", "definition": "tensile strength", "defined_in": "EX1-P001", "used_in": ["EX1-P002", "EX1-P003", "EX1-P006"], "consistent": true, "note": "defined twice (abstract and introduction)"}],
+ "scientific_conditions": [{"condition": "2 h cure, room-temperature test, n = 5 per group", "blocks": ["EX1-P004"], "quote": "Specimens (n = 5 per group) were cured for 2 h at 80, 100 or 120 °C and tested at room temperature."}],
+ "consistency": [{"check": "Discussion claim vs Table 1 and Results statistics", "blocks": ["EX1-P007", "EX1-P005", "EX1-P006"], "finding": "optimum claim stronger than the non-significant 100 vs 120 °C difference", "action": "annotated"}],
+ "source_conflicts": [],
+ "manual_confirmations": [{"item": "Confirm that reference [2] supports EX1-P003", "why": "reference title concerns moisture uptake", "blocks": ["EX1-P003", "EX1-R02"]}],
+ "unresolved": [], "uncertainty": ["No power analysis reported"], "material_gaps": ["Only one curing time"], "limits": ["Synthetic example"]}

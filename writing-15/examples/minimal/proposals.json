@@ -1,0 +1,20 @@
+[
+ {"target": "EX1-P007", "type": "limitation",
+  "annotation": "Editorial annotation: the claim that 120 °C is optimal rests on mean values only. Table 1 (EX1-P005) gives 50.1 ± 4.0 MPa at 120 °C versus 48.5 ± 2.7 MPa at 100 °C, and EX1-P006 reports that this difference was not statistically significant. The data also come from a single curing time and one resin batch (EX1-P008). The statement therefore holds as 'highest mean TS under these conditions', not as a demonstrated optimum.",
+  "quotes": [{"text": "120 °C | 50.1 ± 4.0 MPa", "block": "EX1-P005"}, {"text": "100 °C | 48.5 ± 2.7 MPa", "block": "EX1-P005"},
+             {"text": "the difference between 100 and 120 °C was not statistically significant (p = 0.41)", "block": "EX1-P006"},
+             {"text": "Only one curing time and a single resin batch were tested", "block": "EX1-P008"}],
+  "rationale": "The discussion states an optimum that the reported statistics do not establish.", "uncertainty": "No power analysis is reported."},
+ {"target": "EX1-P007", "type": "clarification",
+  "annotation": "Editorial annotation: 'optimal' is not defined in the manuscript; the only property measured is tensile strength at room temperature (EX1-P004), so any optimum refers to that single property.",
+  "quotes": [{"text": "tested at room temperature", "block": "EX1-P004"}, {"text": "Our results show that curing at 120 °C is optimal", "block": "EX1-P007"}],
+  "rationale": "Alternative focus on the undefined criterion.", "uncertainty": "none"},
+ {"target": "EX1-P003", "type": "source_conflict",
+  "annotation": "Editorial annotation: reference [2] is listed as a study of moisture uptake of coatings, which does not obviously support the expectation that curing temperature increases TS; the citation should be confirmed by the author. The expectation itself is only partly borne out: TS rose from 80 to 100 °C but not significantly beyond (EX1-P006).",
+  "quotes": [{"text": "Moisture uptake of coatings", "block": "EX1-R02"}, {"text": "TS increased from 80 to 100 °C", "block": "EX1-P006"}],
+  "rationale": "Citation-claim mismatch and partial support.", "uncertainty": "The content of reference 2 is not supplied."},
+ {"target": "EX1-P003", "type": "terminology",
+  "annotation": "Editorial annotation: TS is defined in EX1-P002 as tensile strength of thermoset resins; this paragraph uses the abbreviation consistently.",
+  "quotes": [{"text": "Tensile strength (TS) of thermoset resins", "block": "EX1-P002"}],
+  "rationale": "Terminology check.", "uncertainty": "none"}
+]

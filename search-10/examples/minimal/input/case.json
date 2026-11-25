@@ -1,0 +1,3 @@
+{"case_id": "EXAMPLE-01", "task_instruction": "EXAMPLE ONLY (invented texts). Find the Spanish study on rooftop rainwater harvesting asked about in English, and its English abstract.",
+ "questions": [{"id": "Q1", "language": "en", "text": "How much rooftop rainwater does a dry town yield?"}],
+ "output_contract": {"case_id": "keep", "result_table": "answer and where it was found", "status": "limits"}}

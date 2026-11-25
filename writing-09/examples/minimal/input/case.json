@@ -1,0 +1,19 @@
+{
+ "case_id": "EX03-SYNTH",
+ "topic_id": "写作 10",
+ "topic_title": "结果与讨论章节写作",
+ "difficulty": "进阶",
+ "domain": "example synthetic case",
+ "material_version": "example",
+ "source": {"paper_id": "EX03-SYNTH", "title": "Invented rooftop-module cleaning dataset (example only)", "doi": null},
+ "task_instruction": "Using the module readings (panels.csv), the statistics printout (stat_output.txt), Table 1 (table1.md), the figure captions (figure_captions.md) and the field notes (field_notes.md), write a Results and Discussion section in English of about 450 words. Results report only what was observed; the Discussion interprets, relates the findings to the three supplied references and states specific limitations. Use only the supplied files; flag anything the materials do not support. Deliver an editable text, a fact/evidence map, a change log and the items a human must confirm.",
+ "output_contract": {
+  "case_id": "unchanged",
+  "deliverable": "editable Results and Discussion text",
+  "preserved_facts": "numbers, conditions, terms and sources unchanged",
+  "evidence_map": "each key claim mapped to its source location",
+  "change_log": "actions, reasons, items to confirm, open issues"
+ },
+ "evaluation": "example synthetic case.",
+ "materials": ["panels.csv", "stat_output.txt", "table1.md", "figure_captions.md", "field_notes.md"]
+}

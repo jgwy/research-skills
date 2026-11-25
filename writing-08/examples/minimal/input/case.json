@@ -1,0 +1,7 @@
+{
+ "case_id": "EX01-SYNTH",
+ "topic_title": "方法与实验章节写作 (synthetic example)",
+ "task_instruction": "Write the Materials and Methods section in English (one page at most) from the synthetic notes, settings file and session sheet. Mark conflicts and missing items for author confirmation; do not invent values.",
+ "output_contract": {"case_id": "keep", "deliverable": "editable section", "preserved_facts": "numbers and sources", "evidence_map": "claim -> source", "change_log": "actions, confirmations, open issues"},
+ "supplied_files": ["material.json", "config.json", "run.txt", "notes.txt"]
+}

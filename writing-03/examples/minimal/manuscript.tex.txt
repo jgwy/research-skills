@@ -1,0 +1,13 @@
+\documentclass{article}
+\begin{document}
+\title{Daily hive mass at an urban rooftop apiary}\author{K. Writer}\maketitle
+\section{Observations}
+Five hives were weighed every evening for 73 days; the mean daily gain was 0.42 kg per hive \cite{m1}.
+\begin{table}[h]\centering
+\caption{Mass log summary.}\label{tab:log}
+\begin{tabular}{lc}Hives & 5\\ Days & 73\\\end{tabular}
+\end{table}
+\begin{thebibliography}{9}
+\bibitem{m1} Ilves K, Marr T, Sato H, Nunez P, Brandt O (2017) Hive mass as a daily record of nectar flow. Apiary Records Quarterly 9(4): 40--47.
+\end{thebibliography}
+\end{document}

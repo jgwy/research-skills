@@ -1,0 +1,6 @@
+{"paragraphs": [
+ {"paragraph_id": "EX01-P001", "type": "paragraph", "section": "Abstract", "text": "We describe a toy nickel catalyst for a model hydrogenation and report its activity over 30 days."},
+ {"paragraph_id": "EX01-P002", "type": "paragraph", "section": "Methods", "text": "Reactions were run at 80 °C and 5 bar H2 for 2 h with 10 mg catalyst in 20 mL ethanol."},
+ {"paragraph_id": "EX01-P003", "type": "table", "section": "Results", "text": "Table 1. Conversion after 2 h.\n| Catalyst | Conversion (%) |\n| Ni-A | 92.4 ± 1.1 |\n| Ni-B | 61.0 ± 2.3 |"},
+ {"paragraph_id": "EX01-P004", "type": "paragraph", "section": "Results", "text": "Ni-A retained 95% of its initial activity after 30 days of storage in air."}
+]}

@@ -1,0 +1,158 @@
+{
+ "_comment": "EXAMPLE SHAPE ONLY: every value below is an invented placeholder. Replace all of it with the case's own content and locators.",
+ "summary": "Main trend with numbers, the real anomalies (with thresholds), the leading cause and what verifies it, next experiment.",
+ "status": {
+  "state": "complete",
+  "reason": "..."
+ },
+ "data_overview": {
+  "files": "...",
+  "groups": {
+   "G1": 8,
+   "G2": 8
+  },
+  "units": "...",
+  "method": "...",
+  "unreadable_or_missing": [],
+  "source": "inventory.md"
+ },
+ "trends": [
+  {
+   "metric": "plateau level",
+   "statement": "G2 mean 9 % higher than G1",
+   "numbers": "G1 4.10 +/- 0.12 vs G2 4.47 +/- 0.15 (n 8 each)",
+   "method": "group means from data_profile traces",
+   "basis": "computed",
+   "source": "data_profile.md; trace_features.csv"
+  }
+ ],
+ "anomalies": [
+  {
+   "item": "G1 run 03",
+   "metric": "time to plateau",
+   "value": "...",
+   "rule": "|robust z| > 3.5 within group",
+   "deviation": "robust z +6; +35 % vs group median",
+   "severity": "strong",
+   "context": "same operator/date as others?",
+   "source": "trace_features.csv; workbook log!R14"
+  }
+ ],
+ "conflicts": [
+  {
+   "statement": "stated: G2 plateau reached after 40 min",
+   "recomputed": "data: plateau (within 2 % of final) after 55 min",
+   "formula": "first time with |y - y_final| <= 0.02 y_final",
+   "supported_by_data": "recomputed value",
+   "source": "method.md L<n>; log!R3-R20"
+  }
+ ],
+ "causes": [
+  {
+   "for": "G1 run 03",
+   "rank": 1,
+   "candidate": "sensor warm-up not completed before the run",
+   "supporting": [
+    "log!R14 start time ..."
+   ],
+   "excluding": [
+    "..."
+   ],
+   "untested": [
+    "..."
+   ],
+   "evidence_strength": "strong|moderate|weak",
+   "type": "documented_correlation|mechanism_hypothesis",
+   "source": "..."
+  }
+ ],
+ "verification_steps": [
+  {
+   "step": "open log R14, compare the start time with the warm-up record and re-run the feature extraction on that file",
+   "expected_if_cause_true": "...",
+   "who": "second operator",
+   "source": "method.md L<n>"
+  }
+ ],
+ "next_experiments": [
+  {
+   "change": "add a logged warm-up check before every run and n = 4 repeat runs on a reference material",
+   "why": "...",
+   "decides": "...",
+   "cost_time": "if inputs give prices; else not stated",
+   "source": "..."
+  }
+ ],
+ "six_elements": {
+  "hypothesis_variables": "...",
+  "controls": "...",
+  "equipment_materials_batch": "...",
+  "time_cost": "...",
+  "parameter_range": "...",
+  "risk_exception": "..."
+ },
+ "risks": [
+  {
+   "failure_mode": "no signal above blank",
+   "detection_criterion": "readout < 3x blank SD in the first run",
+   "consequence": "day 1-2 lost",
+   "mitigation": "include positive control in run 1",
+   "stop_loss": "stop after 2 failed runs",
+   "fallback": "switch to the alternative readout named in the source",
+   "source": "source.pdf p<n>"
+  }
+ ],
+ "confirmations": [
+  {
+   "item": "hazard assessment of reagent X",
+   "type": "safety",
+   "why": "inputs give no SDS",
+   "owner_role": "lab safety officer",
+   "blocking": true,
+   "source": "stores.csv L<n>"
+  }
+ ],
+ "assumptions": [
+  {
+   "assumption": "contract prices are planning values, not quotes",
+   "impact": "totals change if real quotes differ",
+   "source": "case.json:$.notes"
+  }
+ ],
+ "uncertainty": [
+  {
+   "item": "response at untested settings",
+   "why": "only nearest measured point available",
+   "effect": "+/- one domain step"
+  }
+ ],
+ "missing_information": [
+  {
+   "item": "price of item Y",
+   "needed_for": "total cost",
+   "how_to_obtain": "ask facility manager",
+   "source": "rates.csv (absent)"
+  }
+ ],
+ "unexplained": [
+  {
+   "item": "G2 spread larger than G1 (CV 3.4 % vs 2.9 %)",
+   "why_open": "no recorded variable differs between the runs",
+   "would_decide": "repeat runs with the warm-up logged"
+  }
+ ],
+ "change_log": [
+  {
+   "version": "answer-1",
+   "change": "first complete answer",
+   "reason": "ledger computed"
+  }
+ ],
+ "contract": {
+  "<output_contract field>": [
+   "<section>",
+   "<section>"
+  ],
+  "<another field>": "<section>"
+ }
+}

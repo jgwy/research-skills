@@ -1,0 +1,106 @@
+{
+  "case_id": null,
+  "summary": "One or two sentences: what was converted into what, for whom, and the main trade-offs.",
+  "brief": {
+    "title": "",
+    "genre": "public_article | project_application | policy_brief | tech_report | plain_summary | presentation | bilingual | other",
+    "audience": "who exactly will read it",
+    "audience_profile": {
+      "background": "",
+      "purpose": "",
+      "needs": "",
+      "jargon_tolerance": "low|medium|high"
+    },
+    "language": "zh",
+    "length": {
+      "min": null,
+      "max": null,
+      "unit": "han_chars | latin_words | nonspace_chars"
+    },
+    "length_assumption": "write the source of the limit, or the assumption used when none was given"
+  },
+  "term_lock": [
+    {
+      "source": "zinc-rich coating (ZRC)",
+      "target": "富锌涂层",
+      "first_use_gloss": "含大量锌粉的防锈漆",
+      "avoid": [
+        "锌涂料"
+      ]
+    }
+  ],
+  "keep": [
+    {
+      "source_ids": [
+        "EX-P002"
+      ],
+      "what": "main quantitative result with its comparison group, sample size and test condition",
+      "why": "key conclusion"
+    }
+  ],
+  "compress": [
+    {
+      "source_ids": [
+        "EX-P010..EX-P014"
+      ],
+      "how": "one sentence of background",
+      "why": "background only"
+    }
+  ],
+  "drop": [
+    {
+      "source_ids": [
+        "EX-P003"
+      ],
+      "why": "specimen size and cleaning protocol not needed by lay readers; the test condition is kept in the result sentence"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "key claim in the target language",
+      "source_ids": [
+        "EX-P002"
+      ],
+      "strength": "measured | qualified | speculative | planned",
+      "must_keep_qualifiers": [
+        "compared with uncoated controls, 500 h salt spray, n = 12 per group"
+      ]
+    }
+  ],
+  "derived_numbers": [
+    {
+      "value": "0.38",
+      "how": "1 - 62 % (remaining mass loss relative to control)",
+      "from": "EX-P002"
+    }
+  ],
+  "genre_mapping": [
+    {
+      "source_element": "Results (Table 2)",
+      "target_section": "what the tests showed"
+    }
+  ],
+  "edits": [
+    {
+      "what": "replaced 'mass loss' by plain wording at first use",
+      "why": "lay audience",
+      "where": "D3"
+    }
+  ],
+  "conflicts": [
+    {
+      "what": "two paragraphs give different specimen counts",
+      "source_ids": [
+        "EX-P002",
+        "EX-P020"
+      ],
+      "handling": "quote both with their paragraphs; ask the author"
+    }
+  ],
+  "material_gaps": [
+    "what the brief needs but the material does not contain (e.g. cost, field data)"
+  ],
+  "human_checks": [
+    "items the original author must confirm before publication"
+  ]
+}

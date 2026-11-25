@@ -1,0 +1,36 @@
+{
+ "paper_id": "EX-PAPER",
+ "title": "A fictional field trial of mulch type and soil moisture (SYNTHETIC EXAMPLE)",
+ "paragraphs": [
+  {
+   "paragraph_id": "EX-P001",
+   "section": "Abstract",
+   "type": "paragraph",
+   "text": "This synthetic example describes a 12-week field trial on 48 plots. Straw mulch increased mean soil moisture by 4.1 percentage points compared with bare soil (p = 0.003). Plastic mulch did not change soil moisture significantly (p = 0.41). These results suggest that straw mulch may reduce irrigation demand in dry seasons."
+  },
+  {
+   "paragraph_id": "EX-P002",
+   "section": "Introduction",
+   "type": "paragraph",
+   "text": "Mulching is widely used to conserve water [3]. Earlier work reported that straw mulch lowers soil temperature [4]."
+  },
+  {
+   "paragraph_id": "EX-P003",
+   "section": "Methods",
+   "type": "paragraph",
+   "text": "Plots were randomly assigned to straw mulch, plastic mulch or bare soil (16 plots each). Soil moisture was measured weekly with capacitance probes at 10 cm depth."
+  },
+  {
+   "paragraph_id": "EX-P004",
+   "section": "Results",
+   "type": "paragraph",
+   "text": "Mean soil moisture was 23.6% under straw mulch and 19.5% under bare soil. Weed cover was lower under plastic mulch than under bare soil (6% vs 31%). Soil temperature was not recorded."
+  },
+  {
+   "paragraph_id": "EX-P005",
+   "section": "Discussion",
+   "type": "paragraph",
+   "text": "The moisture gain under straw is consistent with reduced evaporation, although evaporation itself was not measured. The trial covered one season at one site, so the effect may differ elsewhere."
+  }
+ ]
+}

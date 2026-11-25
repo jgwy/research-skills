@@ -1,0 +1,14 @@
+% SYNTHETIC EXAMPLE LIBRARY (fictitious works)
+@article{koe2017plasma,
+  author = {Koe, Mary and Doe, John},
+  title = {Plasma pre-treatment for adhesion of example coatings},
+  journal = {Journal of Example Interfaces},
+  year = {2017}, volume = {4}, number = {2}, pages = {10--18},
+  doi = {10.0000/example.0003}
+}
+@article{zoe2021bending,
+  author = {Zoe, Kim},
+  title = {Bending tests of coated films},
+  journal = {Example Surface Science},
+  year = {2021}, volume = {9}, pages = {1--9}, doi = {10.0000/example.0004}
+}

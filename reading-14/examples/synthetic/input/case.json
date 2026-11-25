@@ -1,0 +1,15 @@
+{
+ "case_id": "SYNTH-EXAMPLE-NOT-A-TEST-CASE",
+ "task_instruction": "SYNTHETIC interface example. Build one evidence-bound knowledge graph from the two invented papers below, align shared concepts, run at least 3 queries.",
+ "output_contract": {
+  "case_id": "keep",
+  "status": "answered|partial|insufficient_evidence|input_error",
+  "result": "graph",
+  "claims": "each claim with kind, evidence, source_id, location",
+  "uncertainties": "not reported, conflicts, review items"
+ },
+ "source": {
+  "title": "Synthetic paper A (invented)",
+  "doi": null
+ }
+}

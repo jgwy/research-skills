@@ -1,0 +1,2 @@
+{"case_id": "EXAMPLE-01", "task_instruction": "EXAMPLE ONLY (invented records). Work through the green-roof records with criteria v1 and fill the table.",
+ "output_contract": {"case_id": "keep", "record_table": "one row per record", "reader_notes": "how the rows were made", "status": "open points"}}

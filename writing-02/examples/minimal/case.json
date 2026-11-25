@@ -1,0 +1,6 @@
+{
+  "case_id": "EXAMPLE-ONLY",
+  "task_instruction": "SYNTHETIC EXAMPLE, not a test case. 请对 EX-P001 至 EX-P002 进行英文学术语言润色，保持数字、引用和限定强度不变，交付润色全文与逐句修改说明。",
+  "output_contract": {"case_id": "原样保留", "deliverable": "可编辑的目标文稿", "preserved_facts": "数字、术语和来源不可改变", "evidence_map": "来源定位", "change_log": "修改记录"},
+  "supplied_files": ["material.json", "glossary.csv"]
+}

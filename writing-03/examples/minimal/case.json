@@ -1,0 +1,6 @@
+{
+  "case_id": "EXAMPLE-MINIMAL",
+  "task_instruction": "Invented example: re-typeset manuscript.tex to the rules in house-rules.md; keep all content.",
+  "output_contract": {"case_id": "keep", "deliverable": "editable target document", "preserved_facts": "numbers and sources unchanged",
+                      "evidence_map": "rule -> source location -> measured value", "change_log": "changes, conflicts, human checks"}
+}

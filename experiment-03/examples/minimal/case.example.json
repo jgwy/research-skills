@@ -1,0 +1,9 @@
+{
+ "case_id": "EXAMPLE-001",
+ "task_instruction": "EXAMPLE ONLY (invented): plan a seed germination test of two light regimes within 1900 CNY and 5 days.",
+ "output_contract": {
+  "plan": "...",
+  "basis_and_risks": "...",
+  "confirmations": "..."
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "case_id": "EXAMPLE-NOT-A-TEST-CASE",
+ "task_instruction": "Synthetic example: clean the extracted polymer records; report Tg in °C.",
+ "output_contract": {
+  "case_id": "keep",
+  "status": "answered|partial|insufficient_evidence|input_error",
+  "result": "main result",
+  "claims": "kind, evidence, source_id, location",
+  "uncertainties": "open items"
+ },
+ "number_rules": "decimal point unless a value uses a decimal comma",
+ "records": [
+  {
+   "row_id": "E1",
+   "doi": "10.0000/example.1",
+   "location": "Table 1",
+   "material": "PMMA",
+   "property": "glass transition temperature",
+   "value": "105",
+   "unit": "°C",
+   "method": "DSC"
+  },
+  {
+   "row_id": "E2",
+   "doi": "10.0000/example.1",
+   "location": "Tab. 1",
+   "material": "pmma",
+   "property": "Tg",
+   "value": "378,2",
+   "unit": "K",
+   "method": "DSC"
+  },
+  {
+   "row_id": "E3",
+   "doi": "10.0000/example.1",
+   "location": "Table 1",
+   "material": "PS",
+   "property": "glass transition temperature",
+   "value": "100 ± 2",
+   "unit": "°C",
+   "method": "DSC"
+  },
+  {
+   "row_id": "E4",
+   "doi": "10.0000/example.1",
+   "location": "Table 1",
+   "material": "PS",
+   "property": "glass transition temperature",
+   "value": "95",
+   "unit": "°C",
+   "method": "DSC"
+  },
+  {
+   "row_id": "E5",
+   "doi": "10.0000/example.1",
+   "location": "Table 2",
+   "material": "PS",
+   "property": "glass transition temperature",
+   "value": "104",
+   "unit": "°C",
+   "method": "DMA"
+  },
+  {
+   "row_id": "E6",
+   "doi": "10.0000/example.1",
+   "location": "Table 1",
+   "material": "PC",
+   "property": "glass transition temperature",
+   "value": "N/A",
+   "unit": "°C",
+   "method": "DSC"
+  },
+  {
+   "row_id": "E7",
+   "doi": "10.0000/example.1",
+   "location": "Table 3",
+   "material": "PS",
+   "property": "molecular weight",
+   "value": "1.2×10^5",
+   "unit": "g/mol",
+   "method": "GPC"
+  },
+  {
+   "row_id": "E8",
+   "doi": "10.0000/example.1",
+   "location": "Table 3",
+   "material": "PS",
+   "property": "molecular weight",
+   "value": "120",
+   "unit": "kg/mol",
+   "method": "GPC"
+  }
+ ]
+}

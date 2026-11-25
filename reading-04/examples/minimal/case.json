@@ -1,0 +1,18 @@
+{
+ "case_id": "EX-01",
+ "material_version": "example.v1",
+ "source": {"paper_id": "EX-01-PAPER", "title": "Synthetic example: hardness of a sprayed alumina coating (invented text, not a real paper)"},
+ "task_instruction": "Synthetic interface example only. Answer each question with paragraph_id and verbatim quotes.",
+ "paragraphs": [
+  {"paragraph_id": "EX-P001", "section": "Abstract", "text": "We sprayed alumina coatings on steel and report a mean Vickers hardness of 1050 HV0.3 for the optimised coating."},
+  {"paragraph_id": "EX-P002", "section": "2. Methods", "text": "Coatings were deposited by atmospheric plasma spraying at a power of 40 kW and a stand-off distance of 110 mm. Hardness was measured with a 300 g load on polished cross-sections, ten indents per sample."},
+  {"paragraph_id": "EX-P003", "section": "3. Results", "kind": "table", "text": "Table 1. Hardness of the coatings.\nSample | Power (kW) | Hardness (HV0.3)\nA | 35 | 905 ± 40\nB | 40 | 1020 ± 35"},
+  {"paragraph_id": "EX-P004", "section": "3. Results", "text": "Sample B, sprayed at 40 kW, was harder than sample A. We attribute the increase to better particle melting at the higher power, which may reduce porosity."},
+  {"paragraph_id": "EX-P005", "section": "4. Conclusions", "text": "Higher spray power raised coating hardness. Wear resistance will be studied in future work."},
+  {"paragraph_id": "EX-P006", "section": "References", "kind": "reference", "text": "[1] A. Author, Synthetic reference entry, 2020."}
+ ],
+ "questions": [
+  {"question_id": "EX-Q1", "question": "40 kW 涂层的硬度是多少，测试条件是什么？摘要中的硬度值与表格是否一致？论文是否报告了耐磨性？"}
+ ],
+ "output_contract": {"case_id": "原样保留", "paper_id": "原样保留", "material_version": "原样保留", "answers": "逐题回答", "coverage": "阅读范围"}
+}

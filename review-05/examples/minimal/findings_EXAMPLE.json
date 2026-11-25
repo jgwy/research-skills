@@ -1,0 +1,156 @@
+{
+ "_note": "EXAMPLE ONLY: findings for the invented example manuscript (battery-cell bench test); not a real case result",
+ "findings": [
+  {
+   "id": "F01",
+   "facet": "IN",
+   "check": "IN4",
+   "title": "Results table re-used from the authors' earlier abstract without citing it",
+   "pid": "EX-P08",
+   "quote": "Table 1 repeats the retention table of our earlier conference abstract.",
+   "evidence": [
+    {
+     "pid": "EX-P06",
+     "quote": "Table 1. Capacity retention after 640 cycles",
+     "role": "re-used table"
+    }
+   ],
+   "nature": "norm_issue",
+   "severity": "minor",
+   "severity_basis": "prior presentation of the same data must be disclosed and cited; results unaffected",
+   "basis": "Duplicate-publication norms (e.g. ICMJE overlapping publications): earlier presentation of the same data is disclosed and cited",
+   "reasoning": "the text says the table repeats an earlier abstract, but the abstract is not cited and the cover statement is not supplied",
+   "revision": "Cite the conference abstract in the Table 1 caption ('Data first presented in <abstract, year>') and state the overlap in the declarations.",
+   "searched": "reference list EX-P10..EX-P12 and the Table 1 caption: no entry for the conference abstract",
+   "confidence": "high"
+  },
+  {
+   "id": "F02",
+   "facet": "CP",
+   "check": "CP1",
+   "title": "Figure reproduced from a datasheet without permission or licence",
+   "pid": "EX-P07",
+   "quote": "Fig 1. Cell construction diagram reproduced from the supplier's datasheet.",
+   "nature": "norm_issue",
+   "severity": "minor",
+   "severity_basis": "does not affect results; reuse of third-party material needs permission or a licence statement",
+   "basis": "Third-party copyright: reproduced figures need the rights holder's permission or an open licence, stated in the caption",
+   "reasoning": "the caption names the source but gives no permission, licence or full citation of the datasheet",
+   "revision": "Add 'Reproduced with permission from <supplier>, <datasheet title, year>' or redraw the diagram.",
+   "absent_terms": [
+    "permission",
+    "licen[cs]e",
+    "CC BY"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "F03",
+   "facet": "PD",
+   "check": "PD2",
+   "title": "Data availability statement gives no repository identifier",
+   "pid": "EX-P09",
+   "quote": "Cycling data will be deposited in an institutional archive (accession pending).",
+   "nature": "norm_issue",
+   "severity": "minor",
+   "severity_basis": "readers cannot locate the data; fixable by giving the identifier before publication",
+   "basis": "Data availability policies: name the repository and give a persistent identifier for the data behind the results",
+   "reasoning": "a future deposit with a pending accession cannot be checked; the archive is not named",
+   "revision": "Name the archive and give the accession or DOI of the deposited per-cell capacity data in the statement.",
+   "confidence": "medium"
+  },
+  {
+   "id": "F04",
+   "facet": "CN",
+   "check": "CN3",
+   "title": "Strong general statement attributed to a reference about a different topic",
+   "pid": "EX-P02",
+   "quote": "Charging above 2C always halves cycle life [3].",
+   "evidence": [
+    {
+     "pid": "EX-P12",
+     "quote": "Recycling routes for spent battery packs: a review.",
+     "role": "cited entry"
+    }
+   ],
+   "nature": "insufficient_evidence",
+   "severity": "minor",
+   "severity_basis": "an introduction premise, not a result; fixable by citing a matching source or softening",
+   "reasoning": "entry [3] is a review of recycling routes; its title does not cover charge-rate effects, and 'always halves' is a universal claim; the cited text is not supplied, so the judgement rests on the entry only",
+   "revision": "Cite a study of charge rate vs cycle life, or rewrite as 'High charging rates can shorten cycle life' with a matching reference.",
+   "confidence": "medium"
+  }
+ ],
+ "checks": {
+  "IN1": {
+   "status": "pass",
+   "note": "competing-interest statement present; no conflicting affiliation in the material",
+   "loc": "EX-P09#s2"
+  },
+  "IN2": {
+   "status": "needs_review",
+   "note": "no funding statement in the declarations; may be omitted by the excerpt",
+   "loc": "EX-P09"
+  },
+  "IN3": {
+   "status": "needs_review",
+   "note": "no author-contribution statement",
+   "loc": "EX-P09"
+  },
+  "CN1": {
+   "status": "pass",
+   "note": "[1]-[3] resolve; all entries cited",
+   "loc": "EX-P10..EX-P12"
+  },
+  "CN2": {
+   "status": "pass",
+   "note": "consistent numeric entries",
+   "loc": ""
+  },
+  "PD1": {
+   "status": "pass",
+   "note": "no personal data (bench study)",
+   "loc": ""
+  },
+  "PD3": {
+   "status": "not_applicable",
+   "note": "no third-party or restricted data used",
+   "loc": ""
+  },
+  "CP2": {
+   "status": "needs_review",
+   "note": "spreadsheet program named without version",
+   "loc": "EX-P04#s2"
+  },
+  "ET1": {
+   "status": "not_applicable",
+   "note": "no human or animal participants",
+   "loc": ""
+  },
+  "ET2": {
+   "status": "not_applicable",
+   "note": "no participants",
+   "loc": ""
+  },
+  "ET3": {
+   "status": "not_applicable",
+   "note": "not a clinical trial",
+   "loc": ""
+  },
+  "ET4": {
+   "status": "not_applicable",
+   "note": "no participants",
+   "loc": ""
+  },
+  "SB1": {
+   "status": "not_applicable",
+   "note": "no target-journal guideline supplied",
+   "loc": ""
+  },
+  "SB2": {
+   "status": "not_applicable",
+   "note": "no reporting guideline covers battery bench tests",
+   "loc": ""
+  }
+ }
+}

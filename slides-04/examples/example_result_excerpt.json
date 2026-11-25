@@ -1,0 +1,160 @@
+{
+ "_note": "EXAMPLE ONLY: excerpt of the result.json that tfdeck wrote for example_plan.md on an invented nine-page paper and a renamed default template. The run had no LibreOffice, so the PDF export is recorded as missing and the status is partial. Paths are shortened to the default folders; no text or value is from any real study.",
+ "case_id": "EXAMPLE-1",
+ "status": "partial",
+ "editable_source": {
+  "path": "/app/output/presentation.pptx",
+  "format": "pptx (OOXML; python-pptx 1.0.2)",
+  "slides": 4,
+  "template": {
+   "aspect": "4:3",
+   "layouts_used": [
+    "Body",
+    "Opening",
+    "Picture with Caption",
+    "Split View"
+   ],
+   "role_fallbacks": {
+    "section": "no section layout; using layout 5"
+   }
+  }
+ },
+ "export_artifact": {
+  "pdf": null,
+  "previews_dir": "/app/output/preview",
+  "render": null,
+  "renderer": null,
+  "status": "unavailable"
+ },
+ "content_map": [
+  {
+   "slide": 2,
+   "role": "two",
+   "layout": "Split View",
+   "title": "The crystals form a thin band under the glaze surface",
+   "claims": [
+    {
+     "text": "Crystals sit in the top 0.4 mm of the glaze",
+     "source": [
+      "p4.1"
+     ],
+     "quote": "the crystals sit in the top 0.4 mm of the glaze",
+     "check": "verified@p4.1",
+     "numbers_not_found": []
+    },
+    {
+     "text": "the band is unbroken at the tile edge",
+     "source": [
+      "p4.1"
+     ],
+     "quote": "",
+     "check": "ref-only",
+     "numbers_not_found": []
+    },
+    {
+     "text": "No crack crosses the band",
+     "source": [
+      "p5.1"
+     ],
+     "quote": "No crack crosses the crystal band",
+     "check": "verified@p5.1",
+     "numbers_not_found": []
+    }
+   ],
+   "figures": [
+    {
+     "id": "fig6",
+     "label": "Fig. 6",
+     "source_page": 4,
+     "source_caption": "Fig. 6. Section of a glazed tile (EXAMPLE caption). The crystal band lies below the surface and the clay body is drawn in brown under the clear layer.",
+     "aspect_error_pct": 0.0,
+     "placement": "free picture in content area",
+     "crop": "pymupdf caption-anchored crop (above of caption)"
+    }
+   ],
+   "source_locator": "p4 Results, Fig. 6",
+   "notes_chars": 107,
+   "time_min": 1.5,
+   "from_starting_slide": null,
+   "change": null,
+   "overrides": [
+    "title size 44->28 pt (ladder)",
+    "body size 32->28 pt (ladder)"
+   ],
+   "render_check": "not rendered"
+  }
+ ],
+ "compliance_checks": [
+  {
+   "check": "template_layouts_inherited",
+   "pass": true,
+   "detail": "every slide built on a template layout; no explicit font faces on runs (theme fonts inherited)"
+  },
+  {
+   "check": "template_sample_slides_removed",
+   "pass": true,
+   "detail": "1 sample slide(s) from the template removed; masters/layouts kept"
+  },
+  {
+   "check": "slide_count",
+   "pass": true,
+   "detail": "4 slides; required 4"
+  },
+  {
+   "check": "text_fits_ladder",
+   "pass": true,
+   "detail": "title ladder 44..20 pt, body ladder 32..14 pt (floor 14); estimated, then verified on the PDF render"
+  },
+  {
+   "check": "figures_aspect_preserved",
+   "pass": true,
+   "detail": "2 figures contain-fitted; max aspect error 0.000%"
+  },
+  {
+   "check": "evidence_mapping",
+   "pass": true,
+   "detail": "5/5 bullets carry a source id; 4 verbatim quotes verified in the source text"
+  },
+  {
+   "check": "speaker_notes",
+   "pass": true,
+   "detail": "4/4 slides with notes"
+  },
+  {
+   "check": "footer_and_slide_number",
+   "pass": true,
+   "detail": "date/footer/slide-number placeholders cloned from each slide's layout (inherited position/style); title slide exempt"
+  },
+  {
+   "check": "pdf_export",
+   "pass": false,
+   "detail": "export unavailable"
+  },
+  {
+   "check": "render_text_on_page",
+   "pass": null,
+   "detail": "not rendered"
+  },
+  {
+   "check": "render_titles_match",
+   "pass": null,
+   "detail": "each slide title found on the matching PDF page; missing: n/a"
+  },
+  {
+   "check": "font_substitution_recorded",
+   "pass": true,
+   "detail": "not rendered"
+  },
+  {
+   "check": "talk_time",
+   "pass": true,
+   "detail": "planned 5.0 min vs 5.0 min"
+  }
+ ],
+ "exceptions": [
+  {
+   "type": "export",
+   "detail": "PDF export unavailable: LibreOffice (soffice) not found"
+  }
+ ]
+}

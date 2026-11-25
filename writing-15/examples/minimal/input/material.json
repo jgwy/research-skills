@@ -1,0 +1,17 @@
+{
+ "case_id": "EX1", "language": "en", "note": "Invented text for demonstrating the tool. Not a real study.",
+ "paragraphs": [
+  {"paragraph_id": "EX1-P001", "section": "Abstract", "kind": "abstract", "text": "We cured a model epoxy at three temperatures and measured tensile strength (TS). Curing at 120 °C gave the highest mean TS."},
+  {"paragraph_id": "EX1-P002", "section": "Introduction", "kind": "paragraph", "text": "Tensile strength (TS) of thermoset resins depends on the degree of cure [1]."},
+  {"paragraph_id": "EX1-P003", "section": "Introduction", "kind": "paragraph", "text": "Higher curing temperature is generally expected to increase TS [2], and we test this expectation here."},
+  {"paragraph_id": "EX1-P004", "section": "Methods", "kind": "paragraph", "text": "Specimens (n = 5 per group) were cured for 2 h at 80, 100 or 120 °C and tested at room temperature."},
+  {"paragraph_id": "EX1-P005", "section": "Results", "kind": "table", "text": "Table 1. Tensile strength by curing temperature. 80 °C | 41.2 ± 3.1 MPa; 100 °C | 48.5 ± 2.7 MPa; 120 °C | 50.1 ± 4.0 MPa"},
+  {"paragraph_id": "EX1-P006", "section": "Results", "kind": "paragraph", "text": "TS increased from 80 to 100 °C; the difference between 100 and 120 °C was not statistically significant (p = 0.41)."},
+  {"paragraph_id": "EX1-P007", "section": "Discussion", "kind": "paragraph", "text": "Our results show that curing at 120 °C is optimal for this resin."},
+  {"paragraph_id": "EX1-P008", "section": "Discussion", "kind": "paragraph", "text": "Only one curing time and a single resin batch were tested, which limits generalisation."}
+ ],
+ "references": [
+  {"ref_id": "EX1-R01", "text": "1. Invented A. Cure kinetics of thermosets. Example Journal. 2001."},
+  {"ref_id": "EX1-R02", "text": "2. Invented B. Moisture uptake of coatings. Example Journal. 2005."}
+ ]
+}

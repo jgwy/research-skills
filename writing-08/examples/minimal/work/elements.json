@@ -1,0 +1,26 @@
+{"steps":[
+ {"id":"S1","name":"Cut cubes","input":"one cheese block","action":"cut into cubes","output":"44 cubes","check":"not reported","src":["EX01-P002"]},
+ {"id":"S2","name":"Fill baths","input":"salt brine","action":"set salt and bath temperature","output":"two baths","check":"not reported","src":["config.json:L1"]},
+ {"id":"S3","name":"Brine cubes","input":"22 cubes per bath","action":"brine with the paddle running","output":"brined cubes","check":"batch status done","src":["EX01-P002","run.txt:L2","run.txt:L3"]},
+ {"id":"S4","name":"Blot and weigh","input":"brined cubes","action":"blot, then weigh","output":"mass change","check":"not reported","src":["notes.txt:L2","notes.txt:L3"]}],
+"setup":[{"id":"E1","item":"rig","value":"cube-rig","src":["config.json:L1","run.txt:L2"],"status":"sourced"}],
+"parameters":[
+ {"id":"P1","name":"paddle speed","value":"34 (settings) vs 47 (session)","unit":"rpm","applies_to":"both baths","src":["config.json:L1","run.txt:L2","run.txt:L3"],"status":"conflict"},
+ {"id":"P2","name":"salt","value":"18","unit":"%","applies_to":"both baths","src":["config.json:L1","run.txt:L2"],"status":"sourced"},
+ {"id":"P3","name":"bath temperature","value":"11","unit":"C","applies_to":"both baths","src":["config.json:L1","run.txt:L2"],"status":"sourced"}],
+"datasets":[{"id":"D1","name":"cheese cubes","version":"","size":"44 cubes","split":"22 per bath","preprocessing":"cut from one block","use":"bath A / bath B","src":["EX01-P002"]}],
+"controls":[{"id":"C1","baseline":"bath A vs bath B","version":"","same_budget":"unknown","metric":"salt uptake as mass change","statistics":"mean of the cubes in a bath","src":["notes.txt:L2"]}],
+"reproducibility":[
+ {"id":"R1","item":"blotting time","value":"","src":["author"],"status":"missing"},
+ {"id":"R2","item":"brining time","value":"","src":["author"],"status":"missing"},
+ {"id":"R3","item":"scale model","value":"","src":["author"],"status":"missing"},
+ {"id":"R4","item":"data access","value":"","src":["author"],"status":"missing"},
+ {"id":"R5","item":"settings file","value":"config.json","src":["config.json:L1"],"status":"sourced"}],
+"limitations":[
+ {"id":"L1","scenario":"All cubes come from one block, so block-to-block variation is not covered","scope":"this block only","src":["EX01-P002"]},
+ {"id":"L2","scenario":"If blotting time varied, surface brine adds to the mass change","scope":"mass-based salt uptake","src":["notes.txt:L3"]},
+ {"id":"L3","scenario":"If the paddle speed differed from the settings, the baths cannot be reproduced from the settings file","scope":"both baths","src":["config.json:L1","run.txt:L2"]}],
+"questions":[
+ {"id":"Q1","topic":"paddle speed","question":"The settings file gives 34 rpm and the session sheet 47 rpm: which was used?","why":"conflict","src":["config.json:L1","run.txt:L2"]},
+ {"id":"Q2","topic":"blotting time","question":"How long were the cubes blotted before weighing?","why":"missing","src":["notes.txt:L3"]}],
+"changes":[]}

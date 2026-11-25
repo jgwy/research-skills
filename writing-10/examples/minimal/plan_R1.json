@@ -1,0 +1,15 @@
+[
+ {
+  "id": "R1.1",
+  "type": "analysis",
+  "severity": "major",
+  "decision": "partial",
+  "tone": "accept",
+  "subrequests": [
+   {"id": "R1.1a", "text": "tone down causal claim", "decision": "accept", "action": "rewritten as association"},
+   {"id": "R1.1b", "text": "report the statistical test", "decision": "partial", "action": "placeholder; test not stated in the material"}
+  ],
+  "changes": ["blue light was associated with greater height"],
+  "evidence": {"need": "statistical test", "status": "author-to-provide", "note": "not in the baseline"}
+ }
+]

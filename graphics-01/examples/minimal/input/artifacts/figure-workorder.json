@@ -1,0 +1,4 @@
+{"figure_id": "figure01", "workorder_type": "editable_relationship_schematic",
+ "required_elements": ["RAP4", "RK2", "MPK9", "SLY1", "ROOTIN", "nucleus"],
+ "edit_request": "v2: rename SLY1 to 'SLY1 repressor'",
+ "export": {"width_mm": 89, "dpi": 600, "formats": ["svg", "pdf", "png"], "font": "Arial"}}

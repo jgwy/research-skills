@@ -1,0 +1,34 @@
+{
+  "case_id": null,
+  "summary": "",
+  "brief": {
+    "title": "",
+    "genre": "public_article | project_application | policy_brief | tech_report | plain_summary | presentation | bilingual | other",
+    "audience": "who exactly will read it",
+    "audience_profile": {
+      "background": "",
+      "purpose": "",
+      "needs": "",
+      "jargon_tolerance": "low|medium|high"
+    },
+    "language": "zh",
+    "length": {
+      "min": null,
+      "max": null,
+      "unit": "han_chars | latin_words | nonspace_chars"
+    },
+    "length_assumption": "write the source of the limit, or the assumption used when none was given"
+  },
+  "term_lock": [],
+  "keep": [],
+  "compress": [],
+  "drop": [],
+  "claims": [],
+  "derived_numbers": [],
+  "genre_mapping": [],
+  "edits": [],
+  "conflicts": [],
+  "material_gaps": [],
+  "human_checks": [],
+  "_help": "Fill every list. Field meanings and a worked example: /skills/weekly-skill/templates/plan.example.json"
+}

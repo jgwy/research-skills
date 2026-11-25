@@ -1,0 +1,375 @@
+{
+ "_about": "Numbered cleaning rules. priority: lower runs first; on conflict the lower number wins and the higher one becomes a review item. action auto = applied and logged in change_log; review = never applied, listed in review_queue; info = reported only. Edit/disable via config.disabled_rules; add text here when you add code.",
+ "version": "1.0.0",
+ "rules": [
+  {
+   "id": "R00",
+   "category": "encoding",
+   "action": "auto",
+   "priority": 0,
+   "rule": "Repair mojibake (UTF-8 read as cp1252/latin-1, e.g. 'Â°C', 'Î¼m') in text cells",
+   "applies_when": "cell contains a typical mojibake sequence and the round-trip decodes cleanly with fewer suspicious characters",
+   "fails_or_escalates_when": "round-trip fails or changes digits -> R00R review"
+  },
+  {
+   "id": "R01",
+   "category": "text",
+   "action": "auto",
+   "priority": 1,
+   "rule": "Unicode NFKC, unicode minus to '-', trim and collapse whitespace in text fields",
+   "applies_when": "always",
+   "fails_or_escalates_when": "none"
+  },
+  {
+   "id": "R10",
+   "category": "mapping",
+   "action": "auto",
+   "priority": 10,
+   "rule": "Map input column to canonical field by synonym/token (resources/field_map.json) or config.field_map",
+   "applies_when": "header matches a synonym; an unmapped id-like column with unique non-empty values becomes the row identity",
+   "fails_or_escalates_when": "two columns claim the same field -> second becomes context, listed in field_mapping.collisions"
+  },
+  {
+   "id": "R11",
+   "category": "unit",
+   "action": "auto",
+   "priority": 11,
+   "rule": "Take unit from column header '(unit)' when the unit cell is empty",
+   "applies_when": "header carries a bracketed unit",
+   "fails_or_escalates_when": "cell has its own unit -> cell wins; disagreement -> R13"
+  },
+  {
+   "id": "R12",
+   "category": "unit",
+   "action": "auto",
+   "priority": 12,
+   "rule": "Split a unit written inside the value cell ('25 °C') into unit",
+   "applies_when": "value cell has trailing text that parses as a unit and the unit cell is empty",
+   "fails_or_escalates_when": "trailing text unknown -> R32"
+  },
+  {
+   "id": "R13",
+   "category": "unit",
+   "action": "review",
+   "priority": 13,
+   "rule": "Unit in value cell / header disagrees with the unit column",
+   "applies_when": "both present and parse to different units",
+   "fails_or_escalates_when": "never auto-resolved"
+  },
+  {
+   "id": "R20",
+   "category": "missing",
+   "action": "auto",
+   "priority": 20,
+   "rule": "Missing tokens (NA, n/a, -, empty, not reported, ...) become empty; nothing is imputed",
+   "applies_when": "cell equals a missing token",
+   "fails_or_escalates_when": "every empty value is also listed in review_queue (low) with the paper line naming the same material, as a place for a human to look; the tool never fills it"
+  },
+  {
+   "id": "R21",
+   "category": "missing",
+   "action": "info",
+   "priority": 21,
+   "rule": "Below-detection tokens (n.d., <LOD, BDL) kept as censored, value empty, qualifier 'nd'",
+   "applies_when": "cell equals a below-detection token",
+   "fails_or_escalates_when": "none"
+  },
+  {
+   "id": "R22",
+   "category": "number",
+   "action": "auto",
+   "priority": 22,
+   "rule": "Number locale: decimal comma/point and thousands separators normalised per config.decimal / per-source / per-row locale",
+   "applies_when": "cell is numeric text",
+   "fails_or_escalates_when": "separator ambiguous -> R23"
+  },
+  {
+   "id": "R23",
+   "category": "number",
+   "action": "review",
+   "priority": 23,
+   "rule": "Ambiguous separator ('2,750' could be 2.75 or 2750) - interpretation not trusted",
+   "applies_when": "single comma (or point) followed by exactly three digits and no locale rule",
+   "fails_or_escalates_when": "never auto-resolved; the interpreted value is marked provisional"
+  },
+  {
+   "id": "R24",
+   "category": "number",
+   "action": "auto",
+   "priority": 24,
+   "rule": "Scientific notation (4.7×10^-5, 4.7E-5, 10^5) to plain float",
+   "applies_when": "cell uses scientific notation",
+   "fails_or_escalates_when": "none"
+  },
+  {
+   "id": "R25",
+   "category": "number",
+   "action": "auto",
+   "priority": 25,
+   "rule": "Range '10-20' / '10 to 20' split into value_min/value_max; no midpoint is invented",
+   "applies_when": "cell is a range",
+   "fails_or_escalates_when": "reversed range -> flagged RANGE_REVERSED"
+  },
+  {
+   "id": "R26",
+   "category": "number",
+   "action": "auto",
+   "priority": 26,
+   "rule": "Qualifier (<, >, <=, >=, ~) moved to the qualifier column, number kept",
+   "applies_when": "cell starts with a qualifier",
+   "fails_or_escalates_when": "none"
+  },
+  {
+   "id": "R27",
+   "category": "number",
+   "action": "auto",
+   "priority": 27,
+   "rule": "Uncertainty '±0.2' or concise '5.23(4)' split into the uncertainty column",
+   "applies_when": "cell carries an uncertainty",
+   "fails_or_escalates_when": "separate uncertainty column disagrees -> review"
+  },
+  {
+   "id": "R28",
+   "category": "number",
+   "action": "review",
+   "priority": 28,
+   "rule": "Unparseable value kept verbatim, value empty",
+   "applies_when": "no number can be read",
+   "fails_or_escalates_when": "never auto-resolved"
+  },
+  {
+   "id": "R30",
+   "category": "unit",
+   "action": "auto",
+   "priority": 30,
+   "rule": "Unit spelling normalised (NFKC, superscripts, µ/u, '·', aliases)",
+   "applies_when": "always",
+   "fails_or_escalates_when": "none"
+  },
+  {
+   "id": "R31",
+   "category": "unit",
+   "action": "auto",
+   "priority": 31,
+   "rule": "Convert to the property's target unit (config.target_units, else the property's most frequent unit); formula and factor logged; result rounded to the input's significant figures, full value kept",
+   "applies_when": "source and target unit have identical dimensions",
+   "fails_or_escalates_when": "different dimensions -> R33; affine scales (°C/°F) use offset formula"
+  },
+  {
+   "id": "R32",
+   "category": "unit",
+   "action": "review",
+   "priority": 32,
+   "rule": "Unknown unit: value kept in its original unit, not converted",
+   "applies_when": "unit text not in resources/units.json or config.unit_aliases",
+   "fails_or_escalates_when": "never auto-resolved"
+  },
+  {
+   "id": "R33",
+   "category": "unit",
+   "action": "review",
+   "priority": 33,
+   "rule": "Dimension mismatch with the property's target unit (e.g. wt% vs at%, mg vs mg/L)",
+   "applies_when": "dims differ",
+   "fails_or_escalates_when": "never auto-resolved: needs scientific judgement"
+  },
+  {
+   "id": "R34",
+   "category": "unit",
+   "action": "review",
+   "priority": 34,
+   "rule": "Missing unit while the property has units elsewhere",
+   "applies_when": "value present, unit empty, property dimensioned",
+   "fails_or_escalates_when": "never guessed"
+  },
+  {
+   "id": "R35",
+   "category": "unit",
+   "action": "review",
+   "priority": 35,
+   "rule": "Unit alias from config.unit_aliases applied to an unrecognised spelling; listed for confirmation. An alias whose key is already a known unit of different dimensions (e.g. ppm -> mg/L) is rejected and the rows stay under R33",
+   "applies_when": "config.unit_aliases key equals the row's unit text",
+   "fails_or_escalates_when": "key is a known unit with other dimensions -> rejected, R33 review"
+  },
+  {
+   "id": "R36",
+   "category": "unit",
+   "action": "auto",
+   "priority": 36,
+   "rule": "Missing unit recovered from the source document: the property name followed by a bracketed unit (a table header such as 'Thermal conductivity (W m-1 K-1)') on a page of the row's own document; accepted only if it has the dimensions of the property's target unit; logged with page and listed (low) for confirmation",
+   "applies_when": "unit cell empty and one consistent header unit found",
+   "fails_or_escalates_when": "no header, several different header units, or wrong dimensions -> R34 review"
+  },
+  {
+   "id": "R37",
+   "category": "unit",
+   "action": "auto",
+   "priority": 37,
+   "rule": "Stated equivalence across bases (config.assumed_equivalences, e.g. ppm = mg/L for dilute aqueous samples) applied only with a basis; the converted value carries the assumption and stays listed (low) for confirmation",
+   "applies_when": "config entry with basis",
+   "fails_or_escalates_when": "no basis -> rejected, R33 review"
+  },
+  {
+   "id": "R40",
+   "category": "synonym",
+   "action": "auto",
+   "priority": 40,
+   "rule": "Name normalisation: case, spaces, hyphens, sub/superscript digits, Greek letters; canonical spelling = most frequent raw spelling in the group",
+   "applies_when": "normalised keys are identical",
+   "fails_or_escalates_when": "none"
+  },
+  {
+   "id": "R41",
+   "category": "synonym",
+   "action": "auto",
+   "priority": 41,
+   "rule": "Synonym table (config.material_synonyms / property_synonyms / resources/synonyms.json) maps a variant to a canonical name",
+   "applies_when": "variant listed with a basis",
+   "fails_or_escalates_when": "listed pair conflicts with another pair -> lower priority source ignored, logged"
+  },
+  {
+   "id": "R42",
+   "category": "synonym",
+   "action": "review",
+   "priority": 42,
+   "rule": "Possible synonym (similar spelling or 'Name (ABBR)' alias) - suggested, not merged",
+   "applies_when": "string similarity >= 0.85 or parenthetical alias",
+   "fails_or_escalates_when": "never auto-merged"
+  },
+  {
+   "id": "R44",
+   "category": "synonym",
+   "action": "auto",
+   "priority": 44,
+   "rule": "Condition values (solvent, method, atmosphere...) normalised with config.context_synonyms and the material seed table before duplicate comparison",
+   "applies_when": "a condition value is a listed variant",
+   "fails_or_escalates_when": "not listed -> values compared as written (can only prevent a merge)"
+  },
+  {
+   "id": "R45",
+   "category": "synonym",
+   "action": "review",
+   "priority": 45,
+   "rule": "Synonym or condition synonym supplied in config (agent/user decision, not a paper-defined alias or seed): applied, and listed for confirmation with its basis",
+   "applies_when": "config.*_synonyms entry used",
+   "fails_or_escalates_when": "no basis given -> severity medium"
+  },
+  {
+   "id": "R46",
+   "category": "text",
+   "action": "auto",
+   "priority": 46,
+   "rule": "Condition values with units shown in the column's dominant unit (310.15 K -> 37 °C in a °C column), raw text kept in ctx_raw and the change log; the duplicate key always compares the physical value",
+   "applies_when": "condition value parses as a quantity of the same dimension as the column's dominant unit",
+   "fails_or_escalates_when": "unparseable or other dimension -> shown as written"
+  },
+  {
+   "id": "R50",
+   "category": "duplicate",
+   "action": "auto",
+   "priority": 50,
+   "rule": "Duplicate record: same source, material, property, context and identical value (after locale/unit normalisation) - one representative kept for statistics, others marked duplicate_of",
+   "applies_when": "all key fields equal",
+   "fails_or_escalates_when": "location differs or precision differs -> R53"
+  },
+  {
+   "id": "R51",
+   "category": "duplicate",
+   "action": "auto",
+   "priority": 51,
+   "rule": "Paper-supported duplicate: an equal-value candidate pair (equal at the coarser precision, location wording differs, or a condition missing on one side) where the kept row's value is found in the source document and no condition conflicts -> merged like R50, with the evidence page; no review item",
+   "applies_when": "candidate pair + kept row located in its source document",
+   "fails_or_escalates_when": "neither row located, or values only equal after an unknown/assumed unit -> R53 review"
+  },
+  {
+   "id": "R52",
+   "category": "duplicate",
+   "action": "review",
+   "priority": 52,
+   "rule": "Conflict: same source, material, property and context but different values - all rows kept, no value chosen",
+   "applies_when": "values differ beyond precision",
+   "fails_or_escalates_when": "never auto-resolved (scientific adjudication)"
+  },
+  {
+   "id": "R53",
+   "category": "duplicate",
+   "action": "review",
+   "priority": 53,
+   "rule": "Candidate duplicate: equal value but context/location missing on one side, or equal only at coarser precision, or value missing on one side",
+   "applies_when": "partial key agreement",
+   "fails_or_escalates_when": "never auto-merged"
+  },
+  {
+   "id": "R54",
+   "category": "duplicate",
+   "action": "info",
+   "priority": 54,
+   "rule": "Repeat measurement: same material and property under different conditions or from different sources - kept as separate rows",
+   "applies_when": "context or source differs",
+   "fails_or_escalates_when": "none"
+  },
+  {
+   "id": "R55",
+   "category": "duplicate",
+   "action": "auto",
+   "priority": 55,
+   "rule": "Statistics guard: rows with an unresolved high-severity flag (unknown or mismatched unit, missing unit, out of bounds, unparseable, conflict value not found in the source document while its counterpart is) and the less complete row of an equal-value candidate pair get include_in_stats=0 with a stats_exclusion_reason; they stay in cleaned_table and in the review queue",
+   "applies_when": "flag present",
+   "fails_or_escalates_when": "conflict where neither or both values are found in the document -> both stay counted and flagged"
+  },
+  {
+   "id": "R56",
+   "category": "duplicate",
+   "action": "info",
+   "priority": 56,
+   "rule": "Decision record: repeat measurements kept separate (which condition differs) and censored values kept empty are listed in the review queue as info items, so every merge/non-merge decision is visible",
+   "applies_when": "same source/material/property with different conditions; below-detection token",
+   "fails_or_escalates_when": "none"
+  },
+  {
+   "id": "R60",
+   "category": "range",
+   "action": "review",
+   "priority": 60,
+   "rule": "Out of bounds: config.bounds, or physically impossible (negative mass/length/amount/time, T < 0 K, fraction < 0 or > 100 %)",
+   "applies_when": "bound violated",
+   "fails_or_escalates_when": "none"
+  },
+  {
+   "id": "R61",
+   "category": "range",
+   "action": "review",
+   "priority": 61,
+   "rule": "Magnitude outlier: >= 500x from the property's median after conversion (possible prefix/unit error)",
+   "applies_when": "group has >= 3 numeric values",
+   "fails_or_escalates_when": "never auto-corrected"
+  },
+  {
+   "id": "R70",
+   "category": "provenance",
+   "action": "info",
+   "priority": 70,
+   "rule": "Source locate: the raw number literal searched in the provided PDF/text, page recorded",
+   "applies_when": "a document is provided",
+   "fails_or_escalates_when": "not found -> listed as not located (not an error by itself)"
+  },
+  {
+   "id": "R71",
+   "category": "provenance",
+   "action": "review",
+   "priority": 71,
+   "rule": "Row lacks source_id or source_location",
+   "applies_when": "field empty",
+   "fails_or_escalates_when": "none"
+  },
+  {
+   "id": "R72",
+   "category": "provenance",
+   "action": "auto",
+   "priority": 72,
+   "rule": "Fill a missing source id / location from case-level metadata (config.default_source_id / default_location, taken from case.json)",
+   "applies_when": "row field empty and the case states the source for the whole table",
+   "fails_or_escalates_when": "rows carry their own source -> never overwritten"
+  }
+ ]
+}

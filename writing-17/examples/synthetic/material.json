@@ -1,0 +1,68 @@
+{
+ "case_id": "S01",
+ "paper_id": "S01-SYNTHETIC",
+ "title": "EXAMPLE ONLY - invented mulch trial (not a real paper)",
+ "note": "Fully synthetic material written for the skill's example. All numbers are invented.",
+ "paragraphs": [
+  {
+   "paragraph_id": "S01-P001",
+   "type": "paragraph",
+   "section": "Abstract",
+   "text": "EXAMPLE ONLY - invented study, not a real paper. We tested whether straw mulch and black plastic mulch reduce soil water loss in drip-irrigated tomato plots compared with bare soil. Over one 90-day season, straw mulch kept mean soil moisture at 24.1% versus 18.6% for bare soil and raised marketable yield by 18%."
+  },
+  {
+   "paragraph_id": "S01-P002",
+   "type": "paragraph",
+   "section": "Introduction",
+   "text": "Smallholder tomato growers in semi-arid areas lose a large share of irrigation water to evaporation from bare soil. Mulching is widely recommended, but few field trials compare organic and plastic mulch under the same drip schedule."
+  },
+  {
+   "paragraph_id": "S01-P003",
+   "type": "paragraph",
+   "section": "Introduction",
+   "text": "Our question was whether either mulch lowers evaporative loss enough to cut irrigation volume without lowering yield, and whether the two mulch types differ."
+  },
+  {
+   "paragraph_id": "S01-P004",
+   "type": "paragraph",
+   "section": "Methods",
+   "text": "Twelve plots of 4 x 6 m were assigned at random to bare soil, straw mulch (5 cm layer) or black plastic mulch, four plots per treatment. All plots received the same drip schedule of 3 L per plant every second day."
+  },
+  {
+   "paragraph_id": "S01-P005",
+   "type": "paragraph",
+   "section": "Methods",
+   "text": "Volumetric soil moisture was logged at 10 cm depth every hour with capacitance probes. Marketable yield was weighed at each harvest. Treatments were compared with one-way ANOVA; p < 0.05 was taken as significant."
+  },
+  {
+   "paragraph_id": "S01-P006",
+   "type": "paragraph",
+   "section": "Results",
+   "text": "Straw mulch kept mean soil moisture highest (Table 1). Plastic mulch also raised moisture compared with bare soil. Moisture under straw and plastic did not differ significantly (p = 0.21)."
+  },
+  {
+   "paragraph_id": "S01-P007",
+   "type": "table",
+   "section": "Results",
+   "text": "Table 1. Season means per treatment (n = 4 plots each). | Treatment | Soil moisture (%) | Marketable yield (t/ha) | Max soil temperature (°C) | | Bare soil | 18.6 | 52.0 | 31.4 | | Straw mulch | 24.1 | 61.4 | 27.9 | | Plastic mulch | 22.8 | 58.2 | 35.6 |"
+  },
+  {
+   "paragraph_id": "S01-P008",
+   "type": "paragraph",
+   "section": "Results",
+   "text": "Yield rose by 18% under straw mulch and by 12% under plastic mulch relative to bare soil. Plastic mulch raised the maximum soil temperature by 30%."
+  },
+  {
+   "paragraph_id": "S01-P009",
+   "type": "paragraph",
+   "section": "Discussion",
+   "text": "Straw mulch gave the best combination of moisture retention and yield, probably because it also kept the soil cooler. Plastic mulch retained water nearly as well but heated the root zone."
+  },
+  {
+   "paragraph_id": "S01-P010",
+   "type": "paragraph",
+   "section": "Discussion",
+   "text": "The trial ran for a single season at one site, and irrigation volume was fixed, so we could not test whether mulching allows irrigation to be reduced. Soil moisture was measured at one depth only."
+  }
+ ]
+}

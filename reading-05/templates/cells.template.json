@@ -1,0 +1,5 @@
+[
+ {"field": "main_result", "value": "73.4", "unit": "%", "context": "substrate X, 80 C, 2 bar, 4 h; vs uncatalysed control", "status": "reported", "pid": "P007", "quote": "the yield reached 73.4% after 4 h at 80 C"},
+ {"field": "limitations", "value": "", "unit": "", "context": "", "status": "not_reported", "searched": "limitation|drawback|future work", "note": "no limitation statement in the text"},
+ {"field": "conditions", "value": "80 C; 2 bar; 0.5 mol%", "unit": "C; bar; mol%", "context": "", "status": "conflict_within_doc", "pid": "P004", "quote": "loading of 0.5 mol%", "value2": "80 C; 2 bar; 1.0 mol%", "pid2": "P009", "quote2": "loading of 1.0 mol%", "note": "methods and table disagree"}
+]

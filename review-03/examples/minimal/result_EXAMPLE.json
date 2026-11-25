@@ -1,0 +1,737 @@
+{
+ "_EXAMPLE": "EXAMPLE OUTPUT for the invented example manuscript, produced by the bundled scripts; not a case result",
+ "case_id": "EXAMPLE-01",
+ "status": "completed",
+ "review_report": {
+  "task": "研究方法与统计审查 (research methods and statistics review)",
+  "scope": "Research design, variable definitions, statistical methods, sample size and results reporting.",
+  "summary": {
+   "findings": 3,
+   "by_severity": {
+    "critical": 0,
+    "major": 1,
+    "minor": 2,
+    "suggestion": 0
+   },
+   "by_nature": {
+    "factual_error": 0,
+    "inconsistency": 1,
+    "insufficient_evidence": 1,
+    "method_flaw": 0,
+    "reporting_gap": 1,
+    "norm_issue": 0,
+    "suggestion": 0
+   },
+   "by_facet": {
+    "DS": 0,
+    "VA": 0,
+    "SM": 0,
+    "SS": 0,
+    "RR": 2,
+    "OT": 1
+   },
+   "needs_review": 0,
+   "checklist": {
+    "pass": 7,
+    "issue": 7,
+    "needs_review": 4,
+    "not_applicable": 3,
+    "not_checked": 0
+   }
+  },
+  "findings": [
+   {
+    "id": "F03",
+    "facet": "OT",
+    "check": "OT2",
+    "title": "Conclusion generalised from one cell type at one temperature to all lithium-ion batteries",
+    "nature": "insufficient_evidence",
+    "severity": "major",
+    "severity_basis": "the headline conclusion exceeds the tested conditions; fixable by narrowing the claim",
+    "location": {
+     "pid": "EX-P01",
+     "sentence": 3,
+     "page": null,
+     "section": "Abstract",
+     "locator": "EX-P01#s3 §Abstract"
+    },
+    "quote": "Fast charging therefore shortens the life of all lithium-ion batteries.",
+    "quote_check": "verbatim",
+    "evidence": [
+     {
+      "pid": "EX-P03",
+      "quote": "Ten pouch cells of one type (nominal 5 Ah) were bought from one supplier",
+      "role": "scope of the data",
+      "sentence": 1,
+      "page": null,
+      "quote_check": "verbatim"
+     }
+    ],
+    "reasoning": "one cell model, one supplier, 23 °C, two charge rates and five cells per group cannot support a statement about all chemistries and formats",
+    "revision": "Replace with 'In this cell type at 23 °C, 3C charging reduced capacity retention after 640 cycles compared with 1C.'",
+    "confidence": "high",
+    "status": "confirmed"
+   },
+   {
+    "id": "F01",
+    "facet": "RR",
+    "check": "RR2",
+    "title": "Group comparison reported with p < 0.05 but no named test, statistic or CI",
+    "nature": "reporting_gap",
+    "severity": "minor",
+    "severity_basis": "recomputation from the means/SDs confirms a large difference, so the conclusion stands; the report cannot be checked as written",
+    "location": {
+     "pid": "EX-P04",
+     "sentence": 1,
+     "page": null,
+     "section": "Methods > Statistical analysis",
+     "locator": "EX-P04#s1 §Methods > Statistical analysis"
+    },
+    "quote": "Final capacity retention was compared between groups.",
+    "quote_check": "verbatim",
+    "evidence": [
+     {
+      "pid": "EX-P05",
+      "quote": "mean retention was 82% (SD 2) at 1C and 67% (SD 4) at 3C (p < 0.05)",
+      "role": "result",
+      "sentence": 1,
+      "page": null,
+      "quote_check": "verbatim"
+     }
+    ],
+    "reasoning": "no test named, no statistic, no CI, software 'a spreadsheet program' without version; Welch t from 82/2/5 vs 67/4/5 = 15/sqrt(0.8+3.2) = 7.5 (df about 5.9), consistent with p < 0.05",
+    "revision": "State 'Welch t-test, t = 7.5, df about 5.9' (or the test actually used), give the mean difference with 95% CI and the software and version.",
+    "confidence": "high",
+    "status": "confirmed",
+    "absence_check": {
+     "terms": [
+      "t-test|Welch|Mann|ANOVA|Wilcoxon",
+      "confidence interval|95% CI"
+     ],
+     "hits": [],
+     "searched": null
+    }
+   },
+   {
+    "id": "F02",
+    "facet": "RR",
+    "check": "RR3",
+    "title": "Capacity measurement rate differs between methods and the table caption",
+    "nature": "inconsistency",
+    "severity": "minor",
+    "severity_basis": "retention values depend on the measurement rate, but both groups were measured the same way; fixable by correcting one place",
+    "location": {
+     "pid": "EX-P03",
+     "sentence": 2,
+     "page": null,
+     "section": "Methods",
+     "locator": "EX-P03#s2 §Methods"
+    },
+    "quote": "capacity was measured every 80 cycles at 0.2C",
+    "quote_check": "verbatim",
+    "evidence": [
+     {
+      "pid": "EX-P06",
+      "quote": "capacity measured at 0.5C",
+      "role": "conflicting value",
+      "sentence": 2,
+      "page": null,
+      "quote_check": "verbatim"
+     }
+    ],
+    "reasoning": "methods state 0.2C capacity checks; the Table 1 caption says 0.5C; a higher rate gives lower apparent capacity",
+    "revision": "State the rate actually used in both places, e.g. Table 1 caption: 'capacity measured at 0.2C'.",
+    "confidence": "high",
+    "status": "confirmed"
+   }
+  ],
+  "severity_scale": {
+   "critical": "invalidates or reverses a main conclusion, or is a serious integrity/ethics breach; cannot be fixed by rewording",
+   "major": "weakens a main conclusion, its reproducibility or its compliance; fixable with added analysis, data, statements or substantially narrowed claims",
+   "minor": "local reporting, consistency or clarity problem that does not change a conclusion; fixable by editing",
+   "suggestion": "optional improvement; nothing is wrong as written"
+  },
+  "nature_scale": {
+   "factual_error": "a statement contradicted by the manuscript's own data/tables or by the cited/supplied source",
+   "inconsistency": "two places in the material disagree (abstract vs results, text vs table, terms, n)",
+   "insufficient_evidence": "a claim stronger than the evidence shown (overreach, causal from association, uncited or mis-cited support)",
+   "method_flaw": "the design/analysis itself cannot answer the question as done",
+   "reporting_gap": "the method may be fine but a required item is not reported",
+   "norm_issue": "academic-norm / compliance problem (declarations, ethics, consent, licensing, citation format, privacy)",
+   "suggestion": "advisory improvement, not a defect"
+  },
+  "facet_coverage": [
+   {
+    "facet": "DS",
+    "name": "Study design",
+    "findings": 0,
+    "by_severity": {},
+    "checks": {
+     "DS1": "pass",
+     "DS2": "pass",
+     "DS3": "needs_review",
+     "DS4": "pass"
+    }
+   },
+   {
+    "facet": "VA",
+    "name": "Variable definitions",
+    "findings": 0,
+    "by_severity": {},
+    "checks": {
+     "VA1": "pass",
+     "VA2": "issue",
+     "VA3": "not_applicable",
+     "VA4": "pass"
+    }
+   },
+   {
+    "facet": "SM",
+    "name": "Statistical methods",
+    "findings": 0,
+    "by_severity": {},
+    "checks": {
+     "SM1": "issue",
+     "SM2": "not_applicable",
+     "SM3": "needs_review",
+     "SM4": "issue"
+    }
+   },
+   {
+    "facet": "SS",
+    "name": "Sample size and power",
+    "findings": 0,
+    "by_severity": {},
+    "checks": {
+     "SS1": "needs_review",
+     "SS2": "pass"
+    }
+   },
+   {
+    "facet": "RR",
+    "name": "Results reporting",
+    "findings": 2,
+    "by_severity": {
+     "minor": 2
+    },
+    "checks": {
+     "RR1": "issue",
+     "RR2": "issue",
+     "RR3": "issue",
+     "RR4": "not_applicable"
+    }
+   },
+   {
+    "facet": "OT",
+    "name": "Other required categories",
+    "findings": 1,
+    "by_severity": {
+     "major": 1
+    },
+    "checks": {
+     "OT1": "pass",
+     "OT2": "issue",
+     "OT3": "needs_review"
+    }
+   }
+  ]
+ },
+ "evidence_and_boundaries": {
+  "manuscript_version": [
+   {
+    "source_id": "EX",
+    "role": "manuscript",
+    "file": "material.json",
+    "title": "EXAMPLE: Fast charging and capacity fade of pouch cells in a bench test (invented)",
+    "n_paragraphs": 12,
+    "sha256_16": "18111248a2e30480"
+   }
+  ],
+  "distinction": {
+   "errors_and_inconsistencies": [
+    "F02"
+   ],
+   "insufficient_evidence": [
+    "F03"
+   ],
+   "method_and_reporting": [
+    "F01"
+   ],
+   "norm_issues": [],
+   "suggestions": []
+  },
+  "evidence_index": [
+   {
+    "finding": "F03",
+    "locator": "EX-P01#s3 §Abstract",
+    "quote": "Fast charging therefore shortens the life of all lithium-ion batteries.",
+    "quote_check": "verbatim"
+   },
+   {
+    "finding": "F01",
+    "locator": "EX-P04#s1 §Methods > Statistical analysis",
+    "quote": "Final capacity retention was compared between groups.",
+    "quote_check": "verbatim"
+   },
+   {
+    "finding": "F02",
+    "locator": "EX-P03#s2 §Methods",
+    "quote": "capacity was measured every 80 cycles at 0.2C",
+    "quote_check": "verbatim"
+   }
+  ],
+  "pending_review": [
+   {
+    "kind": "check",
+    "id": "DS3",
+    "title": "Blinding and bias control (selection, measurement, confounding)",
+    "why": "allocation of cells and tester channels not described"
+   },
+   {
+    "kind": "check",
+    "id": "SM3",
+    "title": "Repeated measures / clustering / interaction handled",
+    "why": "repeated capacity measurements analysed only at the last check"
+   },
+   {
+    "kind": "check",
+    "id": "SS1",
+    "title": "A priori sample size with effect size source, alpha and power",
+    "why": "no basis given for five cells per group"
+   },
+   {
+    "kind": "check",
+    "id": "OT3",
+    "title": "Ethics / registration / data availability relevant to the design",
+    "why": "deposit announced, accession pending"
+   }
+  ],
+  "material_limits": [
+   "EX-P07: figure image not viewable; only its caption was reviewed: Fig 1. Cell construction diagram reproduced from the supplier's datasheet."
+  ],
+  "compliance_register": [
+   {
+    "statement": "data_availability",
+    "found_at": [
+     "EX-P09#s1"
+    ],
+    "elements_present": {
+     "repository": "archive"
+    },
+    "elements_not_seen": [
+     "identifier",
+     "on_request",
+     "within_paper"
+    ]
+   },
+   {
+    "statement": "ethics_approval",
+    "found_at": [],
+    "elements_present": {},
+    "elements_not_seen": [
+     "committee",
+     "approval_id",
+     "date"
+    ]
+   },
+   {
+    "statement": "informed_consent",
+    "found_at": [],
+    "elements_present": {},
+    "elements_not_seen": [
+     "form",
+     "who",
+     "waiver"
+    ]
+   },
+   {
+    "statement": "animal_welfare",
+    "found_at": [],
+    "elements_present": {},
+    "elements_not_seen": [
+     "guideline",
+     "committee",
+     "humane_endpoints"
+    ]
+   },
+   {
+    "statement": "trial_registration",
+    "found_at": [],
+    "elements_present": {},
+    "elements_not_seen": [
+     "registry_id"
+    ]
+   },
+   {
+    "statement": "competing_interests",
+    "found_at": [
+     "EX-P09#s2"
+    ],
+    "elements_present": {
+     "none_declared": "declare no"
+    },
+    "elements_not_seen": [
+     "disclosed_ties"
+    ]
+   },
+   {
+    "statement": "funding",
+    "found_at": [],
+    "elements_present": {},
+    "elements_not_seen": [
+     "grant_id",
+     "funder_role",
+     "no_funding"
+    ]
+   },
+   {
+    "statement": "author_contributions",
+    "found_at": [],
+    "elements_present": {},
+    "elements_not_seen": [
+     "roles"
+    ]
+   },
+   {
+    "statement": "third_party_material",
+    "found_at": [
+     "EX-P07#s2"
+    ],
+    "elements_present": {},
+    "elements_not_seen": [
+     "permission",
+     "licence"
+    ]
+   }
+  ]
+ },
+ "result_status": {
+  "overall": "completed",
+  "reason": "every checklist item has a status; every quote located verbatim",
+  "pass": [
+   "DS1",
+   "DS2",
+   "DS4",
+   "VA1",
+   "VA4",
+   "SS2",
+   "OT1"
+  ],
+  "issue": [
+   "VA2",
+   "SM1",
+   "SM4",
+   "RR1",
+   "RR2",
+   "RR3",
+   "OT2"
+  ],
+  "needs_review": [
+   "DS3",
+   "SM3",
+   "SS1",
+   "OT3"
+  ],
+  "not_applicable": [
+   "VA3",
+   "SM2",
+   "RR4"
+  ],
+  "not_checked": [],
+  "checklist": [
+   {
+    "check_id": "DS1",
+    "facet": "DS",
+    "facet_name": "Study design",
+    "item": "Design type matches the research question",
+    "status": "pass",
+    "findings": [],
+    "note": "two-arm bench comparison fits the question",
+    "loc": "EX-P03#s1"
+   },
+   {
+    "check_id": "DS2",
+    "facet": "DS",
+    "facet_name": "Study design",
+    "item": "Control/comparator and group allocation",
+    "status": "pass",
+    "findings": [],
+    "note": "1C group is the comparator",
+    "loc": "EX-P03#s1"
+   },
+   {
+    "check_id": "DS3",
+    "facet": "DS",
+    "facet_name": "Study design",
+    "item": "Blinding and bias control (selection, measurement, confounding)",
+    "status": "needs_review",
+    "findings": [],
+    "note": "allocation of cells and tester channels not described",
+    "loc": "EX-P03#s1"
+   },
+   {
+    "check_id": "DS4",
+    "facet": "DS",
+    "facet_name": "Study design",
+    "item": "Primary outcome / hypothesis stated in advance",
+    "status": "pass",
+    "findings": [],
+    "note": "question stated in EX-P02#s3",
+    "loc": "EX-P02#s3"
+   },
+   {
+    "check_id": "VA1",
+    "facet": "VA",
+    "facet_name": "Variable definitions",
+    "item": "Exposure, outcome and covariates defined with measurement method",
+    "status": "pass",
+    "findings": [],
+    "note": "capacity checks every 80 cycles",
+    "loc": "EX-P03#s2"
+   },
+   {
+    "check_id": "VA2",
+    "facet": "VA",
+    "facet_name": "Variable definitions",
+    "item": "Cut-points, units and coding justified and consistent",
+    "status": "issue",
+    "findings": [
+     "F02"
+    ],
+    "note": "measurement rate differs (see F02)",
+    "loc": "EX-P06"
+   },
+   {
+    "check_id": "VA3",
+    "facet": "VA",
+    "facet_name": "Variable definitions",
+    "item": "Missing-data handling stated",
+    "status": "not_applicable",
+    "findings": [],
+    "note": "all cells completed the test",
+    "loc": "EX-P05#s2"
+   },
+   {
+    "check_id": "VA4",
+    "facet": "VA",
+    "facet_name": "Variable definitions",
+    "item": "Variable type matches the statistical model",
+    "status": "pass",
+    "findings": [],
+    "note": "continuous outcome, two groups",
+    "loc": ""
+   },
+   {
+    "check_id": "SM1",
+    "facet": "SM",
+    "facet_name": "Statistical methods",
+    "item": "Test/model matches data structure, distribution and independence",
+    "status": "issue",
+    "findings": [
+     "F01"
+    ],
+    "note": "test not named (see F01)",
+    "loc": "EX-P04#s1"
+   },
+   {
+    "check_id": "SM2",
+    "facet": "SM",
+    "facet_name": "Statistical methods",
+    "item": "Multiple comparisons handled",
+    "status": "not_applicable",
+    "findings": [],
+    "note": "one comparison",
+    "loc": ""
+   },
+   {
+    "check_id": "SM3",
+    "facet": "SM",
+    "facet_name": "Statistical methods",
+    "item": "Repeated measures / clustering / interaction handled",
+    "status": "needs_review",
+    "findings": [],
+    "note": "repeated capacity measurements analysed only at the last check",
+    "loc": "EX-P04#s1"
+   },
+   {
+    "check_id": "SM4",
+    "facet": "SM",
+    "facet_name": "Statistical methods",
+    "item": "Assumption checks or sensitivity analyses reported; software stated",
+    "status": "issue",
+    "findings": [
+     "F01"
+    ],
+    "note": "software without version (part of F01)",
+    "loc": "EX-P04#s2"
+   },
+   {
+    "check_id": "SS1",
+    "facet": "SS",
+    "facet_name": "Sample size and power",
+    "item": "A priori sample size with effect size source, alpha and power",
+    "status": "needs_review",
+    "findings": [],
+    "note": "no basis given for five cells per group",
+    "loc": "EX-P03#s1"
+   },
+   {
+    "check_id": "SS2",
+    "facet": "SS",
+    "facet_name": "Sample size and power",
+    "item": "Actual vs planned sample, exclusions and attrition reported",
+    "status": "pass",
+    "findings": [],
+    "note": "ten cells planned and all analysed",
+    "loc": "EX-P05#s2"
+   },
+   {
+    "check_id": "RR1",
+    "facet": "RR",
+    "facet_name": "Results reporting",
+    "item": "Effect sizes with confidence intervals",
+    "status": "issue",
+    "findings": [
+     "F01"
+    ],
+    "note": "no CI (see F01)",
+    "loc": "EX-P05#s1"
+   },
+   {
+    "check_id": "RR2",
+    "facet": "RR",
+    "facet_name": "Results reporting",
+    "item": "Exact p values with test statistics / degrees of freedom",
+    "status": "issue",
+    "findings": [
+     "F01"
+    ],
+    "note": "",
+    "loc": ""
+   },
+   {
+    "check_id": "RR3",
+    "facet": "RR",
+    "facet_name": "Results reporting",
+    "item": "Tables/figures agree with the text and the abstract",
+    "status": "issue",
+    "findings": [
+     "F02"
+    ],
+    "note": "",
+    "loc": ""
+   },
+   {
+    "check_id": "RR4",
+    "facet": "RR",
+    "facet_name": "Results reporting",
+    "item": "Reporting guideline items for the design (CONSORT/STROBE/ARRIVE/...)",
+    "status": "not_applicable",
+    "findings": [],
+    "note": "no reporting guideline covers battery bench tests",
+    "loc": ""
+   },
+   {
+    "check_id": "OT1",
+    "facet": "OT",
+    "facet_name": "Other required categories",
+    "item": "Methods borrowed from others are cited (citation support)",
+    "status": "pass",
+    "findings": [],
+    "note": "methods are standard and need no borrowed citation",
+    "loc": ""
+   },
+   {
+    "check_id": "OT2",
+    "facet": "OT",
+    "facet_name": "Other required categories",
+    "item": "Conclusions do not exceed what the statistics show (significance vs importance, causal wording)",
+    "status": "issue",
+    "findings": [
+     "F03"
+    ],
+    "note": "",
+    "loc": ""
+   },
+   {
+    "check_id": "OT3",
+    "facet": "OT",
+    "facet_name": "Other required categories",
+    "item": "Ethics / registration / data availability relevant to the design",
+    "status": "needs_review",
+    "findings": [],
+    "note": "deposit announced, accession pending",
+    "loc": "EX-P09#s1"
+   }
+  ]
+ },
+ "status_reason": "every checklist item has a status; every quote located verbatim",
+ "uncertainties": [
+  {
+   "type": "needs_review",
+   "kind": "check",
+   "id": "DS3",
+   "title": "Blinding and bias control (selection, measurement, confounding)",
+   "why": "allocation of cells and tester channels not described"
+  },
+  {
+   "type": "needs_review",
+   "kind": "check",
+   "id": "SM3",
+   "title": "Repeated measures / clustering / interaction handled",
+   "why": "repeated capacity measurements analysed only at the last check"
+  },
+  {
+   "type": "needs_review",
+   "kind": "check",
+   "id": "SS1",
+   "title": "A priori sample size with effect size source, alpha and power",
+   "why": "no basis given for five cells per group"
+  },
+  {
+   "type": "needs_review",
+   "kind": "check",
+   "id": "OT3",
+   "title": "Ethics / registration / data availability relevant to the design",
+   "why": "deposit announced, accession pending"
+  },
+  {
+   "type": "material_limit",
+   "detail": "EX-P07: figure image not viewable; only its caption was reviewed: Fig 1. Cell construction diagram reproduced from the supplier's datasheet."
+  },
+  {
+   "type": "scope",
+   "detail": "Judged only from the supplied material; cited papers that were not supplied are not read, so citation-support judgements about them rely on the reference entry and the citing sentence and are marked needs_review."
+  },
+  {
+   "type": "scope",
+   "detail": "Figures are images the model cannot view; figure content is judged from captions and text only."
+  },
+  {
+   "type": "scope",
+   "detail": "Retraction/correction status and journal policies are not looked up online; only what the material states is used."
+  },
+  {
+   "type": "scope",
+   "detail": "Out of scope: language polishing, translation, plagiarism/similarity checking, typesetting, re-analysis of raw data."
+  }
+ ],
+ "run_record": {
+  "kit": "review-kit 2.0.0",
+  "profile": "methods-statistics-review",
+  "finalized_at": "2026-11-23T17:40:59Z",
+  "seconds_since_ingest": 0,
+  "validation": {
+   "errors": [],
+   "warnings": [],
+   "auto_corrections": []
+  },
+  "method": "ingest.py (located paragraphs) -> scan.py (deterministic candidates) -> agent reads the manuscript and records findings/checks -> finalize.py (verbatim quote location, absence grep, enum normalisation, checklist completion, contract mapping)"
+ },
+ "deliverables": {
+  "report_markdown": "/app/output/review_report.md",
+  "findings_csv": "/app/output/findings.csv",
+  "checklist_csv": "/app/output/checklist.csv",
+  "validation": "/app/output/review_checks.json"
+ }
+}

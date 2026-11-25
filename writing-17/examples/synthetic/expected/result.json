@@ -1,0 +1,819 @@
+{
+  "case_id": "EXAMPLE-S01",
+  "deliverable": {
+    "type": "evidence-anchored mind map",
+    "title": "示例（虚构材料）覆盖物与滴灌番茄土壤水分：论文结构导图",
+    "purpose": "EXAMPLE ONLY。演示证据导图写法；材料与数字均为虚构",
+    "audience": "田间技术员",
+    "map_type": "paper",
+    "status": "completed",
+    "editable_files": {
+      "md": "/app/output/mindmap.md",
+      "opml": "/app/output/mindmap.opml",
+      "mm": "/app/output/mindmap.mm",
+      "xmind": "/app/output/mindmap.xmind",
+      "mermaid": "/app/output/mindmap.mmd",
+      "dot": "/app/output/mindmap.dot",
+      "drawio": "/app/output/mindmap.drawio",
+      "outline_source": "/app/output/map.outline.md",
+      "json": "/app/output/mindmap.json"
+    },
+    "previews": {
+      "svg": "/app/output/mindmap.svg",
+      "png": "/app/output/mindmap.png",
+      "pdf": "/app/output/mindmap.pdf"
+    },
+    "report": "/app/output/mindmap_report.md",
+    "stats": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 1,
+      "nodes": 24,
+      "content_nodes": 17,
+      "depth": 2,
+      "main_branches": 6,
+      "relations": 5,
+      "nodes_with_verified_quote": 14,
+      "nodes_with_evidence": 17,
+      "basis_counts": {
+        "F": 13,
+        "S": 5,
+        "I": 0,
+        "N": 6
+      },
+      "role_counts": {
+        "ROOT": 1,
+        "Q": 2,
+        "K": 2,
+        "M": 1,
+        "E": 2,
+        "D": 1,
+        "R": 5,
+        "C": 1,
+        "L": 3,
+        "S": 6
+      },
+      "auto_repairs": 0
+    },
+    "outline_markdown": "---\ntitle: 示例（虚构材料）覆盖物与滴灌番茄土壤水分：论文结构导图\nmarkmap:\n  colorFreezeLevel: 2\n---\n# 覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例）\n\n## 研究问题\n- 覆盖能否在不减产的前提下降低蒸发损失 `〔S01-P003 · 事实〕`\n- 秸秆与黑膜两种覆盖是否有差异 `〔S01-P003 · 事实〕`\n\n## 方法\n- 处理：秸秆覆盖（5 cm 层）或黑色地膜，对照为裸土 `〔S01-P004 · 事实〕`\n- 十二个 4 x 6 m 小区，随机分为裸土、秸秆、黑膜，各 4 个 `〔S01-P004 · 事实〕`\n- 统一滴灌：每株 3 L，隔日一次 `〔S01-P004 · 事实〕`\n- 10 cm 深度逐时测体积含水量；单因素 ANOVA，p < 0.05 `〔S01-P005 · 事实〕`\n\n## 关键结果\n- 土壤含水量：裸土 18.6%，秸秆 24.1%，黑膜 22.8% `〔S01-P007 · 概括〕`\n- 产量：裸土 52.0、秸秆 61.4、黑膜 58.2 t/ha `〔S01-P007 · 概括〕`\n- 最高土温：裸土 31.4、秸秆 27.9、黑膜 35.6 °C `〔S01-P007 · 概括〕`\n- 产量较裸土：秸秆 +18%，黑膜 +12% `〔S01-P008 · 事实〕`\n- 秸秆与黑膜含水量差异不显著（p = 0.21） `〔S01-P006 · 事实〕`\n\n## 结论\n- 秸秆覆盖兼顾保水与增产，可能因其降低土温 `〔S01-P009 · 事实〕`\n\n## 局限与空白\n- 单季单点试验 `〔S01-P010 · 事实〕`\n- 灌水量固定，无法检验覆盖能否减少灌水 `〔S01-P010 · 事实〕`\n- 仅测一个深度 `〔S01-P010 · 事实〕`\n\n## 使用要点\n- 研究问题中的减少灌水未被检验，不能引用为已证实 `〔S01-P010 · 概括〕`\n- 秸秆降温是作者推测的机制，引用时注明 `〔S01-P009 · 概括〕`\n\n## 跨分支关系\n- 土壤含水量：裸土 18.6%，秸秆 24.1%，黑膜 22.8% → **支持** → 秸秆覆盖兼顾保水与增产，可能因其降低土温 `〔S01-P006〕`\n- 产量较裸土：秸秆 +18%，黑膜 +12% → **支持** → 秸秆覆盖兼顾保水与增产，可能因其降低土温 `〔S01-P009〕`\n- 秸秆与黑膜含水量差异不显著（p = 0.21） → **针对** → 秸秆与黑膜两种覆盖是否有差异 `〔S01-P006〕`\n- 最高土温：裸土 31.4、秸秆 27.9、黑膜 35.6 °C → **支持 (推断)** → 秸秆覆盖兼顾保水与增产，可能因其降低土温\n- 灌水量固定，无法检验覆盖能否减少灌水 → **限制** → 覆盖能否在不减产的前提下降低蒸发损失 `〔S01-P010〕`\n",
+    "relations": [
+      "土壤含水量：裸土 18.6%，秸秆 24.1%，黑膜 22.8% -[supports]-> 秸秆覆盖兼顾保水与增产，可能因其降低土温 (S01-P006)",
+      "产量较裸土：秸秆 +18%，黑膜 +12% -[supports]-> 秸秆覆盖兼顾保水与增产，可能因其降低土温 (S01-P009)",
+      "秸秆与黑膜含水量差异不显著（p = 0.21） -[addresses]-> 秸秆与黑膜两种覆盖是否有差异 (S01-P006)",
+      "最高土温：裸土 31.4、秸秆 27.9、黑膜 35.6 °C -[supports]-> 秸秆覆盖兼顾保水与增产，可能因其降低土温 (I)",
+      "灌水量固定，无法检验覆盖能否减少灌水 -[limits]-> 覆盖能否在不减产的前提下降低蒸发损失 (S01-P010)"
+    ],
+    "legend": "basis F=verbatim-verified fact, S=summary of cited passages, I=inference (with reason), N=navigation heading; badge = source id"
+  },
+  "preserved_facts": [
+    {
+      "node_id": "meas",
+      "fact": "10 cm 深度逐时测体积含水量；单因素 ANOVA，p < 0.05",
+      "numbers": [
+        "10",
+        "0.05"
+      ],
+      "role": "D",
+      "source_id": "S01-P005",
+      "quote": "logged at 10 cm depth every hour",
+      "verification": "exact",
+      "number_check": "PASS"
+    },
+    {
+      "node_id": "r_m",
+      "fact": "土壤含水量：裸土 18.6%，秸秆 24.1%，黑膜 22.8%",
+      "numbers": [
+        "18.6",
+        "24.1",
+        "22.8"
+      ],
+      "role": "R",
+      "source_id": "S01-P007",
+      "quote": null,
+      "verification": "ref_only",
+      "number_check": "PASS"
+    },
+    {
+      "node_id": "r_y",
+      "fact": "产量：裸土 52.0、秸秆 61.4、黑膜 58.2 t/ha",
+      "numbers": [
+        "52.0",
+        "61.4",
+        "58.2"
+      ],
+      "role": "R",
+      "source_id": "S01-P007",
+      "quote": null,
+      "verification": "ref_only",
+      "number_check": "PASS"
+    },
+    {
+      "node_id": "r_t",
+      "fact": "最高土温：裸土 31.4、秸秆 27.9、黑膜 35.6 °C",
+      "numbers": [
+        "31.4",
+        "27.9",
+        "35.6"
+      ],
+      "role": "R",
+      "source_id": "S01-P007",
+      "quote": null,
+      "verification": "ref_only",
+      "number_check": "PASS"
+    },
+    {
+      "node_id": "r_yp",
+      "fact": "产量较裸土：秸秆 +18%，黑膜 +12%",
+      "numbers": [
+        "18",
+        "12"
+      ],
+      "role": "R",
+      "source_id": "S01-P008",
+      "quote": "Yield rose by 18% under straw mulch and by 12% under plastic mulch",
+      "verification": "exact",
+      "number_check": "PASS"
+    },
+    {
+      "node_id": "r_ns",
+      "fact": "秸秆与黑膜含水量差异不显著（p = 0.21）",
+      "numbers": [
+        "0.21"
+      ],
+      "role": "R",
+      "source_id": "S01-P006",
+      "quote": "did not differ significantly (p = 0.21)",
+      "verification": "exact",
+      "number_check": "PASS"
+    },
+    {
+      "node_id": "u1",
+      "fact": "研究问题中的减少灌水未被检验，不能引用为已证实",
+      "numbers": [],
+      "role": "K",
+      "source_id": "S01-P010",
+      "quote": "we could not test whether mulching allows irrigation to be reduced",
+      "verification": "exact",
+      "number_check": "PASS"
+    },
+    {
+      "node_id": "u2",
+      "fact": "秸秆降温是作者推测的机制，引用时注明",
+      "numbers": [],
+      "role": "K",
+      "source_id": "S01-P009",
+      "quote": "probably because it also kept the soil cooler",
+      "verification": "exact",
+      "number_check": "PASS"
+    }
+  ],
+  "evidence_map": [
+    {
+      "item": "node",
+      "id": "root",
+      "label": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例）",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例）",
+      "role": "ROOT",
+      "basis": "F",
+      "source_id": "S01-P001",
+      "section": "Abstract",
+      "page": null,
+      "quote": "reduce soil water loss in drip-irrigated tomato plots",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "qh",
+      "label": "研究问题",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 研究问题",
+      "role": "S",
+      "basis": "N",
+      "source_id": null,
+      "section": null,
+      "page": null,
+      "quote": null,
+      "verification": "structural",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "q1",
+      "label": "覆盖能否在不减产的前提下降低蒸发损失",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 研究问题 > 覆盖能否在不减产的前提下降低蒸发损失",
+      "role": "Q",
+      "basis": "F",
+      "source_id": "S01-P003",
+      "section": "Introduction",
+      "page": null,
+      "quote": "lowers evaporative loss enough to cut irrigation volume without lowering yield",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "q2",
+      "label": "秸秆与黑膜两种覆盖是否有差异",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 研究问题 > 秸秆与黑膜两种覆盖是否有差异",
+      "role": "Q",
+      "basis": "F",
+      "source_id": "S01-P003",
+      "section": "Introduction",
+      "page": null,
+      "quote": "whether the two mulch types differ",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "mh",
+      "label": "方法",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 方法",
+      "role": "S",
+      "basis": "N",
+      "source_id": null,
+      "section": null,
+      "page": null,
+      "quote": null,
+      "verification": "structural",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "trt",
+      "label": "处理：秸秆覆盖（5 cm 层）或黑色地膜，对照为裸土",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 方法 > 处理：秸秆覆盖（5 cm 层）或黑色地膜，对照为裸土",
+      "role": "M",
+      "basis": "F",
+      "source_id": "S01-P004",
+      "section": "Methods",
+      "page": null,
+      "quote": "straw mulch (5 cm layer) or black plastic mulch",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "design",
+      "label": "十二个 4 x 6 m 小区，随机分为裸土、秸秆、黑膜，各 4 个",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 方法 > 十二个 4 x 6 m 小区，随机分为裸土、秸秆、黑膜，各 4 个",
+      "role": "E",
+      "basis": "F",
+      "source_id": "S01-P004",
+      "section": "Methods",
+      "page": null,
+      "quote": "Twelve plots of 4 x 6 m were assigned at random",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "irr",
+      "label": "统一滴灌：每株 3 L，隔日一次",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 方法 > 统一滴灌：每株 3 L，隔日一次",
+      "role": "E",
+      "basis": "F",
+      "source_id": "S01-P004",
+      "section": "Methods",
+      "page": null,
+      "quote": "3 L per plant every second day",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "meas",
+      "label": "10 cm 深度逐时测体积含水量；单因素 ANOVA，p < 0.05",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 方法 > 10 cm 深度逐时测体积含水量；单因素 ANOVA，p < 0.05",
+      "role": "D",
+      "basis": "F",
+      "source_id": "S01-P005",
+      "section": "Methods",
+      "page": null,
+      "quote": "logged at 10 cm depth every hour",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "rh",
+      "label": "关键结果",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 关键结果",
+      "role": "S",
+      "basis": "N",
+      "source_id": null,
+      "section": null,
+      "page": null,
+      "quote": null,
+      "verification": "structural",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "r_m",
+      "label": "土壤含水量：裸土 18.6%，秸秆 24.1%，黑膜 22.8%",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 关键结果 > 土壤含水量：裸土 18.6%，秸秆 24.1%，黑膜 22.8%",
+      "role": "R",
+      "basis": "S",
+      "source_id": "S01-P007",
+      "section": "Results",
+      "page": null,
+      "quote": null,
+      "verification": "ref_only",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "r_y",
+      "label": "产量：裸土 52.0、秸秆 61.4、黑膜 58.2 t/ha",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 关键结果 > 产量：裸土 52.0、秸秆 61.4、黑膜 58.2 t/ha",
+      "role": "R",
+      "basis": "S",
+      "source_id": "S01-P007",
+      "section": "Results",
+      "page": null,
+      "quote": null,
+      "verification": "ref_only",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "r_t",
+      "label": "最高土温：裸土 31.4、秸秆 27.9、黑膜 35.6 °C",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 关键结果 > 最高土温：裸土 31.4、秸秆 27.9、黑膜 35.6 °C",
+      "role": "R",
+      "basis": "S",
+      "source_id": "S01-P007",
+      "section": "Results",
+      "page": null,
+      "quote": null,
+      "verification": "ref_only",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "r_yp",
+      "label": "产量较裸土：秸秆 +18%，黑膜 +12%",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 关键结果 > 产量较裸土：秸秆 +18%，黑膜 +12%",
+      "role": "R",
+      "basis": "F",
+      "source_id": "S01-P008",
+      "section": "Results",
+      "page": null,
+      "quote": "Yield rose by 18% under straw mulch and by 12% under plastic mulch",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "r_ns",
+      "label": "秸秆与黑膜含水量差异不显著（p = 0.21）",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 关键结果 > 秸秆与黑膜含水量差异不显著（p = 0.21）",
+      "role": "R",
+      "basis": "F",
+      "source_id": "S01-P006",
+      "section": "Results",
+      "page": null,
+      "quote": "did not differ significantly (p = 0.21)",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "ch",
+      "label": "结论",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 结论",
+      "role": "S",
+      "basis": "N",
+      "source_id": null,
+      "section": null,
+      "page": null,
+      "quote": null,
+      "verification": "structural",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "c1",
+      "label": "秸秆覆盖兼顾保水与增产，可能因其降低土温",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 结论 > 秸秆覆盖兼顾保水与增产，可能因其降低土温",
+      "role": "C",
+      "basis": "F",
+      "source_id": "S01-P009",
+      "section": "Discussion",
+      "page": null,
+      "quote": "Straw mulch gave the best combination of moisture retention and yield",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "lh",
+      "label": "局限与空白",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 局限与空白",
+      "role": "S",
+      "basis": "N",
+      "source_id": null,
+      "section": null,
+      "page": null,
+      "quote": null,
+      "verification": "structural",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "l1",
+      "label": "单季单点试验",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 局限与空白 > 单季单点试验",
+      "role": "L",
+      "basis": "F",
+      "source_id": "S01-P010",
+      "section": "Discussion",
+      "page": null,
+      "quote": "a single season at one site",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "l2",
+      "label": "灌水量固定，无法检验覆盖能否减少灌水",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 局限与空白 > 灌水量固定，无法检验覆盖能否减少灌水",
+      "role": "L",
+      "basis": "F",
+      "source_id": "S01-P010",
+      "section": "Discussion",
+      "page": null,
+      "quote": "irrigation volume was fixed",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "l3",
+      "label": "仅测一个深度",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 局限与空白 > 仅测一个深度",
+      "role": "L",
+      "basis": "F",
+      "source_id": "S01-P010",
+      "section": "Discussion",
+      "page": null,
+      "quote": "Soil moisture was measured at one depth only",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "use",
+      "label": "使用要点",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 使用要点",
+      "role": "S",
+      "basis": "N",
+      "source_id": null,
+      "section": null,
+      "page": null,
+      "quote": null,
+      "verification": "structural",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "u1",
+      "label": "研究问题中的减少灌水未被检验，不能引用为已证实",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 使用要点 > 研究问题中的减少灌水未被检验，不能引用为已证实",
+      "role": "K",
+      "basis": "S",
+      "source_id": "S01-P010",
+      "section": "Discussion",
+      "page": null,
+      "quote": "we could not test whether mulching allows irrigation to be reduced",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "node",
+      "id": "u2",
+      "label": "秸秆降温是作者推测的机制，引用时注明",
+      "path": "覆盖物能否减少滴灌番茄田土壤水分损失（虚构示例） > 使用要点 > 秸秆降温是作者推测的机制，引用时注明",
+      "role": "K",
+      "basis": "S",
+      "source_id": "S01-P009",
+      "section": "Discussion",
+      "page": null,
+      "quote": "probably because it also kept the soil cooler",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "relation",
+      "id": "r_m->c1",
+      "label": "土壤含水量：裸土 18.6%，秸秆 24.1%，黑膜 22.8% -[supports]-> 秸秆覆盖兼顾保水与增产，可能因其降低土温",
+      "path": "",
+      "role": "supports",
+      "basis": "F",
+      "source_id": "S01-P006",
+      "section": "Results",
+      "page": null,
+      "quote": "Straw mulch kept mean soil moisture highest",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "relation",
+      "id": "r_yp->c1",
+      "label": "产量较裸土：秸秆 +18%，黑膜 +12% -[supports]-> 秸秆覆盖兼顾保水与增产，可能因其降低土温",
+      "path": "",
+      "role": "supports",
+      "basis": "S",
+      "source_id": "S01-P009",
+      "section": "Discussion",
+      "page": null,
+      "quote": null,
+      "verification": "ref_only",
+      "note": ""
+    },
+    {
+      "item": "relation",
+      "id": "r_ns->q2",
+      "label": "秸秆与黑膜含水量差异不显著（p = 0.21） -[addresses]-> 秸秆与黑膜两种覆盖是否有差异",
+      "path": "",
+      "role": "addresses",
+      "basis": "F",
+      "source_id": "S01-P006",
+      "section": "Results",
+      "page": null,
+      "quote": "did not differ significantly",
+      "verification": "exact",
+      "note": ""
+    },
+    {
+      "item": "relation",
+      "id": "r_t->c1",
+      "label": "最高土温：裸土 31.4、秸秆 27.9、黑膜 35.6 °C -[supports]-> 秸秆覆盖兼顾保水与增产，可能因其降低土温",
+      "path": "",
+      "role": "supports",
+      "basis": "I",
+      "source_id": null,
+      "section": null,
+      "page": null,
+      "quote": null,
+      "verification": "no_evidence",
+      "note": "结论中的降温机制由表 1 土温列支持，属作者推测"
+    },
+    {
+      "item": "relation",
+      "id": "l2->q1",
+      "label": "灌水量固定，无法检验覆盖能否减少灌水 -[limits]-> 覆盖能否在不减产的前提下降低蒸发损失",
+      "path": "",
+      "role": "limits",
+      "basis": "F",
+      "source_id": "S01-P010",
+      "section": "Discussion",
+      "page": null,
+      "quote": "we could not test whether mulching allows irrigation to be reduced",
+      "verification": "exact",
+      "note": ""
+    }
+  ],
+  "change_log": {
+    "changes": [
+      {
+        "action": "built mind map from outline",
+        "detail": "build #1: 24 nodes, 5 relations; status completed"
+      },
+      {
+        "action": "note",
+        "detail": "EXAMPLE ONLY：材料与数字为虚构，用于展示格式与规则"
+      }
+    ],
+    "human_confirmation": [
+      {
+        "item": "黑膜升温表述需对照原始数据确认后再引用",
+        "sources": []
+      }
+    ],
+    "material_gaps_and_conflicts": [
+      {
+        "kind": "conflict",
+        "item": "文称黑膜使最高土温升高 30%，表 1 中 35.6 °C 对裸土 31.4 °C 为 +13.4%、对秸秆 27.9 °C 为 +27.6%，任一列对均无法复算",
+        "sources": [
+          "S01-P008",
+          "S01-P007"
+        ]
+      },
+      {
+        "kind": "missing",
+        "item": "未报告各处理的变异（SD/SE）与产量的显著性检验",
+        "sources": [
+          "S01-P007"
+        ]
+      }
+    ],
+    "unresolved": [],
+    "inferences": []
+  },
+  "run_status": {
+    "state": "completed",
+    "skill": "evidence-mindmap 1.0.0",
+    "note": "all checks passed"
+  },
+  "checks": [
+    {
+      "check": "every content node cites a source location",
+      "result": "PASS",
+      "detail": "17/17"
+    },
+    {
+      "check": "every (F) fact has a verbatim quote verified against the material",
+      "result": "PASS",
+      "detail": "0 unverified"
+    },
+    {
+      "check": "no number in a label is missing from its cited source",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "no duplicate nodes",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "every cross-link has a type and evidence or an inference reason",
+      "result": "PASS",
+      "detail": "5 relations"
+    },
+    {
+      "check": "node count within budget",
+      "result": "PASS",
+      "detail": "24 nodes, depth 2"
+    },
+    {
+      "check": "rendered PNG preview exists",
+      "result": "PASS",
+      "detail": "matplotlib"
+    },
+    {
+      "check": "rendered PDF preview exists",
+      "result": "PASS",
+      "detail": "matplotlib"
+    },
+    {
+      "check": "editable sources written (.xmind .mm .opml .md .mmd .dot .drawio)",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "case requirement: 问什么",
+      "result": "PASS",
+      "detail": "nodes q1,q2 (min 2)"
+    },
+    {
+      "check": "case requirement: 得到什么（数字照抄）",
+      "result": "PASS",
+      "detail": "nodes r_m,r_y,r_t,r_yp (min 3)"
+    },
+    {
+      "check": "case requirement: 怎么做",
+      "result": "PASS",
+      "detail": "nodes trt,design (min 2)"
+    },
+    {
+      "check": "case requirement: 还不知道什么",
+      "result": "PASS",
+      "detail": "nodes l1,l2,l3 (min 2)"
+    }
+  ],
+  "coverage": {
+    "units_total": 13,
+    "units_cited": 9,
+    "sections": {
+      "EXAMPLE ONLY: synthetic minimal example Everything in this folder is invented for demonstration: `material.json` is a made-up mulch field trial (not a real paper, all numbers fictional) and `case.json` is a made-up case. It shows the interface only.": {
+        "units": 3,
+        "cited": 0
+      },
+      "Abstract": {
+        "units": 1,
+        "cited": 1
+      },
+      "Introduction": {
+        "units": 2,
+        "cited": 1
+      },
+      "Methods": {
+        "units": 2,
+        "cited": 2
+      },
+      "Results": {
+        "units": 3,
+        "cited": 3
+      },
+      "Discussion": {
+        "units": 2,
+        "cited": 2
+      }
+    },
+    "sections_uncited": [
+      "EXAMPLE ONLY: synthetic minimal example Everything in this folder is invented for demonstration: `material.json` is a made-up mulch field trial (not a real paper, all numbers fictional) and `case.json` is a made-up case. It shows the interface only."
+    ],
+    "uncited_numeric_units": [
+      {
+        "id": "README-s3",
+        "section": "EXAMPLE ONLY: synthetic minimal example Everything in this folder is invented for demonstration: `material.json` is a made-up mulch field trial (not a real paper, all numbers fictional) and `case.json` is a made-up case. It shows the interface only.",
+        "type": "text",
+        "numbers": 6,
+        "start": "The material deliberately contains one text-vs-table claim that no column pair reproduces "
+      }
+    ]
+  },
+  "uncertainty": {
+    "material_gaps_and_conflicts": [
+      {
+        "kind": "conflict",
+        "item": "文称黑膜使最高土温升高 30%，表 1 中 35.6 °C 对裸土 31.4 °C 为 +13.4%、对秸秆 27.9 °C 为 +27.6%，任一列对均无法复算",
+        "sources": [
+          "S01-P008",
+          "S01-P007"
+        ]
+      },
+      {
+        "kind": "missing",
+        "item": "未报告各处理的变异（SD/SE）与产量的显著性检验",
+        "sources": [
+          "S01-P007"
+        ]
+      }
+    ],
+    "human_confirmation": [
+      {
+        "item": "黑膜升温表述需对照原始数据确认后再引用",
+        "sources": []
+      }
+    ],
+    "inferences": [],
+    "open_findings": [],
+    "input_problems": []
+  },
+  "run_report": {
+    "skill": "evidence-mindmap 1.0.0",
+    "builds": 1,
+    "elapsed_s_since_init": 0.8,
+    "build_s": 0.8,
+    "renderers": {
+      "png_by": "matplotlib",
+      "pdf_by": "matplotlib",
+      "font": "<installed CJK font>"
+    },
+    "render_log": [],
+    "checks_executed": [
+      "quote substring verification",
+      "quote re-anchoring",
+      "number-in-source audit",
+      "evidence presence",
+      "duplicate/near-duplicate labels",
+      "depth/width lint",
+      "role coverage for mode paper",
+      "relation endpoint/type/evidence",
+      "case requirement mapping",
+      "material coverage"
+    ],
+    "material_files": [
+      {
+        "file": "README.md",
+        "kind": "text",
+        "units": 3
+      },
+      {
+        "file": "evidence_map.csv",
+        "kind": "skipped-own-artifact",
+        "units": 0
+      },
+      {
+        "file": "mindmap.md",
+        "kind": "skipped-own-artifact",
+        "units": 0
+      },
+      {
+        "file": "mindmap_report.md",
+        "kind": "skipped-own-artifact",
+        "units": 0
+      },
+      {
+        "file": "result.json",
+        "kind": "skipped-own-artifact",
+        "units": 0
+      },
+      {
+        "file": "map.outline.md",
+        "kind": "skipped-own-artifact",
+        "units": 0
+      },
+      {
+        "file": "material.json",
+        "kind": "json-material",
+        "units": 10
+      }
+    ],
+    "input_problems": []
+  }
+}

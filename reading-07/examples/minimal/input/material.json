@@ -1,0 +1,21 @@
+{
+  "paper_id": "SYN-A",
+  "title": "Synthetic note on reminder R (invented for this example)",
+  "paragraphs": [
+    {
+      "paragraph_id": "SYN-A-P001",
+      "section": "Abstract",
+      "text": "Reminder R, a text message sent the evening before the due date, shortened the delay before library books were returned."
+    },
+    {
+      "paragraph_id": "SYN-A-P002",
+      "section": "Results",
+      "text": "Books in the reminder group came back after a median of 4 days and books in the comparison group after a median of 9 days (120 loans per group)."
+    },
+    {
+      "paragraph_id": "SYN-A-P003",
+      "section": "Results",
+      "text": "More books were lost in the reminder group (five) than in the comparison group (three)."
+    }
+  ]
+}

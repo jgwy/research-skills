@@ -1,0 +1,15 @@
+{"version_note": "example draft", "items": [
+ {"item_id": "Q1", "task_type": "numeric_extraction", "question": "What conversion (with uncertainty) does Table 1 report for Ni-A after 2 h?", "input_material": ["EX01-P003"],
+  "reference_answer": "92.4 ± 1.1 % conversion for Ni-A after 2 h.",
+  "key_facts": [{"id": "F1", "desc": "conversion", "numeric": {"value": 92.4, "abs_tol": 0.05}}, {"id": "F2", "desc": "uncertainty", "accept": ["± 1.1", "±1.1", "+/- 1.1"], "core": false}],
+  "evidence": [{"paragraph_id": "EX01-P003", "quote": "| Ni-A | 92.4 ± 1.1 |"}], "difficulty": "easy", "difficulty_reason": "single table cell"},
+ {"item_id": "Q2", "task_type": "condition_extraction", "question": "Give the reaction temperature and H2 pressure.", "input_material": ["EX01-P002"],
+  "reference_answer": "80 °C and 5 bar H2.", "key_facts": [{"id": "F1", "desc": "temperature", "accept": ["80 °C", "80 °c", "80°C"]}, {"id": "F2", "desc": "pressure", "accept": ["5 bar"]}],
+  "evidence": [{"paragraph_id": "EX01-P002", "quote": "Reactions were run at 80 °C and 5 bar H2"}], "difficulty": "easy", "difficulty_reason": "one sentence"},
+ {"item_id": "Q3", "task_type": "claim_verification", "question": "How much of its initial activity did Ni-A retain after 30 days in air?", "input_material": ["EX01-P004"],
+  "reference_answer": "95% after 30 days of storage in air.", "key_facts": [{"id": "F1", "desc": "retention", "numeric": {"value": 95, "abs_tol": 0.5}}, {"id": "F2", "desc": "duration", "accept": ["30 days"]}],
+  "evidence": [{"paragraph_id": "EX01-P004", "quote": "Ni-A retained 95% of its initial activity after 30 days of storage in air."}], "difficulty": "medium", "difficulty_reason": "condition (storage in air) must be kept"},
+ {"item_id": "Q4", "task_type": "not_reported", "answerable": false, "question": "Is the stability of Ni-A beyond 30 days reported?", "input_material": ["EX01-P001", "EX01-P004"],
+  "reference_answer": "Not reported: activity is only reported up to 30 days.",
+  "evidence": [{"paragraph_id": "EX01-P004", "quote": "after 30 days of storage in air"}], "difficulty": "hard", "difficulty_reason": "absence has to be established"}
+]}

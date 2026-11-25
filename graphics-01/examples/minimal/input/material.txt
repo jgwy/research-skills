@@ -1,0 +1,7 @@
+EXAMPLE ONLY - invented material for demonstrating the interface.
+
+In root cells, the peptide RAP4 binds the receptor RK2 at the plasma membrane.
+
+RK2 activates the kinase MPK9 in the cytosol. MPK9 inhibits the repressor SLY1.
+
+SLY1 represses the gene ROOTIN in the nucleus.

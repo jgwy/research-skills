@@ -1,0 +1,461 @@
+{
+ "_about": "Unit table for scripts/units.py. factor = value of 1 unit in SI base units; dims = exponents of SI base dimensions (L length, M mass, T time, I current, Th temperature, N amount) plus tags for quantities that look dimensionless but must never be inter-converted (frac_mass, frac_atom, frac_vol, frac_mol, angle). offset (affine scales only): SI = x*factor + offset. prefixable=false blocks SI prefixes. Add a unit here or via config.unit_aliases; never edit numbers in the data.",
+ "version": "1.0.0",
+ "units": {
+  "m": {
+   "factor": 1,
+   "dims": {
+    "L": 1
+   }
+  },
+  "g": {
+   "factor": 0.001,
+   "dims": {
+    "M": 1
+   }
+  },
+  "s": {
+   "factor": 1,
+   "dims": {
+    "T": 1
+   }
+  },
+  "A": {
+   "factor": 1,
+   "dims": {
+    "I": 1
+   }
+  },
+  "K": {
+   "factor": 1,
+   "dims": {
+    "Th": 1
+   }
+  },
+  "mol": {
+   "factor": 1,
+   "dims": {
+    "N": 1
+   }
+  },
+  "min": {
+   "factor": 60,
+   "dims": {
+    "T": 1
+   },
+   "prefixable": false
+  },
+  "h": {
+   "factor": 3600,
+   "dims": {
+    "T": 1
+   },
+   "prefixable": false
+  },
+  "d": {
+   "factor": 86400,
+   "dims": {
+    "T": 1
+   },
+   "prefixable": false,
+   "note": "day"
+  },
+  "L": {
+   "factor": 0.001,
+   "dims": {
+    "L": 3
+   }
+  },
+  "l": {
+   "factor": 0.001,
+   "dims": {
+    "L": 3
+   }
+  },
+  "Hz": {
+   "factor": 1,
+   "dims": {
+    "T": -1
+   }
+  },
+  "N": {
+   "factor": 1,
+   "dims": {
+    "M": 1,
+    "L": 1,
+    "T": -2
+   }
+  },
+  "Pa": {
+   "factor": 1,
+   "dims": {
+    "M": 1,
+    "L": -1,
+    "T": -2
+   }
+  },
+  "J": {
+   "factor": 1,
+   "dims": {
+    "M": 1,
+    "L": 2,
+    "T": -2
+   }
+  },
+  "W": {
+   "factor": 1,
+   "dims": {
+    "M": 1,
+    "L": 2,
+    "T": -3
+   }
+  },
+  "C": {
+   "factor": 1,
+   "dims": {
+    "I": 1,
+    "T": 1
+   }
+  },
+  "V": {
+   "factor": 1,
+   "dims": {
+    "M": 1,
+    "L": 2,
+    "T": -3,
+    "I": -1
+   }
+  },
+  "Ω": {
+   "factor": 1,
+   "dims": {
+    "M": 1,
+    "L": 2,
+    "T": -3,
+    "I": -2
+   }
+  },
+  "S": {
+   "factor": 1,
+   "dims": {
+    "M": -1,
+    "L": -2,
+    "T": 3,
+    "I": 2
+   }
+  },
+  "F": {
+   "factor": 1,
+   "dims": {
+    "M": -1,
+    "L": -2,
+    "T": 4,
+    "I": 2
+   }
+  },
+  "Bq": {
+   "factor": 1,
+   "dims": {
+    "T": -1
+   }
+  },
+  "bar": {
+   "factor": 100000.0,
+   "dims": {
+    "M": 1,
+    "L": -1,
+    "T": -2
+   }
+  },
+  "atm": {
+   "factor": 101325,
+   "dims": {
+    "M": 1,
+    "L": -1,
+    "T": -2
+   },
+   "prefixable": false
+  },
+  "Torr": {
+   "factor": 133.322368,
+   "dims": {
+    "M": 1,
+    "L": -1,
+    "T": -2
+   },
+   "prefixable": false
+  },
+  "mmHg": {
+   "factor": 133.322387,
+   "dims": {
+    "M": 1,
+    "L": -1,
+    "T": -2
+   },
+   "prefixable": false
+  },
+  "psi": {
+   "factor": 6894.757,
+   "dims": {
+    "M": 1,
+    "L": -1,
+    "T": -2
+   },
+   "prefixable": false
+  },
+  "eV": {
+   "factor": 1.602176634e-19,
+   "dims": {
+    "M": 1,
+    "L": 2,
+    "T": -2
+   }
+  },
+  "cal": {
+   "factor": 4.184,
+   "dims": {
+    "M": 1,
+    "L": 2,
+    "T": -2
+   },
+   "note": "thermochemical calorie"
+  },
+  "Wh": {
+   "factor": 3600,
+   "dims": {
+    "M": 1,
+    "L": 2,
+    "T": -2
+   }
+  },
+  "Ah": {
+   "factor": 3600,
+   "dims": {
+    "I": 1,
+    "T": 1
+   }
+  },
+  "Da": {
+   "factor": 1.6605390666e-27,
+   "dims": {
+    "M": 1
+   }
+  },
+  "Å": {
+   "factor": 1e-10,
+   "dims": {
+    "L": 1
+   },
+   "prefixable": false
+  },
+  "M": {
+   "factor": 1000,
+   "dims": {
+    "N": 1,
+    "L": -3
+   },
+   "note": "molar, mol/L; also a prefix (mega) when followed by a unit"
+  },
+  "P": {
+   "factor": 0.1,
+   "dims": {
+    "M": 1,
+    "L": -1,
+    "T": -1
+   },
+   "note": "poise"
+  },
+  "rpm": {
+   "factor": 0.016666666666666666,
+   "dims": {
+    "T": -1
+   },
+   "prefixable": false
+  },
+  "in": {
+   "factor": 0.0254,
+   "dims": {
+    "L": 1
+   },
+   "prefixable": false
+  },
+  "ft": {
+   "factor": 0.3048,
+   "dims": {
+    "L": 1
+   },
+   "prefixable": false
+  },
+  "lb": {
+   "factor": 0.45359237,
+   "dims": {
+    "M": 1
+   },
+   "prefixable": false
+  },
+  "%": {
+   "factor": 0.01,
+   "dims": {},
+   "prefixable": false
+  },
+  "ppm": {
+   "factor": 1e-06,
+   "dims": {},
+   "prefixable": false
+  },
+  "ppb": {
+   "factor": 1e-09,
+   "dims": {},
+   "prefixable": false
+  },
+  "wt%": {
+   "factor": 0.01,
+   "dims": {
+    "frac_mass": 1
+   },
+   "prefixable": false
+  },
+  "at%": {
+   "factor": 0.01,
+   "dims": {
+    "frac_atom": 1
+   },
+   "prefixable": false
+  },
+  "vol%": {
+   "factor": 0.01,
+   "dims": {
+    "frac_vol": 1
+   },
+   "prefixable": false
+  },
+  "mol%": {
+   "factor": 0.01,
+   "dims": {
+    "frac_mol": 1
+   },
+   "prefixable": false
+  },
+  "rad": {
+   "factor": 1,
+   "dims": {
+    "angle": 1
+   },
+   "prefixable": false
+  },
+  "°": {
+   "factor": 0.017453292519943295,
+   "dims": {
+    "angle": 1
+   },
+   "prefixable": false
+  },
+  "°C": {
+   "factor": 1,
+   "dims": {
+    "Th": 1
+   },
+   "prefixable": false,
+   "offset": 273.15
+  },
+  "°F": {
+   "factor": 0.5555555555555556,
+   "dims": {
+    "Th": 1
+   },
+   "prefixable": false,
+   "offset": 255.3722222222222
+  },
+  "yr": {
+   "factor": 31557600.0,
+   "dims": {
+    "T": 1
+   },
+   "prefixable": false,
+   "note": "Julian year"
+  },
+  "Ci": {
+   "factor": 37000000000.0,
+   "dims": {
+    "T": -1
+   }
+  }
+ },
+ "aliases": {
+  "sec": "s",
+  "hr": "h",
+  "hrs": "h",
+  "hour": "h",
+  "hours": "h",
+  "day": "d",
+  "days": "d",
+  "year": "yr",
+  "years": "yr",
+  "a": "yr",
+  "ohm": "Ω",
+  "Ohm": "Ω",
+  "deg": "°",
+  "degree": "°",
+  "degrees": "°",
+  "degC": "°C",
+  "deg C": "°C",
+  "oC": "°C",
+  "° C": "°C",
+  "degF": "°F",
+  "Kelvin": "K",
+  "angstrom": "Å",
+  "Angstrom": "Å",
+  "torr": "Torr",
+  "wt.%": "wt%",
+  "wt %": "wt%",
+  "w/w%": "wt%",
+  "% w/w": "wt%",
+  "at.%": "at%",
+  "at %": "at%",
+  "vol.%": "vol%",
+  "v/v%": "vol%",
+  "% v/v": "vol%",
+  "mol.%": "mol%",
+  "mole%": "mol%",
+  "percent": "%",
+  "pct": "%",
+  "liter": "L",
+  "litre": "L",
+  "gram": "g",
+  "grams": "g",
+  "meter": "m",
+  "metre": "m",
+  "second": "s",
+  "seconds": "s",
+  "mins": "min",
+  "minute": "min",
+  "minutes": "min",
+  "Pascal": "Pa",
+  "mole": "mol",
+  "moles": "mol",
+  "molar": "M",
+  "amu": "Da",
+  "u": "Da"
+ },
+ "prefixes": {
+  "Y": 1e+24,
+  "Z": 1e+21,
+  "E": 1e+18,
+  "P": 1000000000000000.0,
+  "T": 1000000000000.0,
+  "G": 1000000000.0,
+  "M": 1000000.0,
+  "k": 1000.0,
+  "h": 100.0,
+  "da": 10.0,
+  "d": 0.1,
+  "c": 0.01,
+  "m": 0.001,
+  "µ": 1e-06,
+  "u": 1e-06,
+  "n": 1e-09,
+  "p": 1e-12,
+  "f": 1e-15,
+  "a": 1e-18
+ }
+}

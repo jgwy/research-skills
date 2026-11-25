@@ -1,0 +1,5 @@
+[
+ {"kind": "explicit_result", "statement": "Catalyst B gave a 91% yield at 80 °C (abstract figure).", "id": "EX-01", "quote": "catalyst B gave a yield of 91% at 80 °C", "conditions": "80 °C, 4 h, 2 mol%"},
+ {"kind": "limitation", "statement": "Stability beyond 4 h was not tested.", "id": "EX-04", "quote": "The stability of catalyst B beyond 4 h was not tested"},
+ {"kind": "speculation", "statement": "Catalyst B might degrade in longer runs.", "id": "EX-04", "quote": "it might degrade in longer runs"}
+]

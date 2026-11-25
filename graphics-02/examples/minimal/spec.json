@@ -1,0 +1,6 @@
+{"figure_id": "example_bar", "preset": "nature", "size_mm": [60, 50],
+ "data_sources": {"d": {"path": "data.csv"}},
+ "panels": [{"id": "a", "label": "a", "type": "bar", "source": "d", "x": "treatment", "y": "signal_au",
+   "aggregate": "mean_sd", "points": true, "err_label": "mean ± s.d., n = 3", "ylabel": "Signal (a.u.)",
+   "colors": {"": "#999999"}}],
+ "export": {"dpi": 300}}

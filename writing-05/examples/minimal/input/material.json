@@ -1,0 +1,12 @@
+{
+  "paper_id": "EX-PAPER",
+  "note": "SYNTHETIC EXAMPLE MATERIAL. Not a real publication; numbers are invented for the interface demo.",
+  "paragraphs": [
+    {"paragraph_id": "EX-P001", "section": "Abstract", "text": "A silane coating significantly improved the corrosion resistance of steel coupons in all conditions tested."},
+    {"paragraph_id": "EX-P002", "section": "Introduction", "text": "Silane films are known to slow chloride ingress on carbon steel [3]."},
+    {"paragraph_id": "EX-P003", "section": "Methods", "text": "Three coated and three uncoated coupons were immersed in 3.5 wt% NaCl at 25 C for 30 days; no statistical test was performed."},
+    {"paragraph_id": "EX-P004", "section": "Results", "text": "Mean mass loss was 0.42 mg/cm2 for coated coupons and 1.10 mg/cm2 for uncoated coupons after 30 days."},
+    {"paragraph_id": "EX-P005", "section": "Results", "text": "At 60 C the coated coupons showed blistering and their mass loss (0.95 mg/cm2) approached that of uncoated coupons."},
+    {"paragraph_id": "EX-P006", "section": "Discussion", "text": "We speculate that the coating acts as a barrier to chloride diffusion, although this mechanism was not measured directly."}
+  ]
+}

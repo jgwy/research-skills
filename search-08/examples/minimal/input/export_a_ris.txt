@@ -1,0 +1,14 @@
+TY  - JOUR
+TI  - Green roofs lower summer indoor temperature in office buildings: a controlled field study
+AU  - Example, Ann
+PY  - 2020
+DO  - 10.0000/example.roof1
+AB  - Two matched office buildings with and without a green roof were monitored for one summer; indoor peak temperature was 1.8 C lower under the green roof.
+ER  - 
+
+TY  - JOUR
+TI  - Urban heat islands: an overview of causes
+AU  - Sample, Bo
+PY  - 2019
+AB  - We review causes of urban heat islands.
+ER  - 

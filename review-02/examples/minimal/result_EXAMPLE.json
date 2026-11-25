@@ -1,0 +1,640 @@
+{
+ "_EXAMPLE": "EXAMPLE OUTPUT for the invented example manuscript, produced by the bundled scripts; not a case result",
+ "case_id": "EXAMPLE-01",
+ "status": "completed",
+ "review_report": {
+  "task": "引用与事实核验 (citation and fact verification)",
+  "scope": "Whether citations support the statements they are attached to, whether factual statements are sourced reliably, and whether every conclusion can be traced to a located piece of evidence.",
+  "summary": {
+   "findings": 4,
+   "by_severity": {
+    "critical": 0,
+    "major": 1,
+    "minor": 3,
+    "suggestion": 0
+   },
+   "by_nature": {
+    "factual_error": 0,
+    "inconsistency": 1,
+    "insufficient_evidence": 3,
+    "method_flaw": 0,
+    "reporting_gap": 0,
+    "norm_issue": 0,
+    "suggestion": 0
+   },
+   "by_facet": {
+    "CS": 2,
+    "CM": 0,
+    "SR": 0,
+    "EL": 0,
+    "NC": 1,
+    "AC": 1,
+    "AN": 0
+   },
+   "needs_review": 0,
+   "checklist": {
+    "pass": 10,
+    "issue": 5,
+    "needs_review": 5,
+    "not_applicable": 0,
+    "not_checked": 0
+   }
+  },
+  "findings": [
+   {
+    "id": "F04",
+    "facet": "AC",
+    "check": "AC1",
+    "title": "Conclusion generalised from one cell type at one temperature to all lithium-ion batteries",
+    "nature": "insufficient_evidence",
+    "severity": "major",
+    "severity_basis": "the headline conclusion exceeds the tested conditions; fixable by narrowing the claim",
+    "location": {
+     "pid": "EX-P01",
+     "sentence": 3,
+     "page": null,
+     "section": "Abstract",
+     "locator": "EX-P01#s3 §Abstract"
+    },
+    "quote": "Fast charging therefore shortens the life of all lithium-ion batteries.",
+    "quote_check": "verbatim",
+    "evidence": [
+     {
+      "pid": "EX-P03",
+      "quote": "Ten pouch cells of one type (nominal 5 Ah) were bought from one supplier",
+      "role": "scope of the data",
+      "sentence": 1,
+      "page": null,
+      "quote_check": "verbatim"
+     }
+    ],
+    "reasoning": "one cell model, one supplier, 23 °C, two charge rates and five cells per group cannot support a statement about all chemistries and formats",
+    "revision": "Replace with 'In this cell type at 23 °C, 3C charging reduced capacity retention after 640 cycles compared with 1C.'",
+    "confidence": "high",
+    "status": "confirmed"
+   },
+   {
+    "id": "F01",
+    "facet": "CS",
+    "check": "CS1",
+    "title": "Strong general statement attributed to a reference about a different topic",
+    "nature": "insufficient_evidence",
+    "severity": "minor",
+    "severity_basis": "an introduction premise, not a result; fixable by citing a matching source or softening",
+    "location": {
+     "pid": "EX-P02",
+     "sentence": 2,
+     "page": null,
+     "section": "Introduction",
+     "locator": "EX-P02#s2 §Introduction"
+    },
+    "quote": "Charging above 2C always halves cycle life [3].",
+    "quote_check": "verbatim",
+    "evidence": [
+     {
+      "pid": "EX-P12",
+      "quote": "Recycling routes for spent battery packs: a review.",
+      "role": "cited entry",
+      "sentence": 3,
+      "page": null,
+      "quote_check": "verbatim"
+     }
+    ],
+    "reasoning": "entry [3] is a review of recycling routes; its title does not cover charge-rate effects, and 'always halves' is a universal claim; the cited text is not supplied, so the judgement rests on the entry only",
+    "revision": "Cite a study of charge rate vs cycle life, or rewrite as 'High charging rates can shorten cycle life' with a matching reference.",
+    "confidence": "medium",
+    "status": "confirmed"
+   },
+   {
+    "id": "F02",
+    "facet": "CS",
+    "check": "CS2",
+    "title": "Earlier reports cited as confirming the result cover different conditions",
+    "nature": "insufficient_evidence",
+    "severity": "minor",
+    "severity_basis": "a comparison sentence; the result itself does not depend on it",
+    "location": {
+     "pid": "EX-P08",
+     "sentence": 1,
+     "page": null,
+     "section": "Discussion",
+     "locator": "EX-P08#s1 §Discussion"
+    },
+    "quote": "Our results confirm that fast charging degrades lithium-ion cells, consistent with earlier reports [1, 2].",
+    "quote_check": "verbatim",
+    "evidence": [
+     {
+      "pid": "EX-P11",
+      "quote": "Lithium plating at low temperature.",
+      "role": "cited entry [2]",
+      "sentence": 3,
+      "page": null,
+      "quote_check": "verbatim"
+     }
+    ],
+    "reasoning": "entry [1] (high-rate charging of pouch cells) plausibly matches; entry [2] is about low-temperature plating while this test ran at 23 °C, so it supports at most part of the sentence; cited texts not supplied",
+    "revision": "Keep [1]; cite [2] only for the low-temperature mechanism, e.g. '... consistent with [1]; at low temperature plating adds further loss [2].'",
+    "confidence": "medium",
+    "status": "confirmed"
+   },
+   {
+    "id": "F03",
+    "facet": "NC",
+    "check": "NC1",
+    "title": "Capacity measurement rate differs between methods and the table caption",
+    "nature": "inconsistency",
+    "severity": "minor",
+    "severity_basis": "retention values depend on the measurement rate, but both groups were measured the same way; fixable by correcting one place",
+    "location": {
+     "pid": "EX-P03",
+     "sentence": 2,
+     "page": null,
+     "section": "Methods",
+     "locator": "EX-P03#s2 §Methods"
+    },
+    "quote": "capacity was measured every 80 cycles at 0.2C",
+    "quote_check": "verbatim",
+    "evidence": [
+     {
+      "pid": "EX-P06",
+      "quote": "capacity measured at 0.5C",
+      "role": "conflicting value",
+      "sentence": 2,
+      "page": null,
+      "quote_check": "verbatim"
+     }
+    ],
+    "reasoning": "methods state 0.2C capacity checks; the Table 1 caption says 0.5C; a higher rate gives lower apparent capacity",
+    "revision": "State the rate actually used in both places, e.g. Table 1 caption: 'capacity measured at 0.2C'.",
+    "confidence": "high",
+    "status": "confirmed"
+   }
+  ],
+  "severity_scale": {
+   "critical": "invalidates or reverses a main conclusion, or is a serious integrity/ethics breach; cannot be fixed by rewording",
+   "major": "weakens a main conclusion, its reproducibility or its compliance; fixable with added analysis, data, statements or substantially narrowed claims",
+   "minor": "local reporting, consistency or clarity problem that does not change a conclusion; fixable by editing",
+   "suggestion": "optional improvement; nothing is wrong as written"
+  },
+  "nature_scale": {
+   "factual_error": "a statement contradicted by the manuscript's own data/tables or by the cited/supplied source",
+   "inconsistency": "two places in the material disagree (abstract vs results, text vs table, terms, n)",
+   "insufficient_evidence": "a claim stronger than the evidence shown (overreach, causal from association, uncited or mis-cited support)",
+   "method_flaw": "the design/analysis itself cannot answer the question as done",
+   "reporting_gap": "the method may be fine but a required item is not reported",
+   "norm_issue": "academic-norm / compliance problem (declarations, ethics, consent, licensing, citation format, privacy)",
+   "suggestion": "advisory improvement, not a defect"
+  }
+ },
+ "evidence_and_boundaries": {
+  "manuscript_version": [
+   {
+    "source_id": "EX",
+    "role": "manuscript",
+    "file": "material.json",
+    "title": "EXAMPLE: Fast charging and capacity fade of pouch cells in a bench test (invented)",
+    "n_paragraphs": 12,
+    "sha256_16": "18111248a2e30480"
+   }
+  ],
+  "distinction": {
+   "errors_and_inconsistencies": [
+    "F03"
+   ],
+   "insufficient_evidence": [
+    "F04",
+    "F01",
+    "F02"
+   ],
+   "method_and_reporting": [],
+   "norm_issues": [],
+   "suggestions": []
+  },
+  "evidence_index": [
+   {
+    "finding": "F04",
+    "locator": "EX-P01#s3 §Abstract",
+    "quote": "Fast charging therefore shortens the life of all lithium-ion batteries.",
+    "quote_check": "verbatim"
+   },
+   {
+    "finding": "F01",
+    "locator": "EX-P02#s2 §Introduction",
+    "quote": "Charging above 2C always halves cycle life [3].",
+    "quote_check": "verbatim"
+   },
+   {
+    "finding": "F02",
+    "locator": "EX-P08#s1 §Discussion",
+    "quote": "Our results confirm that fast charging degrades lithium-ion cells, consistent with earlier reports [1, 2].",
+    "quote_check": "verbatim"
+   },
+   {
+    "finding": "F03",
+    "locator": "EX-P03#s2 §Methods",
+    "quote": "capacity was measured every 80 cycles at 0.2C",
+    "quote_check": "verbatim"
+   }
+  ],
+  "pending_review": [
+   {
+    "kind": "check",
+    "id": "CM3",
+    "title": "Entry metadata complete and consistent (authors, year, title, journal, volume/pages, DOI)",
+    "why": "entries lack DOIs; metadata cannot be verified offline"
+   },
+   {
+    "kind": "check",
+    "id": "SR2",
+    "title": "Retraction / correction / version notes visible in the material",
+    "why": "no retraction or correction notes in the material; not checked online"
+   },
+   {
+    "kind": "check",
+    "id": "NC3",
+    "title": "Significance wording matches the reported p values / CIs",
+    "why": "p < 0.05 without test or statistic"
+   },
+   {
+    "kind": "check",
+    "id": "AN1",
+    "title": "Data/code availability statement",
+    "why": "deposit announced, accession pending"
+   },
+   {
+    "kind": "check",
+    "id": "AN3",
+    "title": "Authorship / duplicate-publication signals visible in the material",
+    "why": "Table 1 also appeared in an earlier abstract that is not cited"
+   }
+  ],
+  "material_limits": [
+   "EX-P07: figure image not viewable; only its caption was reviewed: Fig 1. Cell construction diagram reproduced from the supplier's datasheet."
+  ],
+  "citation_ledger": [
+   {
+    "id": "L01",
+    "pid": "EX-P02",
+    "quote": "Charging above 2C always halves cycle life [3].",
+    "refs": "[3]",
+    "reference_entry": "Recycling routes for spent battery packs: a review.",
+    "support": "not_supported",
+    "note": "entry title is about recycling; universal 'always halves' not covered (entry only, confidence medium)",
+    "sentence": 2,
+    "page": null,
+    "quote_check": "verbatim",
+    "sources": [
+     {
+      "n": 3,
+      "entry": "3. Author D, Author E. Recycling routes for spent battery packs: a review. Example Waste Sci. 2016;9:301-329.",
+      "pid": "EX-P12"
+     }
+    ]
+   },
+   {
+    "id": "L02",
+    "pid": "EX-P08",
+    "quote": "consistent with earlier reports [1, 2].",
+    "refs": "[1, 2]",
+    "reference_entry": "[1] Capacity fade of pouch cells under high-rate charging; [2] Lithium plating at low temperature",
+    "support": "partially_supported",
+    "note": "[1] matches the topic; [2] concerns low temperature, not 23 °C",
+    "sentence": 1,
+    "page": null,
+    "quote_check": "verbatim",
+    "sources": [
+     {
+      "n": 1,
+      "entry": "1. Author A, Author B. Capacity fade of pouch cells under high-rate charging. J Example Energy. 2017;4:211-219.",
+      "pid": "EX-P10"
+     },
+     {
+      "n": 2,
+      "entry": "2. Author C. Lithium plating at low temperature. Example Electrochem Lett. 2018;7:47-53.",
+      "pid": "EX-P11"
+     }
+    ]
+   }
+  ]
+ },
+ "result_status": {
+  "overall": "completed",
+  "reason": "every checklist item has a status; every quote located verbatim",
+  "pass": [
+   "CS3",
+   "CM1",
+   "CM2",
+   "CM4",
+   "SR1",
+   "SR3",
+   "EL1",
+   "NC2",
+   "AC2",
+   "AN2"
+  ],
+  "issue": [
+   "CS1",
+   "CS2",
+   "EL2",
+   "NC1",
+   "AC1"
+  ],
+  "needs_review": [
+   "CM3",
+   "SR2",
+   "NC3",
+   "AN1",
+   "AN3"
+  ],
+  "not_applicable": [],
+  "not_checked": [],
+  "checklist": [
+   {
+    "check_id": "CS1",
+    "facet": "CS",
+    "facet_name": "Citation support",
+    "item": "Key citing sentences judged: supported / partially_supported / not_supported / undeterminable",
+    "status": "issue",
+    "findings": [
+     "F01"
+    ],
+    "note": "",
+    "loc": ""
+   },
+   {
+    "check_id": "CS2",
+    "facet": "CS",
+    "facet_name": "Citation support",
+    "item": "Statements that overreach the cited scope (population, design, magnitude, certainty)",
+    "status": "issue",
+    "findings": [
+     "F02"
+    ],
+    "note": "",
+    "loc": ""
+   },
+   {
+    "check_id": "CS3",
+    "facet": "CS",
+    "facet_name": "Citation support",
+    "item": "Secondary citations, or own-result statements resting on someone else's citation",
+    "status": "pass",
+    "findings": [],
+    "note": "no secondary citation found",
+    "loc": ""
+   },
+   {
+    "check_id": "CM1",
+    "facet": "CM",
+    "facet_name": "Citation mapping and metadata",
+    "item": "Every in-text marker resolves to a reference entry",
+    "status": "pass",
+    "findings": [],
+    "note": "[1]-[3] resolve to entries",
+    "loc": "EX-P10..EX-P12"
+   },
+   {
+    "check_id": "CM2",
+    "facet": "CM",
+    "facet_name": "Citation mapping and metadata",
+    "item": "Reference entries that are never cited",
+    "status": "pass",
+    "findings": [],
+    "note": "every entry is cited",
+    "loc": ""
+   },
+   {
+    "check_id": "CM3",
+    "facet": "CM",
+    "facet_name": "Citation mapping and metadata",
+    "item": "Entry metadata complete and consistent (authors, year, title, journal, volume/pages, DOI)",
+    "status": "needs_review",
+    "findings": [],
+    "note": "entries lack DOIs; metadata cannot be verified offline",
+    "loc": "EX-P10"
+   },
+   {
+    "check_id": "CM4",
+    "facet": "CM",
+    "facet_name": "Citation mapping and metadata",
+    "item": "One consistent citation style in text and list",
+    "status": "pass",
+    "findings": [],
+    "note": "numeric style throughout",
+    "loc": ""
+   },
+   {
+    "check_id": "SR1",
+    "facet": "SR",
+    "facet_name": "Source reliability and version",
+    "item": "Preprints, in-press, unpublished data or personal communications used as support",
+    "status": "pass",
+    "findings": [],
+    "note": "no preprints or unpublished sources cited",
+    "loc": ""
+   },
+   {
+    "check_id": "SR2",
+    "facet": "SR",
+    "facet_name": "Source reliability and version",
+    "item": "Retraction / correction / version notes visible in the material",
+    "status": "needs_review",
+    "findings": [],
+    "note": "no retraction or correction notes in the material; not checked online",
+    "loc": ""
+   },
+   {
+    "check_id": "SR3",
+    "facet": "SR",
+    "facet_name": "Source reliability and version",
+    "item": "Factual statements with no source at all ('it is well known...')",
+    "status": "pass",
+    "findings": [],
+    "note": "no unsourced 'well known' statement",
+    "loc": ""
+   },
+   {
+    "check_id": "EL1",
+    "facet": "EL",
+    "facet_name": "Evidence location",
+    "item": "Each abstract/conclusion fact traceable to a result, table or figure location",
+    "status": "pass",
+    "findings": [],
+    "note": "abstract retention values traceable to EX-P05",
+    "loc": "EX-P05#s1"
+   },
+   {
+    "check_id": "EL2",
+    "facet": "EL",
+    "facet_name": "Evidence location",
+    "item": "Figures/tables referred to in the text exist and say what the text says",
+    "status": "issue",
+    "findings": [
+     "F03"
+    ],
+    "note": "Table 1 caption conflicts with the methods (see F03)",
+    "loc": "EX-P06"
+   },
+   {
+    "check_id": "NC1",
+    "facet": "NC",
+    "facet_name": "Numeric and statistical consistency",
+    "item": "Numbers agree across abstract, text, tables and captions",
+    "status": "issue",
+    "findings": [
+     "F03"
+    ],
+    "note": "",
+    "loc": ""
+   },
+   {
+    "check_id": "NC2",
+    "facet": "NC",
+    "facet_name": "Numeric and statistical consistency",
+    "item": "Sample sizes and percentages arithmetically consistent",
+    "status": "pass",
+    "findings": [],
+    "note": "two groups of five = ten cells",
+    "loc": "EX-P03#s1"
+   },
+   {
+    "check_id": "NC3",
+    "facet": "NC",
+    "facet_name": "Numeric and statistical consistency",
+    "item": "Significance wording matches the reported p values / CIs",
+    "status": "needs_review",
+    "findings": [],
+    "note": "p < 0.05 without test or statistic",
+    "loc": "EX-P05#s1"
+   },
+   {
+    "check_id": "AC1",
+    "facet": "AC",
+    "facet_name": "Argument chain",
+    "item": "Conclusion jumps or generalisation beyond the evidence",
+    "status": "issue",
+    "findings": [
+     "F04"
+    ],
+    "note": "",
+    "loc": ""
+   },
+   {
+    "check_id": "AC2",
+    "facet": "AC",
+    "facet_name": "Argument chain",
+    "item": "Causal claims built on associational evidence or missing controls",
+    "status": "pass",
+    "findings": [],
+    "note": "charge rate was assigned by the experimenters",
+    "loc": "EX-P03#s1"
+   },
+   {
+    "check_id": "AN1",
+    "facet": "AN",
+    "facet_name": "Academic norms",
+    "item": "Data/code availability statement",
+    "status": "needs_review",
+    "findings": [],
+    "note": "deposit announced, accession pending",
+    "loc": "EX-P09#s1"
+   },
+   {
+    "check_id": "AN2",
+    "facet": "AN",
+    "facet_name": "Academic norms",
+    "item": "Ethics, competing interests and funding statements",
+    "status": "pass",
+    "findings": [],
+    "note": "competing-interest statement present",
+    "loc": "EX-P09#s2"
+   },
+   {
+    "check_id": "AN3",
+    "facet": "AN",
+    "facet_name": "Academic norms",
+    "item": "Authorship / duplicate-publication signals visible in the material",
+    "status": "needs_review",
+    "findings": [],
+    "note": "Table 1 also appeared in an earlier abstract that is not cited",
+    "loc": "EX-P08#s3"
+   }
+  ]
+ },
+ "status_reason": "every checklist item has a status; every quote located verbatim",
+ "uncertainties": [
+  {
+   "type": "needs_review",
+   "kind": "check",
+   "id": "CM3",
+   "title": "Entry metadata complete and consistent (authors, year, title, journal, volume/pages, DOI)",
+   "why": "entries lack DOIs; metadata cannot be verified offline"
+  },
+  {
+   "type": "needs_review",
+   "kind": "check",
+   "id": "SR2",
+   "title": "Retraction / correction / version notes visible in the material",
+   "why": "no retraction or correction notes in the material; not checked online"
+  },
+  {
+   "type": "needs_review",
+   "kind": "check",
+   "id": "NC3",
+   "title": "Significance wording matches the reported p values / CIs",
+   "why": "p < 0.05 without test or statistic"
+  },
+  {
+   "type": "needs_review",
+   "kind": "check",
+   "id": "AN1",
+   "title": "Data/code availability statement",
+   "why": "deposit announced, accession pending"
+  },
+  {
+   "type": "needs_review",
+   "kind": "check",
+   "id": "AN3",
+   "title": "Authorship / duplicate-publication signals visible in the material",
+   "why": "Table 1 also appeared in an earlier abstract that is not cited"
+  },
+  {
+   "type": "material_limit",
+   "detail": "EX-P07: figure image not viewable; only its caption was reviewed: Fig 1. Cell construction diagram reproduced from the supplier's datasheet."
+  },
+  {
+   "type": "scope",
+   "detail": "Judged only from the supplied material; cited papers that were not supplied are not read, so citation-support judgements about them rely on the reference entry and the citing sentence and are marked needs_review."
+  },
+  {
+   "type": "scope",
+   "detail": "Figures are images the model cannot view; figure content is judged from captions and text only."
+  },
+  {
+   "type": "scope",
+   "detail": "Retraction/correction status and journal policies are not looked up online; only what the material states is used."
+  },
+  {
+   "type": "scope",
+   "detail": "Out of scope: language polishing, translation, plagiarism/similarity checking, typesetting, re-analysis of raw data."
+  }
+ ],
+ "run_record": {
+  "kit": "review-kit 1.1.0",
+  "profile": "citation-fact-check",
+  "finalized_at": "2026-11-23T17:40:59Z",
+  "seconds_since_ingest": 0,
+  "validation": {
+   "errors": [],
+   "warnings": [],
+   "auto_corrections": []
+  },
+  "method": "ingest.py (located paragraphs) -> scan.py (deterministic candidates) -> agent reads the manuscript and records findings/checks -> finalize.py (verbatim quote location, absence grep, enum normalisation, checklist completion, contract mapping)"
+ },
+ "deliverables": {
+  "report_markdown": "/app/output/review_report.md",
+  "findings_csv": "/app/output/findings.csv",
+  "checklist_csv": "/app/output/checklist.csv",
+  "validation": "/app/output/review_checks.json"
+ }
+}

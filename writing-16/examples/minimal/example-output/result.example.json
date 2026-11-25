@@ -1,0 +1,331 @@
+{
+ "_example_note": "EXAMPLE OUTPUT on synthetic material (examples/minimal), written by one real build --no-render run; directory names shown as /input and /app/output; not a formal case result",
+ "case_id": "EXAMPLE-NOT-A-TEST-CASE",
+ "status": "completed",
+ "deliverable": {
+  "title": "给钢铁穿“锌外衣”：盐雾试验里少掉六成重量",
+  "genre": "public_article (guessed from the instruction)",
+  "audience": "general_public (guessed from the instruction)",
+  "language": "zh",
+  "length": {
+   "han_chars": 203,
+   "nonspace_chars": 252,
+   "latin_words": 4
+  },
+  "length_limit": {
+   "min": 200,
+   "max": 400,
+   "unit": "han_chars"
+  },
+  "files": {
+   "markdown": "/app/output/deliverable.md",
+   "tagged_markdown": "/app/output/deliverable_tagged.md",
+   "docx": "/app/output/deliverable.docx",
+   "html": "/app/output/deliverable.html",
+   "side_by_side_md": "/app/output/side_by_side.md",
+   "side_by_side_html": "/app/output/side_by_side.html"
+  },
+  "preview": {
+   "html": "/app/output/deliverable.html",
+   "pdf": null,
+   "png": null
+  },
+  "text": "# 给钢铁穿“锌外衣”：盐雾试验里少掉六成重量\n\n钢铁生锈会一点点“吃掉”材料。研究者给24块小钢片刷上富锌涂层（ZRC，一种含大量锌粉的防锈漆），放进中性盐雾试验（NSS，把样品放进充满盐雾的箱子里加速生锈）箱中连续500 h。\n\n结果是：与没刷涂层的对照钢片相比，刷了涂层的钢片平均少损失62%的质量，每组各12块。研究者认为，这种涂层可能延长钢件的使用寿命。\n\n不过要注意：盐雾试验是一种加速试验，结果不能直接换算成户外能用多少年；涂层厚度在60到80 um之间波动，也可能影响结果。这项研究还没有做真实户外暴露测试。\n"
+ },
+ "preserved_facts": {
+  "summary": "6/6 numbers in the new text match the cited source exactly; 0 not found in source; 0 priority source facts not carried (each with treatment).",
+  "numbers": [
+   {
+    "draft_location": "D2.2",
+    "draft_sentence": "研究者给24块小钢片刷上富锌涂层（ZRC，一种含大量锌粉的防锈漆），放进中性盐雾试验（NSS，把样品放进充满盐雾的箱子里加速生锈）箱中连续500 h。",
+    "values": [
+     {
+      "value": "24",
+      "treatment": "exact",
+      "source_ids": [
+       "EX-P002"
+      ],
+      "excerpt_no": 1
+     },
+     {
+      "value": "500h",
+      "treatment": "exact",
+      "source_ids": [
+       "EX-P002"
+      ],
+      "excerpt_no": 1
+     }
+    ],
+    "source_excerpts": [
+     "We tested a zinc-rich coating (ZRC) on 24 steel coupons in a neutral salt spray (NSS) chamber for 500 h."
+    ]
+   },
+   {
+    "draft_location": "D3.1",
+    "draft_sentence": "结果是：与没刷涂层的对照钢片相比，刷了涂层的钢片平均少损失62%的质量，每组各12块。",
+    "values": [
+     {
+      "value": "62%",
+      "treatment": "exact",
+      "source_ids": [
+       "EX-P002"
+      ],
+      "excerpt_no": 1
+     },
+     {
+      "value": "12",
+      "treatment": "exact",
+      "source_ids": [
+       "EX-P002"
+      ],
+      "excerpt_no": 1
+     }
+    ],
+    "source_excerpts": [
+     "Coated coupons lost on average 62% less mass than uncoated controls (n = 12 per group)."
+    ]
+   },
+   {
+    "draft_location": "D4.1",
+    "draft_sentence": "不过要注意：盐雾试验是一种加速试验，结果不能直接换算成户外能用多少年；涂层厚度在60到80 um之间波动，也可能影响结果。",
+    "values": [
+     {
+      "value": "60",
+      "treatment": "exact",
+      "source_ids": [
+       "EX-P004"
+      ],
+      "excerpt_no": 1
+     },
+     {
+      "value": "80um",
+      "treatment": "exact",
+      "source_ids": [
+       "EX-P004"
+      ],
+      "excerpt_no": 1
+     }
+    ],
+    "source_excerpts": [
+     "Coating thickness varied between 60 and 80 um, which could affect the result."
+    ]
+   }
+  ],
+  "key_claims_and_qualifiers": [
+   {
+    "kind": "conclusion",
+    "source_id": "EX-P002",
+    "section": "Abstract",
+    "source_quote": "Coated coupons lost on average 62% less mass than uncoated controls (n = 12 per group).",
+    "scope_words_in_source": [],
+    "strength_in_source": "reported",
+    "link": "sentence",
+    "in_text": [
+     {
+      "claim_id": "E002",
+      "draft_location": "D3.1",
+      "draft_sentence": "结果是：与没刷涂层的对照钢片相比，刷了涂层的钢片平均少损失62%的质量，每组各12块。",
+      "strength_in_text": "reported"
+     }
+    ]
+   },
+   {
+    "kind": "conclusion",
+    "source_id": "EX-P004",
+    "section": "Discussion",
+    "source_quote": "Coating thickness varied between 60 and 80 um, which could affect the result.",
+    "scope_words_in_source": [],
+    "strength_in_source": "tentative",
+    "link": "sentence",
+    "in_text": [
+     {
+      "claim_id": "E003",
+      "draft_location": "D4.1",
+      "draft_sentence": "不过要注意：盐雾试验是一种加速试验，结果不能直接换算成户外能用多少年；涂层厚度在60到80 um之间波动，也可能影响结果。",
+      "strength_in_text": "tentative"
+     }
+    ]
+   }
+  ],
+  "terms": [],
+  "derived_numbers": [],
+  "priority_facts_not_carried": [],
+  "source_conclusions_and_limits_not_linked": [
+   {
+    "kind": "limitation",
+    "source_id": "EX-P002",
+    "section": "Abstract",
+    "sentence": "The coating may extend service life, but field exposure was not tested.",
+    "treatment": "its paragraph is linked at D2, this sentence has no link of its own: compare it with the text there"
+   },
+   {
+    "kind": "limitation",
+    "source_id": "EX-P004",
+    "section": "Discussion",
+    "sentence": "Salt spray is an accelerated test; its results do not translate directly into years of outdoor life.",
+    "treatment": "its paragraph is linked at D4, this sentence has no link of its own: compare it with the text there"
+   }
+  ],
+  "key_claims_note": "key_claims_and_qualifiers: computed from evidence_map (verbatim quotes); kind, scope words and strength are keyword labels for review. source_conclusions_and_limits_not_linked: source conclusions / limitations without a link of their own in the new text (left out, or restated without a tag), with the writer's reason where given."
+ },
+ "evidence_map": [
+  {
+   "claim_id": "E001",
+   "draft_location": "D2.2",
+   "draft_sentence": "研究者给24块小钢片刷上富锌涂层（ZRC，一种含大量锌粉的防锈漆），放进中性盐雾试验（NSS，把样品放进充满盐雾的箱子里加速生锈）箱中连续500 h。",
+   "source_ids": [
+    "EX-P002"
+   ],
+   "verbatim_quote": "We tested a zinc-rich coating (ZRC) on 24 steel coupons in a neutral salt spray (NSS) chamber for 500 h.",
+   "quote_source_id": "EX-P002",
+   "strength": "reported result (as measured in source)"
+  },
+  {
+   "claim_id": "E002",
+   "draft_location": "D3.1",
+   "draft_sentence": "结果是：与没刷涂层的对照钢片相比，刷了涂层的钢片平均少损失62%的质量，每组各12块。",
+   "source_ids": [
+    "EX-P002"
+   ],
+   "verbatim_quote": "Coated coupons lost on average 62% less mass than uncoated controls (n = 12 per group).",
+   "quote_source_id": "EX-P002",
+   "strength": "reported result (as measured in source)"
+  },
+  {
+   "claim_id": "E003",
+   "draft_location": "D4.1",
+   "draft_sentence": "不过要注意：盐雾试验是一种加速试验，结果不能直接换算成户外能用多少年；涂层厚度在60到80 um之间波动，也可能影响结果。",
+   "source_ids": [
+    "EX-P004"
+   ],
+   "verbatim_quote": "Coating thickness varied between 60 and 80 um, which could affect the result.",
+   "quote_source_id": "EX-P004",
+   "strength": "qualified (tentative)"
+  },
+  {
+   "claim_id": "E004",
+   "draft_location": "D2.1",
+   "draft_sentence": "钢铁生锈会一点点“吃掉”材料。",
+   "source_ids": [],
+   "verbatim_quote": null,
+   "status": "no source paragraph linked: framing, explanation or a recommendation; the author checks it states no new fact (see side_by_side.md)"
+  },
+  {
+   "claim_id": "E005",
+   "draft_location": "D3.2",
+   "draft_sentence": "研究者认为，这种涂层可能延长钢件的使用寿命。",
+   "source_ids": [],
+   "verbatim_quote": null,
+   "status": "no source paragraph linked: framing, explanation or a recommendation; the author checks it states no new fact (see side_by_side.md)"
+  },
+  {
+   "claim_id": "E006",
+   "draft_location": "D4.2",
+   "draft_sentence": "这项研究还没有做真实户外暴露测试。",
+   "source_ids": [],
+   "verbatim_quote": null,
+   "status": "no source paragraph linked: framing, explanation or a recommendation; the author checks it states no new fact (see side_by_side.md)"
+  }
+ ],
+ "change_log": {
+  "summary": "Rewrote the source for: general_public (guessed from the instruction); genre: public_article (guessed from the instruction); length 203 han chars; 0 source conflicts and 2 author checks recorded; 0 audit errors left.",
+  "transformation": {
+   "source": {
+    "title": "Synthetic example: coating test on steel coupons",
+    "doi": null
+   },
+   "target_genre": "public_article (guessed from the instruction)",
+   "audience": "general_public (guessed from the instruction)",
+   "audience_profile": null,
+   "genre_mapping": null
+  },
+  "paragraph_actions": [
+   {
+    "action": "not_used_without_reason",
+    "source_ids": [
+     "EX-P003"
+    ],
+    "reason": "not drawn on in the new text (no number or tag links to it); flagged for reviewer"
+   }
+  ],
+  "term_lock": [],
+  "edits": [],
+  "self_check_rounds": [
+   {
+    "round": 1,
+    "at_s": 0.1,
+    "errors": 0,
+    "warnings": 0,
+    "numbers_exact": 6,
+    "numbers_checked": 6
+   }
+  ],
+  "human_confirmation": [
+   "confirm the wording 少掉六成 for 62%",
+   "confirm the title is acceptable to the authors",
+   "Source consistency: 24 (EX-P002) stated in abstract/summary but not found in body/tables; check before reuse",
+   "Source consistency: 500h (EX-P002) stated in abstract/summary but not found in body/tables; check before reuse",
+   "Source consistency: 62% (EX-P002) stated in abstract/summary but not found in body/tables; check before reuse",
+   "Source consistency: 12 (EX-P002) stated in abstract/summary but not found in body/tables; check before reuse"
+  ],
+  "material_gaps": [
+   "no field-exposure data",
+   "no cost data"
+  ],
+  "conflicts": [],
+  "unresolved": [],
+  "heuristic_flags_for_review": {
+   "note": "automatic pattern checks left after the writer's last fix round; they are prompts for a human check, not confirmed errors (false positives are possible)",
+   "items": []
+  },
+  "comparison_file": "/app/output/side_by_side.md",
+  "version": {
+   "skill": "research-translation-ledger 2.4.2",
+   "generated_at": "2026-11-23T17:20:31Z",
+   "case_input_version": null
+  }
+ },
+ "uncertainty": {
+  "audit_errors": 0,
+  "audit_warnings": 0,
+  "limits": [
+   "no PDF preview could be rendered in this environment; HTML preview provided"
+  ],
+  "material_inventory": [
+   {
+    "path": "/input/material.json",
+    "used": true,
+    "paragraphs": 4
+   }
+  ]
+ },
+ "run_report": {
+  "elapsed_s_since_init": 0.1,
+  "audit_rounds": 1,
+  "audit_trend": [
+   [
+    0,
+    0
+   ]
+  ],
+  "checks_executed": [
+   "number trace",
+   "source-id validity",
+   "figure/table ref existence",
+   "qualifier/hedge retention",
+   "causal-upgrade",
+   "overclaim lexicon",
+   "abbreviation first-use",
+   "term lock",
+   "length window",
+   "limitation present",
+   "must-keep coverage",
+   "paragraph accounting",
+   "verbatim quote = substring of cited paragraph"
+  ],
+  "quote_verification": {
+   "verified_substring": 3,
+   "failed": 0
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "_comment": "EXAMPLE SHAPE ONLY: every value below is an invented placeholder. Replace all of it with the case's own content and locators.",
+ "summary": "Chosen plan and the numbers that decide it; why each other plan was rejected; what would flip the choice.",
+ "status": {
+  "state": "complete",
+  "reason": "..."
+ },
+ "comparison_fields": [
+  {
+   "field": "throughput",
+   "definition": "samples per instrument day as stated",
+   "unit": "samples/day",
+   "rule": "must be >= case volume / window days (hard)",
+   "weight": 0.0,
+   "source": "brief.md L<n>"
+  },
+  {
+   "field": "total_cost",
+   "definition": "instrument time + consumables + labor + rework",
+   "unit": "CNY",
+   "rule": "lower is better",
+   "weight": 0.3,
+   "source": "plan_ledger.md"
+  }
+ ],
+ "plan_matrix": [
+  {
+   "plan": "B",
+   "field": "total_cost",
+   "value": "<ledger>",
+   "unit": "CNY",
+   "source": "plan_ledger.md"
+  }
+ ],
+ "choice": {
+  "selected": "B",
+  "why": "...numbers...",
+  "conditions": [
+   "..."
+  ],
+  "fallback": "C if condition 1 fails",
+  "source": "plan_ledger.md"
+ },
+ "rejected": [
+  {
+   "plan": "A",
+   "deciding_reason": "<metric value> vs <required value> (hard)",
+   "other_reasons": [
+    "..."
+   ],
+   "source": "option_A.md L<n>"
+  }
+ ],
+ "sensitivity": [
+  {
+   "change": "double the time weight",
+   "effect": "winner unchanged (ledger)",
+   "threshold": "...",
+   "source": "plan_ledger.md"
+  }
+ ],
+ "basis": [
+  {
+   "design_choice": "...",
+   "basis": "source",
+   "source": "..."
+  }
+ ],
+ "risks": [
+  {
+   "failure_mode": "no signal above blank",
+   "detection_criterion": "readout < 3x blank SD in the first run",
+   "consequence": "day 1-2 lost",
+   "mitigation": "include positive control in run 1",
+   "stop_loss": "stop after 2 failed runs",
+   "fallback": "switch to the alternative readout named in the source",
+   "source": "source.pdf p<n>"
+  }
+ ],
+ "confirmations": [
+  {
+   "item": "hazard assessment of reagent X",
+   "type": "safety",
+   "why": "inputs give no SDS",
+   "owner_role": "lab safety officer",
+   "blocking": true,
+   "source": "stores.csv L<n>"
+  }
+ ],
+ "assumptions": [
+  {
+   "assumption": "contract prices are planning values, not quotes",
+   "impact": "totals change if real quotes differ",
+   "source": "case.json:$.notes"
+  }
+ ],
+ "uncertainty": [
+  {
+   "item": "response at untested settings",
+   "why": "only nearest measured point available",
+   "effect": "+/- one domain step"
+  }
+ ],
+ "missing_information": [
+  {
+   "item": "price of item Y",
+   "needed_for": "total cost",
+   "how_to_obtain": "ask facility manager",
+   "source": "rates.csv (absent)"
+  }
+ ],
+ "change_log": [
+  {
+   "version": "answer-1",
+   "change": "first complete answer",
+   "reason": "ledger computed"
+  }
+ ],
+ "contract": {
+  "<output_contract field>": [
+   "<section>",
+   "<section>"
+  ],
+  "<another field>": "<section>"
+ }
+}

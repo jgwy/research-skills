@@ -1,0 +1,140 @@
+{
+ "title": "EXAMPLE: 硅烷涂层对钢试样耐腐蚀性的影响（示例，非正式案例）",
+ "deliverable_type": "文献证据驱动段落（示例）",
+ "sources_meta": [
+  {
+   "source": "EX-PAPER",
+   "title": "Synthetic example paper on a coating (not a real publication)",
+   "doi": null,
+   "status": "synthetic example"
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "claim": "Coated and uncoated groups had three coupons each, immersed in 3.5 wt% NaCl at 25 C for 30 days, without a statistical test.",
+   "source_role": "method",
+   "evidence": [
+    {
+     "source_id": "EX-P003",
+     "quote": "Three coated and three uncoated coupons were immersed in 3.5 wt% NaCl at 25 C for 30 days; no statistical test was performed.",
+     "supports": "design, n, conditions"
+    }
+   ],
+   "support": "supported",
+   "strength": "A",
+   "strength_rationale": "method statement reported directly by the authors",
+   "conditions": "3.5 wt% NaCl, 25 C, 30 days"
+  },
+  {
+   "id": "C2",
+   "claim": "At 25 C, mean mass loss after 30 days was 0.42 mg/cm2 for coated vs 1.10 mg/cm2 for uncoated coupons.",
+   "source_role": "own_result",
+   "evidence": [
+    {
+     "source_id": "EX-P004",
+     "quote": "Mean mass loss was 0.42 mg/cm2 for coated coupons and 1.10 mg/cm2 for uncoated coupons after 30 days.",
+     "supports": "both group means"
+    },
+    {
+     "source_id": "EX-P003",
+     "quote": "at 25 C for 30 days",
+     "supports": "test condition"
+    }
+   ],
+   "support": "supported",
+   "strength": "B",
+   "strength_rationale": "single study, n = 3 per group, no statistical test, no dispersion reported",
+   "conditions": "25 C immersion only",
+   "allowed_wording": "在该研究条件下观察到",
+   "uncertainty": "variance not reported"
+  },
+  {
+   "id": "C3",
+   "claim": "At 60 C the coated coupons blistered and their mass loss (0.95 mg/cm2) approached that of uncoated coupons.",
+   "source_role": "own_result",
+   "evidence": [
+    {
+     "source_id": "EX-P005",
+     "quote": "At 60 C the coated coupons showed blistering and their mass loss (0.95 mg/cm2) approached that of uncoated coupons."
+    }
+   ],
+   "support": "supported",
+   "strength": "B",
+   "strength_rationale": "single observation set, no statistics",
+   "conditions": "60 C"
+  },
+  {
+   "id": "C4",
+   "claim": "The abstract's 'improved ... in all conditions tested' conflicts with the 60 C result.",
+   "source_role": "own_result",
+   "evidence": [
+    {
+     "source_id": "EX-P001",
+     "quote": "significantly improved the corrosion resistance of steel coupons in all conditions tested"
+    },
+    {
+     "source_id": "EX-P005",
+     "quote": "approached that of uncoated coupons"
+    }
+   ],
+   "support": "conflicting",
+   "strength": "C",
+   "strength_rationale": "abstract wording not backed by a reported test; body shows an exception",
+   "conflict_note": "abstract generalises to all conditions; Results show near-equal loss at 60 C"
+  },
+  {
+   "id": "C5",
+   "claim": "The authors speculate the coating may act as a chloride diffusion barrier; the mechanism was not measured.",
+   "source_role": "author_interpretation",
+   "evidence": [
+    {
+     "source_id": "EX-P006",
+     "quote": "We speculate that the coating acts as a barrier to chloride diffusion, although this mechanism was not measured directly."
+    }
+   ],
+   "support": "supported",
+   "strength": "C",
+   "strength_rationale": "author speculation without direct measurement"
+  },
+  {
+   "id": "C6",
+   "claim": "Silane films slowing chloride ingress is a second-hand statement cited from ref. [3].",
+   "source_role": "secondary_citation",
+   "evidence": [
+    {
+     "source_id": "EX-P002",
+     "quote": "Silane films are known to slow chloride ingress on carbon steel [3]."
+    }
+   ],
+   "support": "supported",
+   "strength": "C",
+   "strength_rationale": "secondary citation; primary source [3] not supplied"
+  },
+  {
+   "id": "C7",
+   "claim": "Long-term (> 30 days) field performance of the coating.",
+   "source_role": "other",
+   "evidence": [],
+   "support": "not_found",
+   "strength": "D",
+   "strength_rationale": "no block reports field or long-term data"
+  }
+ ],
+ "gaps": [
+  "No data beyond 30 days or outside the laboratory (C7).",
+  "No dispersion or statistical test for mass loss (C2, C3)."
+ ],
+ "conflicts": [
+  "C4: abstract claims improvement in all conditions; Results at 60 C show near-equal mass loss."
+ ],
+ "human_confirmation": [
+  "Primary reference [3] behind C6 was not supplied; its content is unverified."
+ ],
+ "change_log": [
+  {
+   "step": "ledger",
+   "detail": "EXAMPLE: 7 claims; abstract generalisation downgraded to C and recorded as a conflict"
+  }
+ ]
+}

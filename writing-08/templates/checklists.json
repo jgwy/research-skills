@@ -1,0 +1,404 @@
+{
+ "_about": "Methods/experiments element checklist used by me_init.py (coverage scan) and me_finalize.py (coverage report). Each item: id, category (one of the six task elements: steps, setup, parameters, data, controls, repro_limits), labels, a regex that finds evidence in the materials, and the question to ask the author when nothing is found. Profiles are switched on by keyword counts (profile_triggers). Edit this file to add a domain; no code change needed.",
+ "categories": {
+  "steps": {
+   "en": "Procedure / method steps",
+   "zh": "方法步骤"
+  },
+  "setup": {
+   "en": "Experimental setup (environment, runs, seeds, repetitions)",
+   "zh": "实验设置（环境、流程、种子与重复）"
+  },
+  "parameters": {
+   "en": "Parameters and their sources",
+   "zh": "参数与来源"
+  },
+  "data": {
+   "en": "Data / samples and splits",
+   "zh": "数据集/样本与划分"
+  },
+  "controls": {
+   "en": "Controls, baselines, metrics and statistics",
+   "zh": "对照、基线、指标与统计"
+  },
+  "repro_limits": {
+   "en": "Reproducibility and limitations",
+   "zh": "可复现性与限制条件"
+  }
+ },
+ "profile_triggers": {
+  "ml": "learning rate|epoch|batch size|fine-?tun|neural network|transformer|\\bGPU\\b|training set|validation set|hyperparameter|checkpoint|optimi[sz]er|学习率|批大小|训练集|验证集|微调|超参",
+  "clinical": "randomi[sz]ed|patients|participants|clinical trial|informed consent|inclusion criteria|exclusion criteria|随机分组|患者|受试者|知情同意|纳入标准",
+  "wetlab": "incubat|reagent|centrifug|buffer|\\bmM\\b|µL|μL|\\bmL\\b|assay|cell line|purchased from|antibod|PCR|孵育|试剂|离心|缓冲液|细胞系",
+  "computational": "simulation|solver|mesh|time step|DFT|molecular dynamics|force field|convergence|cut-?off|仿真|模拟|求解器|网格|时间步长",
+  "instrument": "scanner|spectromet|microscop|detector|calibrat|resolution|voltage|\\bkV\\b|\\bmA\\b|sensor|仪器|扫描|探测器|校准|分辨率|电压"
+ },
+ "items": [
+  {
+   "id": "G-DESIGN",
+   "profile": "general",
+   "category": "steps",
+   "en": "study / experiment design stated",
+   "zh": "研究/实验设计类型",
+   "regex": "design|randomi[sz]ed|controlled|cross-?sectional|cohort|prospective|retrospective|ablation|we (?:compare|evaluate|experiment)|设计|对照试验|消融",
+   "q_en": "What is the overall design of the study/experiment (type, arms, phases)?",
+   "q_zh": "研究/实验的总体设计类型（分组、阶段）是什么？"
+  },
+  {
+   "id": "G-STEPS",
+   "profile": "general",
+   "category": "steps",
+   "en": "ordered procedure steps",
+   "zh": "有序操作步骤",
+   "regex": "first|then|next|after|followed by|finally|step|procedure|protocol|首先|然后|随后|最后|步骤|流程",
+   "q_en": "In what order were the steps performed, and what is the input and output of each?",
+   "q_zh": "各步骤的执行顺序及每步的输入、输出是什么？"
+  },
+  {
+   "id": "G-SOFTWARE",
+   "profile": "general",
+   "category": "setup",
+   "en": "software and versions",
+   "zh": "软件及版本",
+   "regex": "version|\\bv\\d+(?:\\.\\d+)+|SPSS|\\bR \\(|\\bR version|Python|MATLAB|Stata|SAS|GraphPad|PyTorch|TensorFlow|framework|library|package|软件|版本",
+   "q_en": "Which software/libraries were used, with exact versions?",
+   "q_zh": "使用了哪些软件/库，具体版本号是多少？",
+   "value_regex": "(?:version|v)\\s*\\d+(?:\\.\\d+)*|\\b\\d+\\.\\d+(?:\\.\\d+)\\b|版本\\s*\\d"
+  },
+  {
+   "id": "G-HARDWARE",
+   "profile": "general",
+   "category": "setup",
+   "en": "hardware / instrument / device model",
+   "zh": "硬件/仪器/设备型号",
+   "regex": "\\bGPU\\b|\\bCPU\\b|A100|V100|H100|RTX|TPU|machine|instrument|device|scanner|analy[sz]er|manufactur|\\((?:[A-Z][a-z]+,? )+[A-Z]{2,}\\)|Inc\\.|Ltd|GmbH|Corp|型号|仪器|设备|厂商",
+   "q_en": "Which hardware / instrument (model, manufacturer) was used for each step?",
+   "q_zh": "各步骤使用的硬件/仪器型号与厂商是什么？"
+  },
+  {
+   "id": "G-REPEATS",
+   "profile": "general",
+   "category": "setup",
+   "en": "number of repetitions / runs / replicates",
+   "zh": "重复次数/运行次数",
+   "regex": "repeat|replicat|\\bruns?\\b|times|triplicate|duplicate|independent experiments|seeds|重复|次实验|平行",
+   "q_en": "How many independent repetitions/runs were performed for each condition?",
+   "q_zh": "每个条件独立重复/运行了几次？",
+   "value_regex": "\\b(?:three|two|five|ten|\\d+)\\s+(?:independent |different )?(?:runs|repetitions|replicates|times|seeds?|random seed)|triplicate|重复\\s*\\d+|\\d+\\s*次"
+  },
+  {
+   "id": "G-DATA-SOURCE",
+   "profile": "general",
+   "category": "data",
+   "en": "data / sample source and size",
+   "zh": "数据/样本来源与规模",
+   "regex": "dataset|data set|corpus|samples?|participants|patients|specimen|\\bn\\s*=|collected|recruited|数据集|样本|受试者|患者|采集",
+   "q_en": "Where do the data/samples come from, and how many are there per group/subset?",
+   "q_zh": "数据/样本来源及各组/子集数量是多少？"
+  },
+  {
+   "id": "G-STATS",
+   "profile": "general",
+   "category": "controls",
+   "en": "statistical analysis / aggregation",
+   "zh": "统计分析/汇总方式",
+   "regex": "t-?test|ANOVA|chi-?squared|Mann|Wilcoxon|regression|mean|standard deviation|\\bSD\\b|confidence interval|p\\s*<|significan|统计|均值|标准差|检验",
+   "q_en": "How were results aggregated and tested (statistic, test, threshold)?",
+   "q_zh": "结果如何汇总与检验（统计量、检验方法、显著性阈值）？"
+  },
+  {
+   "id": "G-CONTROL",
+   "profile": "general",
+   "category": "controls",
+   "en": "control / baseline / comparison condition",
+   "zh": "对照/基线",
+   "regex": "control|baseline|compar|versus|\\bvs\\.?\\b|reference method|sham|placebo|对照|基线|比较",
+   "q_en": "What is the control/baseline, which version, and was it run under the same budget/conditions?",
+   "q_zh": "对照/基线是什么、版本为何、是否在相同条件/预算下运行？"
+  },
+  {
+   "id": "G-METRIC",
+   "profile": "general",
+   "category": "controls",
+   "en": "outcome measures / evaluation metrics",
+   "zh": "结局指标/评价指标",
+   "regex": "metric|outcome|accuracy|F1|AUC|RMSE|error|measured|endpoint|score|指标|结局|准确率|误差",
+   "q_en": "Which outcome measures/metrics were used, and how is each defined?",
+   "q_zh": "采用了哪些结局/评价指标，各自如何定义？"
+  },
+  {
+   "id": "G-CODE",
+   "profile": "general",
+   "category": "repro_limits",
+   "en": "code / protocol availability",
+   "zh": "代码/方案可获取性",
+   "regex": "github|gitlab|zenodo|code is available|code availability|repository|protocol (?:is )?archived|supplementary|代码|仓库|方案",
+   "q_en": "Where can the code/protocol be obtained (URL, commit or version)?",
+   "q_zh": "代码/实验方案在哪里获取（链接、提交号或版本）？"
+  },
+  {
+   "id": "G-DATA-AVAIL",
+   "profile": "general",
+   "category": "repro_limits",
+   "en": "data availability / access",
+   "zh": "数据获取方式",
+   "regex": "data availab|available (?:at|from|on request)|download|publicly available|accession|DOI|数据获取|公开|下载",
+   "q_en": "How can a reader obtain the data (link, accession, request procedure)?",
+   "q_zh": "读者如何获取数据（链接、登录号或申请方式）？"
+  },
+  {
+   "id": "G-LIMITS",
+   "profile": "general",
+   "category": "repro_limits",
+   "en": "limitations stated in the materials",
+   "zh": "材料中的局限性",
+   "regex": "limitation|caveat|cannot|could not|not (?:be )?generali[sz]|bias|局限|不足|偏倚",
+   "q_en": "Which known failure scenarios or scope limits should be stated?",
+   "q_zh": "应写明哪些已知失效场景或适用范围限制？"
+  },
+  {
+   "id": "ML-SPLIT",
+   "profile": "ml",
+   "category": "data",
+   "en": "train/validation/test split and its source",
+   "zh": "训练/验证/测试划分",
+   "regex": "train(?:ing)?[ /-]?(?:set|split|data)|dev(?:elopment)? set|validation|test (?:set|split)|split|fold|cross-?validation|训练集|验证集|测试集|划分|折",
+   "q_en": "How were train/validation/test sets defined (ratio, official split or random, seed)?",
+   "q_zh": "训练/验证/测试集如何划分（比例、官方划分或随机、种子）？",
+   "value_regex": "\\d+\\s*%|\\d+\\s*[:/]\\s*\\d+|\\d[\\d,]*\\s*(?:examples|samples|instances|articles|images)"
+  },
+  {
+   "id": "ML-DATA-VERSION",
+   "profile": "ml",
+   "category": "data",
+   "en": "dataset version / release",
+   "zh": "数据集版本",
+   "regex": "version|release|v\\d|20\\d\\d (?:edition|release)|SemEval|shared task|benchmark|版本|发布",
+   "q_en": "Which exact dataset version/release was used?",
+   "q_zh": "使用的数据集具体版本/发布号是什么？"
+  },
+  {
+   "id": "ML-PREPROC",
+   "profile": "ml",
+   "category": "data",
+   "en": "preprocessing / tokenisation / truncation",
+   "zh": "预处理/分词/截断",
+   "regex": "preprocess|tokeni[sz]|truncat|normali[sz]|clean|remov|augment|max(?:imum)? (?:sequence )?length|预处理|分词|截断|清洗",
+   "q_en": "What preprocessing was applied, in which order, to which subsets?",
+   "q_zh": "做了哪些预处理、顺序如何、作用于哪些子集？"
+  },
+  {
+   "id": "ML-MODEL",
+   "profile": "ml",
+   "category": "steps",
+   "en": "model / architecture and initial checkpoint",
+   "zh": "模型结构与初始权重",
+   "regex": "model|architecture|pre-?trained|checkpoint|BERT|RoBERTa|GPT|ResNet|layer|模型|结构|预训练",
+   "q_en": "Which model/architecture and which pre-trained checkpoint (name, version) were used?",
+   "q_zh": "使用了哪个模型/结构及哪个预训练权重（名称、版本）？"
+  },
+  {
+   "id": "ML-LR",
+   "profile": "ml",
+   "category": "parameters",
+   "en": "learning rate",
+   "zh": "学习率",
+   "regex": "learning[ _]rate|\\blr\\b|学习率",
+   "q_en": "What learning rate (and schedule) was used per configuration?",
+   "q_zh": "各配置的学习率（及调度方式）是多少？"
+  },
+  {
+   "id": "ML-BATCH",
+   "profile": "ml",
+   "category": "parameters",
+   "en": "batch size",
+   "zh": "批大小",
+   "regex": "batch[ _]size|\\bbs\\b|批大小|批量",
+   "q_en": "What batch size was used per configuration?",
+   "q_zh": "各配置的批大小是多少？"
+  },
+  {
+   "id": "ML-EPOCHS",
+   "profile": "ml",
+   "category": "parameters",
+   "en": "epochs / training steps / early stopping",
+   "zh": "训练轮数/步数/早停",
+   "regex": "epoch|training steps|max_steps|iterations|early stop|轮|迭代|早停",
+   "q_en": "How many epochs/steps were trained, and was early stopping used (criterion, patience)?",
+   "q_zh": "训练了多少轮/步，是否早停（准则、耐心值）？",
+   "value_regex": "\\d+\\s*(?:epochs?|training steps|iterations)|(?:epochs?|max_steps|num_train_epochs)\\s*[:=]?\\s*\\d+|\\d+\\s*(?:轮|步)"
+  },
+  {
+   "id": "ML-OPTIM",
+   "profile": "ml",
+   "category": "parameters",
+   "en": "optimizer, weight decay, warm-up, scheduler",
+   "zh": "优化器、权重衰减、预热与调度",
+   "regex": "optimi[sz]er|adam|sgd|weight[ _]decay|warm-?up|scheduler|linear decay|优化器|权重衰减|预热",
+   "q_en": "Which optimizer, weight decay, warm-up and LR scheduler were used?",
+   "q_zh": "使用了哪种优化器、权重衰减、预热与学习率调度？",
+   "value_regex": "adam|sgd|adafactor|rmsprop|lamb|优化器\\s*[:：]?\\s*\\w"
+  },
+  {
+   "id": "ML-SEED",
+   "profile": "ml",
+   "category": "setup",
+   "en": "random seeds (values)",
+   "zh": "随机种子（取值）",
+   "regex": "seed|随机种子",
+   "q_en": "Which random seed values were used for each run?",
+   "q_zh": "每次运行使用的随机种子取值是什么？",
+   "value_regex": "(?:random[_ ])?seed(?!s)(?!_?idx|_?index)\\s*(?:[:=]|was|of|set to)\\s*\\d+|seeds?\\s*(?:[:=]|were|of)\\s*[\\[(]\\s*\\d+\\s*,|随机种子\\D{0,6}\\d+"
+  },
+  {
+   "id": "ML-HPSEARCH",
+   "profile": "ml",
+   "category": "parameters",
+   "en": "hyperparameter search space and selection set",
+   "zh": "超参数搜索空间与选择依据",
+   "regex": "hyperparameter search|grid search|random search|search space|tuned on|selected on|optuna|sweep|超参数搜索|网格搜索|调参",
+   "q_en": "What search space/budget was used, and on which set were hyperparameters selected?",
+   "q_zh": "超参数搜索空间/预算是什么，在哪个数据集上选择？"
+  },
+  {
+   "id": "ML-COMPUTE",
+   "profile": "ml",
+   "category": "setup",
+   "en": "compute budget (GPU type/count, time, memory)",
+   "zh": "算力预算（GPU 型号/数量、时长、显存）",
+   "regex": "GPU|VRAM|memory|hours|runtime|wall[- ]?clock|speed|显存|算力|时长",
+   "q_en": "Which GPU type/count was used and how long did training take?",
+   "q_zh": "使用的 GPU 型号/数量及训练时长是多少？"
+  },
+  {
+   "id": "CL-REG",
+   "profile": "clinical",
+   "category": "repro_limits",
+   "en": "trial registration and ethics approval",
+   "zh": "注册与伦理审批",
+   "regex": "regist|IRCT|NCT\\d|ChiCTR|ISRCTN|ethic|IRB|approval|注册|伦理",
+   "q_en": "Registration ID and date, ethics approval ID and date: are they consistent with the trial period?",
+   "q_zh": "注册号及日期、伦理批号及日期是什么，与试验时间是否一致？"
+  },
+  {
+   "id": "CL-ELIG",
+   "profile": "clinical",
+   "category": "data",
+   "en": "inclusion / exclusion criteria",
+   "zh": "纳入/排除标准",
+   "regex": "inclusion|exclusion|eligib|纳入|排除",
+   "q_en": "What are the exact inclusion and exclusion criteria?",
+   "q_zh": "具体的纳入与排除标准是什么？"
+  },
+  {
+   "id": "CL-SAMPLESIZE",
+   "profile": "clinical",
+   "category": "data",
+   "en": "sample size calculation",
+   "zh": "样本量计算",
+   "regex": "sample size|power|G\\*Power|effect size|dropout|样本量|检验效能|脱落",
+   "q_en": "How was the sample size calculated (effect size, alpha, power, dropout)?",
+   "q_zh": "样本量如何计算（效应量、α、检验效能、脱落率）？"
+  },
+  {
+   "id": "CL-RANDOM",
+   "profile": "clinical",
+   "category": "setup",
+   "en": "randomisation, allocation concealment, blinding",
+   "zh": "随机化、分配隐藏与盲法",
+   "regex": "randomi[sz]|allocation|conceal|envelope|blind|masked|随机|分配隐藏|盲",
+   "q_en": "How was the random sequence generated and concealed, and who was blinded?",
+   "q_zh": "随机序列如何产生与隐藏，对谁设盲？"
+  },
+  {
+   "id": "CL-INTERV",
+   "profile": "clinical",
+   "category": "steps",
+   "en": "intervention dose (frequency, intensity, time, type)",
+   "zh": "干预剂量（频率、强度、时间、类型）",
+   "regex": "session|minutes|per week|intensity|dose|duration|frequency|次/周|分钟|强度|剂量|疗程",
+   "q_en": "What exactly did each session contain (FITT: frequency, intensity, time, type) and how was adherence recorded?",
+   "q_zh": "每次干预的具体内容（频率、强度、时间、类型）及依从性如何记录？"
+  },
+  {
+   "id": "CL-FLOW",
+   "profile": "clinical",
+   "category": "data",
+   "en": "participant flow (randomised vs analysed, withdrawals)",
+   "zh": "受试者流程（随机、脱落、分析人数）",
+   "regex": "withdr|drop-?out|lost to follow|analy[sz]ed|CONSORT|flow|脱落|退出|失访|纳入分析",
+   "q_en": "How many were randomised, withdrew (with reasons) and were analysed per group?",
+   "q_zh": "各组随机、退出（及原因）与最终分析人数各是多少？"
+  },
+  {
+   "id": "CL-MEASURE",
+   "profile": "clinical",
+   "category": "parameters",
+   "en": "measurement procedure and instruments",
+   "zh": "测量方法与仪器",
+   "regex": "measured|sample(?:s)? (?:were )?collected|analy[sz]er|scale|calibrated|formula|测量|采集|仪器|公式",
+   "q_en": "How and when was each outcome measured, with which instrument and formula?",
+   "q_zh": "各结局在何时、用何种仪器与公式测量？"
+  },
+  {
+   "id": "WL-REAGENT",
+   "profile": "wetlab",
+   "category": "parameters",
+   "en": "reagents with source, catalogue number, concentration",
+   "zh": "试剂来源、货号与浓度",
+   "regex": "purchased|catalog|cat\\.? ?no|Sigma|Thermo|concentration|\\bmM\\b|µM|μM|mg/mL|试剂|货号|浓度",
+   "q_en": "For each reagent: supplier, catalogue number, lot, final concentration?",
+   "q_zh": "各试剂的供应商、货号、批号与终浓度是什么？"
+  },
+  {
+   "id": "WL-CONDITIONS",
+   "profile": "wetlab",
+   "category": "parameters",
+   "en": "incubation/reaction conditions (time, temperature, speed)",
+   "zh": "孵育/反应条件（时间、温度、转速）",
+   "regex": "°C|℃|incubat|rpm|×\\s*g|x g|overnight|min(?:utes)? at|孵育|转速|温度",
+   "q_en": "Exact times, temperatures and speeds for each incubation/centrifugation step?",
+   "q_zh": "各孵育/离心步骤的时间、温度与转速是多少？"
+  },
+  {
+   "id": "WL-BIOREP",
+   "profile": "wetlab",
+   "category": "setup",
+   "en": "biological vs technical replicates",
+   "zh": "生物学重复与技术重复",
+   "regex": "biological replicate|technical replicate|independent experiments|n\\s*=\\s*\\d|生物学重复|技术重复",
+   "q_en": "How many biological and technical replicates per condition?",
+   "q_zh": "每个条件的生物学重复与技术重复各几次？"
+  },
+  {
+   "id": "CP-SOLVER",
+   "profile": "computational",
+   "category": "parameters",
+   "en": "solver / numerical settings (time step, mesh, convergence)",
+   "zh": "求解器与数值设置（步长、网格、收敛）",
+   "regex": "solver|time step|timestep|mesh|grid|convergence|tolerance|cut-?off|basis set|functional|求解|步长|网格|收敛|容差",
+   "q_en": "Solver, discretisation and convergence settings for each simulation?",
+   "q_zh": "各模拟的求解器、离散化与收敛设置是什么？"
+  },
+  {
+   "id": "IN-SETTINGS",
+   "profile": "instrument",
+   "category": "parameters",
+   "en": "instrument acquisition settings",
+   "zh": "仪器采集参数",
+   "regex": "\\bkV\\b|\\bmA\\b|voxel|resolution|exposure|wavelength|frequency|sampling rate|spatial|pixel|电压|电流|体素|分辨率|曝光|波长|采样率",
+   "q_en": "Acquisition settings for each instrument (energy, current, resolution, exposure, calibration)?",
+   "q_zh": "各仪器的采集参数（能量、电流、分辨率、曝光、校准）是什么？"
+  },
+  {
+   "id": "IN-CALIB",
+   "profile": "instrument",
+   "category": "setup",
+   "en": "calibration / reference standards",
+   "zh": "校准与参照标准",
+   "regex": "calibrat|reference standard|phantom|blank|standard curve|校准|标准品|体模|空白",
+   "q_en": "How were instruments calibrated, against which standards, and how often?",
+   "q_zh": "仪器如何校准、使用何种标准、频率如何？"
+  }
+ ]
+}

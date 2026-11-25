@@ -1,0 +1,4 @@
+{"criteria_version": "v1", "decisions": [
+ {"sid": "S001", "decision": "include", "reason_code": "INC", "criteria": ["I1", "I2"], "snippet": "Two matched office buildings with and without a green roof were monitored", "field": "abstract",
+  "arbitration_note": "I1 and I2 are met by the quoted sentence"},
+ {"sid": "S002", "decision": "exclude", "reason_code": "EX-PUB", "criteria": ["E1"], "snippet": "an overview of causes", "field": "title"}]}

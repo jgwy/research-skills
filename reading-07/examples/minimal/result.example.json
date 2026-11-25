@@ -1,0 +1,206 @@
+{
+ "case_id": "EXAMPLE-SYNTHETIC",
+ "status": "answered",
+ "status_reason": "every claim assessed; all quotes located in the sources",
+ "result": {
+  "task": "claim-level evidence verification (claim -> sub-judgements -> minimal evidence -> location -> verdict -> reason)",
+  "verdict_scale": {
+   "supported": "The located passage(s) entail every element of the (sub-)claim: subject, direction, comparator, magnitude (within stated rounding), population/conditions, significance and certainty.",
+   "partially_supported": "Part of the claim is entailed but another part is missing, narrower, weaker (e.g. association vs causation, hedged vs certain), approximated, or contradicted; or sources conflict.",
+   "contradicted": "The source explicitly reports the opposite, a different value for the same quantity under the same condition, or non-significance where significance is claimed.",
+   "insufficient_evidence": "The supplied sources do not report it (silent, only topically related, extrapolation beyond the tested scope, or material not supplied). Not the same as disproved."
+  },
+  "summary": {
+   "n_claims": 1,
+   "supported": 0,
+   "partially_supported": 1,
+   "contradicted": 0,
+   "insufficient_evidence": 0,
+   "not_assessed": 0,
+   "quotes_total": 3,
+   "quotes_located": 3
+  },
+  "review_effort": {
+   "subjudgements": 4,
+   "quotes_machine_verified": 3,
+   "items_needing_human_check": 1,
+   "seconds_since_ingest": 0,
+   "how_to_recheck": "each card gives source + paragraph id + page + sentence number; quotes were matched verbatim by finalize.py, so a reviewer only opens the cited sentence, plus the items listed in uncertainties with a human_check note"
+  },
+  "claim_verdicts": [
+   {
+    "claim_id": "X1",
+    "claim_text": "Reminder R shortened the delay before books were returned to 2 days and reduced lost books because borrowers found it friendly.",
+    "cited_sources": null,
+    "verdict": "partially_supported",
+    "rule_verdict": "partially_supported",
+    "qualifier": "shorter delay supported; the 2-day value and the lost-books part contradicted; the stated reason is not reported",
+    "subclaims": [
+     {
+      "id": "X1.a",
+      "text": "reminder R shortened the return delay vs no reminder",
+      "type": "comparison",
+      "core": true,
+      "verdict": "supported",
+      "evidence": [
+       {
+        "source_id": "SYN-A",
+        "pid": "SYN-A-P002",
+        "page": null,
+        "section": "Results",
+        "sentence": "s1",
+        "quote": "Books in the reminder group came back after a median of 4 days and books in the comparison group after a median of 9 days",
+        "stance": "supports",
+        "quote_check": "verbatim"
+       }
+      ],
+      "rationale": "same measure, reminder group shorter"
+     },
+     {
+      "id": "X1.b",
+      "text": "the delay with the reminder was 2 days",
+      "type": "numeric",
+      "core": true,
+      "verdict": "contradicted",
+      "evidence": [
+       {
+        "source_id": "SYN-A",
+        "pid": "SYN-A-P002",
+        "page": null,
+        "section": "Results",
+        "sentence": "s1",
+        "quote": "came back after a median of 4 days",
+        "stance": "contradicts",
+        "quote_check": "verbatim"
+       }
+      ],
+      "rationale": "the source gives 4 days; no passage states 2 days"
+     },
+     {
+      "id": "X1.c",
+      "text": "reminder R reduced lost books",
+      "type": "comparison",
+      "core": true,
+      "verdict": "contradicted",
+      "evidence": [
+       {
+        "source_id": "SYN-A",
+        "pid": "SYN-A-P003",
+        "page": null,
+        "section": "Results",
+        "sentence": "s1",
+        "quote": "More books were lost in the reminder group (five) than in the comparison group (three).",
+        "stance": "contradicts",
+        "quote_check": "verbatim"
+       }
+      ],
+      "rationale": "the reported direction is the opposite"
+     },
+     {
+      "id": "X1.d",
+      "text": "the effect arose because borrowers found the reminder friendly",
+      "type": "causal",
+      "core": false,
+      "verdict": "insufficient_evidence",
+      "evidence": [],
+      "rationale": "no passage reports borrower opinions or a mechanism",
+      "searched": "all paragraphs; grep 'friendl|opinion|because'"
+     }
+    ],
+    "conflicts": [],
+    "internal_inconsistencies": [],
+    "limitations": [
+     {
+      "detail": "120 loans per group",
+      "pid": "SYN-A-P002"
+     }
+    ],
+    "corrected_claim": "With reminder R, books came back after a median of 4 days versus 9 days without it (120 loans per group); more books were lost with the reminder (five versus three).",
+    "counter_evidence_check": "read all three paragraphs; P003 reports more lost books with the reminder and is quoted as contradicts"
+   }
+  ],
+  "sources": [
+   {
+    "source_id": "SYN-A",
+    "file": "material.json",
+    "title": "Synthetic note on reminder R (invented for this example)",
+    "n_paragraphs": 3
+   }
+  ],
+  "deliverables": {
+   "evidence_cards_markdown": "/app/output/evidence_cards.md",
+   "evidence_cards_csv": "/app/output/evidence_cards.csv",
+   "checks": "/app/output/verification_checks.json"
+  }
+ },
+ "claims": [
+  {
+   "claim_id": "X1",
+   "subclaim_id": "X1.a",
+   "kind": "comparison",
+   "statement": "reminder R shortened the return delay vs no reminder",
+   "verdict": "supported",
+   "evidence": "\"Books in the reminder group came back after a median of 4 days and books in the comparison group after a median of 9 days\"",
+   "source_id": "SYN-A",
+   "location": "SYN-A SYN-A-P002 s1",
+   "rationale": "same measure, reminder group shorter"
+  },
+  {
+   "claim_id": "X1",
+   "subclaim_id": "X1.b",
+   "kind": "numeric",
+   "statement": "the delay with the reminder was 2 days",
+   "verdict": "contradicted",
+   "evidence": "\"came back after a median of 4 days\"",
+   "source_id": "SYN-A",
+   "location": "SYN-A SYN-A-P002 s1",
+   "rationale": "the source gives 4 days; no passage states 2 days"
+  },
+  {
+   "claim_id": "X1",
+   "subclaim_id": "X1.c",
+   "kind": "comparison",
+   "statement": "reminder R reduced lost books",
+   "verdict": "contradicted",
+   "evidence": "\"More books were lost in the reminder group (five) than in the comparison group (three).\"",
+   "source_id": "SYN-A",
+   "location": "SYN-A SYN-A-P003 s1",
+   "rationale": "the reported direction is the opposite"
+  },
+  {
+   "claim_id": "X1",
+   "subclaim_id": "X1.d",
+   "kind": "causal",
+   "statement": "the effect arose because borrowers found the reminder friendly",
+   "verdict": "insufficient_evidence",
+   "evidence": "(no evidence located)",
+   "source_id": null,
+   "location": null,
+   "rationale": "no passage reports borrower opinions or a mechanism"
+  }
+ ],
+ "uncertainties": [
+  {
+   "type": "not_reported_or_cannot_determine",
+   "claim_id": "X1",
+   "subclaim_id": "X1.d",
+   "detail": "the effect arose because borrowers found the reminder friendly",
+   "searched": "all paragraphs; grep 'friendl|opinion|because'",
+   "human_check": "confirm absence in figures/supplement not supplied as text"
+  },
+  {
+   "type": "limitation",
+   "claim_id": "X1",
+   "detail": "120 loans per group",
+   "pid": "SYN-A-P002"
+  }
+ ],
+ "validation": {
+  "errors": [],
+  "warnings": [],
+  "auto_corrections": [],
+  "checked_at": "2026-11-11T12:55:59Z"
+ },
+ "method": "Evidence verification: ingest.py (paragraph index), search.py (BM25 + number matching candidates), model judgement per sub-claim under the SKILL.md verdict rules, finalize.py (verbatim quote location, sentence/page recomputation, verdict gates, aggregation, conflict listing).",
+ "NOTE": "EXAMPLE OUTPUT of the synthetic minimal example; not a test-case result"
+}

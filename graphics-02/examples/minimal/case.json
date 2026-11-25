@@ -1,0 +1,1 @@
+{"case_id": "EXAMPLE-1", "task_instruction": "Illustrative example only (not a test case): bar chart of signal by treatment, mean +/- s.d. with points.", "output_contract": ["case_id", "status", "editable_source", "export_artifact", "content_map", "compliance_checks", "exceptions"]}

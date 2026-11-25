@@ -1,0 +1,24 @@
+{
+  "figure_id": "example", "title": "Fictional LGX-RCX-KNA-TGA loop (illustrative)", "species": "human",
+  "compartments": [{"id": "extracellular"}, {"id": "membrane", "label": "Plasma membrane", "kind": "membrane"},
+                   {"id": "cytoplasm", "label": "Cytoplasm"}, {"id": "nucleus", "label": "Nucleus", "kind": "nucleus"}],
+  "entities": [
+    {"id": "LGX", "label": "LGX", "type": "ligand", "compartment": "extracellular", "source": {"file": "source/notes.txt", "locator": "L2", "quote": "The ligand LGX binds the membrane receptor RCX"}},
+    {"id": "RCX", "label": "RCX", "type": "receptor", "compartment": "membrane", "log2fc": 1.2, "data_ref": {"file": "data/values.csv", "match": {"name": "RCX"}, "column": "log2fc"}, "source": {"file": "source/notes.txt", "locator": "L2", "quote": "binds the membrane receptor RCX"}},
+    {"id": "KNA", "label": "KNA", "type": "kinase", "compartment": "cytoplasm", "log2fc": 2.0, "data_ref": {"file": "data/values.csv", "match": {"name": "KNA"}, "column": "log2fc"}, "source": {"file": "source/notes.txt", "locator": "L2", "quote": "phosphorylates the kinase KNA in the cytoplasm"}},
+    {"id": "KNAn", "label": "KNA", "type": "kinase", "compartment": "nucleus", "source": {"file": "source/notes.txt", "locator": "L3", "quote": "KNA translocates into the nucleus"}},
+    {"id": "TGA_g", "label": "TGA", "type": "gene", "compartment": "nucleus", "source": {"file": "source/notes.txt", "locator": "L3", "quote": "activates transcription of the gene TGA"}},
+    {"id": "TGA_p", "label": "TGA", "type": "protein", "compartment": "cytoplasm", "source": {"file": "source/notes.txt", "locator": "L4", "quote": "The TGA protein inhibits RCX"}}
+  ],
+  "edges": [
+    {"from": "LGX", "to": "RCX", "type": "binding", "source": {"file": "source/notes.txt", "locator": "L2", "quote": "The ligand LGX binds the membrane receptor RCX"}},
+    {"from": "RCX", "to": "KNA", "type": "phosphorylation", "source": {"file": "source/notes.txt", "locator": "L2", "quote": "Bound RCX phosphorylates the kinase KNA"}},
+    {"from": "KNA", "to": "KNAn", "type": "translocation", "source": {"file": "source/notes.txt", "locator": "L3", "quote": "KNA translocates into the nucleus"}},
+    {"from": "KNAn", "to": "TGA_g", "type": "transcription", "source": {"file": "source/notes.txt", "locator": "L3", "quote": "activates transcription of the gene TGA"}},
+    {"from": "TGA_g", "to": "TGA_p", "type": "translation", "source": {"file": "source/notes.txt", "locator": "L4", "quote": "The TGA protein"}},
+    {"from": "TGA_p", "to": "RCX", "type": "inhibition", "feedback": true, "source": {"file": "source/notes.txt", "locator": "L4", "quote": "The TGA protein inhibits RCX, closing a negative-feedback loop"}}
+  ],
+  "data_encoding": {"node_fill": {"field": "log2fc", "domain": [-2, 0, 2], "label": "log2 FC (Table V)", "source": "data/values.csv"}},
+  "requirements": {"required_entities": ["LGX", "RCX", "KNA", "TGA"]},
+  "export": {"formats": ["svg", "png", "pdf"], "dpi": 300, "width_mm": 120}
+}

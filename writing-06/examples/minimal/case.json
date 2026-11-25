@@ -1,0 +1,13 @@
+{
+ "case_id": "EX01",
+ "task_instruction": "Diagnose the structure and logic of manuscript.md and give executable edits.",
+ "output_contract": {
+  "case_id": "keep",
+  "deliverable": "editable structured product",
+  "evidence_map": "claim to source location",
+  "change_log": "edit actions, reasons, human checks"
+ },
+ "supplied_files": [
+  "manuscript.md"
+ ]
+}

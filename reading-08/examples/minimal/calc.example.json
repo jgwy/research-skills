@@ -1,0 +1,7 @@
+{"checks": [{"id": "N1", "formula": "F01", "purpose": "re-compute the reported tip deflection",
+  "values": {"P": {"value": 100, "unit": "N", "source_id": "EX01-P002", "quote": "For a tip load of 100 N"},
+             "L": {"value": 0.50, "unit": "m", "source_id": "EX01-P001", "quote": "L is the beam length (0.50 m)"},
+             "E": {"value": 200, "unit": "GPa", "source_id": "EX01-P001", "quote": "Young's modulus of the steel (200 GPa)"},
+             "I": {"value": "8.0e-9", "unit": "m^4", "source_id": "EX01-P001", "quote": "second moment of area (8.0×10^-9 m^4)"}},
+  "expected": {"value": 2.6, "unit": "mm", "source_id": "EX01-P002", "quote": "the measured deflection was 2.6 mm"}}],
+ "dimchecks": [{"id": "U1", "formula": "F01", "units": {"delta": "m", "P": "N", "L": "m", "E": "GPa", "I": "m^4"}}]}

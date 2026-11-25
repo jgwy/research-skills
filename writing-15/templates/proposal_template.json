@@ -1,0 +1,21 @@
+[
+ {
+  "target": "<target paragraph id from the workorder>",
+  "type": "scientific_condition",
+  "annotation": "Editorial annotation: <60-180 words. The condition, limitation or clarification a reader needs at this exact place; link the paragraph ids it relies on (see X-P0NN); separate what was measured from what is interpreted; every number must appear in a quote below or in the target text.>",
+  "quotes": [
+   {"text": "<verbatim sentence fragment from the target or a related block>", "block": "<block id>"},
+   {"text": "<verbatim fragment from a methods/results/table/limitation block or a reference entry>", "block": "<block id>"}
+  ],
+  "rationale": "<why this annotation belongs at this target>",
+  "uncertainty": "<what the supplied material cannot settle, or 'none beyond the quoted text'>"
+ },
+ {
+  "target": "<same target>",
+  "type": "clarification",
+  "annotation": "Editorial annotation: <alternative candidate with a different focus (terminology, citation fit, cross-chapter consistency)>",
+  "quotes": [{"text": "<verbatim>", "block": "<id>"}, {"text": "<verbatim>", "block": "<id>"}],
+  "rationale": "<...>",
+  "uncertainty": "<...>"
+ }
+]

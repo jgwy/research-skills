@@ -1,0 +1,135 @@
+{
+ "design": "paired before/after measurements on the same 12 modules, plus a regression on a continuous predictor (dust load)",
+ "alpha": 0.05,
+ "findings": [
+  {
+   "id": "R1",
+   "statement": "Output higher after cleaning than before (paired t-test)",
+   "figure": "Figure 1",
+   "source": "stat_output.txt blk1",
+   "comparison": "paired before/after",
+   "test": "paired t-test",
+   "p": "4.3e-07",
+   "values": [
+    "18.13",
+    "14.34",
+    "21.91",
+    "10.55",
+    "11",
+    "4.3e-07",
+    "188.7",
+    "206.8",
+    {
+     "text": "9.6%",
+     "derived": "18.13 / 188.7 * 100"
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "statement": "Spread of output across modules before and after cleaning",
+   "figure": "Table 1",
+   "source": "panels.csv (computed)",
+   "test": "test not stated",
+   "errbar": "SD",
+   "values": [
+    "13.798",
+    "11.36",
+    "4.0",
+    "3.3"
+   ]
+  },
+  {
+   "id": "R3",
+   "statement": "Gain rose with dust load (least-squares regression)",
+   "figure": "Figure 2",
+   "source": "stat_output.txt blk2",
+   "comparison": "regression on a continuous predictor",
+   "design": "observational across modules",
+   "test": "OLS regression",
+   "p": "0.00026",
+   "values": [
+    "2.53",
+    "0.46",
+    "30.4",
+    "0.00026",
+    "0.753",
+    "12"
+   ]
+  },
+  {
+   "id": "R4",
+   "statement": "Irradiance differed between the two reading days",
+   "source": "field_notes.md",
+   "priority": "secondary",
+   "values": [
+    "912",
+    "935"
+   ]
+  }
+ ],
+ "discussion_points": [
+  {
+   "id": "D1",
+   "type": "implication",
+   "basis": [
+    "R1"
+   ],
+   "claim": "about a tenth more output after cleaning in this array"
+  },
+  {
+   "id": "D2",
+   "type": "comparison-consistent",
+   "basis": [
+    "R3"
+   ],
+   "literature": [
+    "1",
+    "2"
+   ],
+   "claim": "laboratory [1] and rooftop field [2] soiling studies concern the same loss; only their titles are supplied"
+  },
+  {
+   "id": "D3",
+   "type": "mechanism-speculative",
+   "basis": [
+    "R1",
+    "R4"
+   ],
+   "claim": "part of the gain may reflect the higher day-2 irradiance; module temperature unlogged"
+  },
+  {
+   "id": "D4",
+   "type": "implication",
+   "basis": [
+    "R3"
+   ],
+   "literature": [
+    "3"
+   ],
+   "claim": "the dust-gain slope is an input a cleaning-interval analysis such as [3] would need"
+  }
+ ],
+ "limitations": [
+  {
+   "id": "L1",
+   "category": "design",
+   "text": "before and after readings on different days; irradiance 912 vs 935 W/m2; temperature not logged"
+  },
+  {
+   "id": "L2",
+   "category": "measurement",
+   "text": "single clamp-meter reading per module and day; dust weighed after the before reading"
+  },
+  {
+   "id": "L3",
+   "category": "statistics",
+   "text": "n = 12 modules on one array; Table 1 labels standard errors as SD and gives kW for values in W"
+  }
+ ],
+ "human_confirmation": [
+  "Table 1: the ± values (4.0, 3.3, 1.7) equal the standard errors computed from panels.csv, not the SD (13.798, 11.36): correct the label or the values",
+  "Table 1 header says kW, but panels.csv and the printout give watts: correct the unit",
+  "irradiance differed between the two reading days (912 vs 935 W/m2): was output normalised for irradiance?"
+ ]
+}

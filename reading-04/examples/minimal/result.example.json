@@ -1,0 +1,343 @@
+{
+ "case_id": "EX-01",
+ "paper_id": "EX-01-PAPER",
+ "material_version": "example.v1",
+ "status": "answered",
+ "answers": [
+  {
+   "question_id": "EX-Q1",
+   "question": "40 kW 涂层的硬度是多少，测试条件是什么？摘要中的硬度值与表格是否一致？论文是否报告了耐磨性？",
+   "status": "answered",
+   "answer": "(a) 40 kW 喷涂的样品 B 硬度为 1020 ± 35 HV0.3（表 1）；测试条件：抛光截面、300 g 载荷、每个样品 10 个压痕。作者将硬度提高归因于高功率下颗粒熔化更充分，并推测可能降低孔隙率（作者解释，非实测）。(b) 不一致：摘要给出 1050 HV0.3，表 1 为 1020 ± 35 HV0.3；本答案采用表 1 数值。(c) 论文未报告耐磨性，结论中称将在后续工作研究。",
+   "conditions": [
+    "大气等离子喷涂，功率 40 kW，喷距 110 mm",
+    "硬度在抛光截面上以 300 g 载荷测量，每样品 10 个压痕"
+   ],
+   "claims": [
+    {
+     "claim_id": "EX-Q1-C1",
+     "part": "a",
+     "text": "40 kW 喷涂的样品 B 硬度为 1020 ± 35 HV0.3。",
+     "kind": "reported",
+     "basis": "measured",
+     "evidence": [
+      {
+       "paper_id": "EX-01-PAPER",
+       "paragraph_id": "EX-P003",
+       "quote": "B | 40 | 1020 ± 35",
+       "verified": "verbatim",
+       "section": "3. Results"
+      }
+     ]
+    },
+    {
+     "claim_id": "EX-Q1-C2",
+     "part": "a",
+     "text": "硬度以 300 g 载荷在抛光截面上测量，每个样品 10 个压痕。",
+     "kind": "reported",
+     "basis": "measured",
+     "evidence": [
+      {
+       "paper_id": "EX-01-PAPER",
+       "paragraph_id": "EX-P002",
+       "quote": "Hardness was measured with a 300 g load on polished cross-sections, ten indents per sample",
+       "verified": "verbatim",
+       "section": "2. Methods"
+      }
+     ]
+    },
+    {
+     "claim_id": "EX-Q1-C3",
+     "part": "a",
+     "text": "作者将硬度提高归因于更高功率下颗粒熔化更好，并认为这可能降低孔隙率。",
+     "kind": "reported",
+     "basis": "author_interpretation",
+     "evidence": [
+      {
+       "paper_id": "EX-01-PAPER",
+       "paragraph_id": "EX-P004",
+       "quote": "We attribute the increase to better particle melting at the higher power, which may reduce porosity.",
+       "verified": "verbatim",
+       "section": "3. Results"
+      }
+     ]
+    },
+    {
+     "claim_id": "EX-Q1-C4",
+     "part": "b",
+     "text": "摘要报告 1050 HV0.3，与表 1 的 1020 ± 35 HV0.3 不一致。",
+     "kind": "reported",
+     "basis": "measured",
+     "evidence": [
+      {
+       "paper_id": "EX-01-PAPER",
+       "paragraph_id": "EX-P001",
+       "quote": "a mean Vickers hardness of 1050 HV0.3 for the optimised coating",
+       "verified": "verbatim",
+       "section": "Abstract"
+      },
+      {
+       "paper_id": "EX-01-PAPER",
+       "paragraph_id": "EX-P003",
+       "quote": "B | 40 | 1020 ± 35",
+       "verified": "verbatim",
+       "section": "3. Results"
+      }
+     ]
+    },
+    {
+     "claim_id": "EX-Q1-C5",
+     "part": "c",
+     "text": "论文未报告耐磨性，仅称将在后续工作中研究。",
+     "kind": "inferred",
+     "basis": "reader_inference",
+     "evidence": [
+      {
+       "paper_id": "EX-01-PAPER",
+       "paragraph_id": "EX-P005",
+       "quote": "Wear resistance will be studied in future work.",
+       "verified": "verbatim",
+       "section": "4. Conclusions"
+      }
+     ]
+    }
+   ],
+   "unanswered_parts": [],
+   "not_reported": [
+    {
+     "part": "c",
+     "item": "wear resistance data",
+     "searched": "wear|abrasion|tribolog",
+     "search_hits": [
+      "EX-P005"
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "what": "hardness of the optimised (40 kW) coating",
+     "resolution": "the answer uses the table value; the abstract value is not traceable to any table row",
+     "a": {
+      "paragraph_id": "EX-P001",
+      "quote": "mean Vickers hardness of 1050 HV0.3",
+      "verified": "verbatim"
+     },
+     "b": {
+      "paragraph_id": "EX-P003",
+      "quote": "B | 40 | 1020 ± 35",
+      "verified": "verbatim"
+     }
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "read_sections": [
+   {
+    "section": "Abstract",
+    "paragraphs": "EX-P001",
+    "read": 1,
+    "total": 1
+   },
+   {
+    "section": "2. Methods",
+    "paragraphs": "EX-P002",
+    "read": 1,
+    "total": 1
+   },
+   {
+    "section": "3. Results",
+    "paragraphs": "EX-P003..EX-P004",
+    "read": 2,
+    "total": 2
+   },
+   {
+    "section": "4. Conclusions",
+    "paragraphs": "EX-P005",
+    "read": 1,
+    "total": 1
+   }
+  ],
+  "partially_read_sections": [],
+  "unread_sections": [
+   {
+    "section": "References",
+    "paragraphs": "EX-P006",
+    "read": 0,
+    "total": 1,
+    "reason": "bibliographic entries: not needed to answer; searched by keyword only"
+   }
+  ],
+  "paragraphs_read": "5/5 non-reference paragraphs",
+  "keyword_searches": [],
+  "method": "reading logged by litqa.py read/show; searches by litqa.py grep",
+  "material_warnings": []
+ },
+ "result": {
+  "answers": [
+   {
+    "question_id": "EX-Q1",
+    "status": "answered",
+    "answer": "(a) 40 kW 喷涂的样品 B 硬度为 1020 ± 35 HV0.3（表 1）；测试条件：抛光截面、300 g 载荷、每个样品 10 个压痕。作者将硬度提高归因于高功率下颗粒熔化更充分，并推测可能降低孔隙率（作者解释，非实测）。(b) 不一致：摘要给出 1050 HV0.3，表 1 为 1020 ± 35 HV0.3；本答案采用表 1 数值。(c) 论文未报告耐磨性，结论中称将在后续工作研究。"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "claim_id": "EX-Q1-C1",
+   "question_id": "EX-Q1",
+   "text": "40 kW 喷涂的样品 B 硬度为 1020 ± 35 HV0.3。",
+   "kind": "reported",
+   "basis": "measured",
+   "source_id": "EX-01-PAPER",
+   "location": [
+    "EX-P003"
+   ],
+   "evidence": [
+    {
+     "paper_id": "EX-01-PAPER",
+     "paragraph_id": "EX-P003",
+     "quote": "B | 40 | 1020 ± 35",
+     "verified": "verbatim",
+     "section": "3. Results"
+    }
+   ]
+  },
+  {
+   "claim_id": "EX-Q1-C2",
+   "question_id": "EX-Q1",
+   "text": "硬度以 300 g 载荷在抛光截面上测量，每个样品 10 个压痕。",
+   "kind": "reported",
+   "basis": "measured",
+   "source_id": "EX-01-PAPER",
+   "location": [
+    "EX-P002"
+   ],
+   "evidence": [
+    {
+     "paper_id": "EX-01-PAPER",
+     "paragraph_id": "EX-P002",
+     "quote": "Hardness was measured with a 300 g load on polished cross-sections, ten indents per sample",
+     "verified": "verbatim",
+     "section": "2. Methods"
+    }
+   ]
+  },
+  {
+   "claim_id": "EX-Q1-C3",
+   "question_id": "EX-Q1",
+   "text": "作者将硬度提高归因于更高功率下颗粒熔化更好，并认为这可能降低孔隙率。",
+   "kind": "reported",
+   "basis": "author_interpretation",
+   "source_id": "EX-01-PAPER",
+   "location": [
+    "EX-P004"
+   ],
+   "evidence": [
+    {
+     "paper_id": "EX-01-PAPER",
+     "paragraph_id": "EX-P004",
+     "quote": "We attribute the increase to better particle melting at the higher power, which may reduce porosity.",
+     "verified": "verbatim",
+     "section": "3. Results"
+    }
+   ]
+  },
+  {
+   "claim_id": "EX-Q1-C4",
+   "question_id": "EX-Q1",
+   "text": "摘要报告 1050 HV0.3，与表 1 的 1020 ± 35 HV0.3 不一致。",
+   "kind": "reported",
+   "basis": "measured",
+   "source_id": "EX-01-PAPER",
+   "location": [
+    "EX-P001",
+    "EX-P003"
+   ],
+   "evidence": [
+    {
+     "paper_id": "EX-01-PAPER",
+     "paragraph_id": "EX-P001",
+     "quote": "a mean Vickers hardness of 1050 HV0.3 for the optimised coating",
+     "verified": "verbatim",
+     "section": "Abstract"
+    },
+    {
+     "paper_id": "EX-01-PAPER",
+     "paragraph_id": "EX-P003",
+     "quote": "B | 40 | 1020 ± 35",
+     "verified": "verbatim",
+     "section": "3. Results"
+    }
+   ]
+  },
+  {
+   "claim_id": "EX-Q1-C5",
+   "question_id": "EX-Q1",
+   "text": "论文未报告耐磨性，仅称将在后续工作中研究。",
+   "kind": "inferred",
+   "basis": "reader_inference",
+   "source_id": "EX-01-PAPER",
+   "location": [
+    "EX-P005"
+   ],
+   "evidence": [
+    {
+     "paper_id": "EX-01-PAPER",
+     "paragraph_id": "EX-P005",
+     "quote": "Wear resistance will be studied in future work.",
+     "verified": "verbatim",
+     "section": "4. Conclusions"
+    }
+   ]
+  }
+ ],
+ "uncertainties": [
+  {
+   "type": "not_reported",
+   "question_id": "EX-Q1",
+   "part": "c",
+   "item": "wear resistance data",
+   "searched": "wear|abrasion|tribolog",
+   "search_hits": [
+    "EX-P005"
+   ]
+  },
+  {
+   "type": "conflict",
+   "question_id": "EX-Q1",
+   "item": "hardness of the optimised (40 kW) coating",
+   "a": {
+    "paragraph_id": "EX-P001",
+    "quote": "mean Vickers hardness of 1050 HV0.3",
+    "verified": "verbatim"
+   },
+   "b": {
+    "paragraph_id": "EX-P003",
+    "quote": "B | 40 | 1020 ± 35",
+    "verified": "verbatim"
+   },
+   "resolution": "the answer uses the table value; the abstract value is not traceable to any table row"
+  }
+ ],
+ "verification": {
+  "evidence_items": 6,
+  "verbatim": 6,
+  "id_repaired": 0,
+  "quote_repaired": 0,
+  "unverified": 0,
+  "numbers_checked": 9,
+  "numbers_untraced": 0,
+  "absence_checks": 1,
+  "open_problems": 0
+ },
+ "provenance": {
+  "skill": "literature-qa 1.0.0",
+  "material_files": [
+   "case.json"
+  ],
+  "source_title": "Synthetic example: hardness of a sprayed alumina coating (invented text, not a real paper)",
+  "doi": null,
+  "note": "answers use only the supplied material; quotes are verbatim and machine-checked"
+ }
+}

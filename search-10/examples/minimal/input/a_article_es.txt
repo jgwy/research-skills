@@ -1,0 +1,10 @@
+Captacion de agua de lluvia en techos de una ciudad seca
+
+Resumen
+Medimos el rendimiento de 20 techos durante un ano. El rendimiento medio fue de 0,62 metros cubicos por metro cuadrado.
+
+Metodos
+Instalamos medidores en 20 techos de chapa y de teja.
+
+Resultados
+El rendimiento medio fue de 0,62 metros cubicos por metro cuadrado y la perdida por evaporacion fue del 18 por ciento.

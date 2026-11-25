@@ -1,0 +1,11 @@
+{
+  "case_id": "EXAMPLE-SYNTH-01",
+  "task_instruction": "Synthetic example only (invented paper). Extract the fields in target-fields.json with evidence.",
+  "output_contract": {
+    "case_id": "keep",
+    "status": "answered|partial|insufficient_evidence|input_error",
+    "result": "field table",
+    "claims": "kind, evidence, source_id, location",
+    "uncertainties": "not reported, conflicts, review items"
+  }
+}

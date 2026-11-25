@@ -1,0 +1,142 @@
+{
+ "task_id": "methods-statistics-review",
+ "skill_name": "methods-statistics-review",
+ "title": "研究方法与统计审查 (research methods and statistics review)",
+ "title_cn": "研究方法与统计审查",
+ "scope": "Research design, variable definitions, statistical methods, sample size and results reporting.",
+ "scan_focus": "stats, numbers, structure, declarations",
+ "facets": [
+  {
+   "id": "DS",
+   "name": "Study design",
+   "definition": "Design matches the research question; bias controlled.",
+   "checks": [
+    {
+     "id": "DS1",
+     "text": "Design type matches the research question"
+    },
+    {
+     "id": "DS2",
+     "text": "Control/comparator and group allocation"
+    },
+    {
+     "id": "DS3",
+     "text": "Blinding and bias control (selection, measurement, confounding)"
+    },
+    {
+     "id": "DS4",
+     "text": "Primary outcome / hypothesis stated in advance"
+    }
+   ]
+  },
+  {
+   "id": "VA",
+   "name": "Variable definitions",
+   "definition": "Exposures, outcomes, covariates defined and coded consistently.",
+   "checks": [
+    {
+     "id": "VA1",
+     "text": "Exposure, outcome and covariates defined with measurement method"
+    },
+    {
+     "id": "VA2",
+     "text": "Cut-points, units and coding justified and consistent"
+    },
+    {
+     "id": "VA3",
+     "text": "Missing-data handling stated"
+    },
+    {
+     "id": "VA4",
+     "text": "Variable type matches the statistical model"
+    }
+   ]
+  },
+  {
+   "id": "SM",
+   "name": "Statistical methods",
+   "definition": "Tests fit the data and the questions.",
+   "checks": [
+    {
+     "id": "SM1",
+     "text": "Test/model matches data structure, distribution and independence"
+    },
+    {
+     "id": "SM2",
+     "text": "Multiple comparisons handled"
+    },
+    {
+     "id": "SM3",
+     "text": "Repeated measures / clustering / interaction handled"
+    },
+    {
+     "id": "SM4",
+     "text": "Assumption checks or sensitivity analyses reported; software stated"
+    }
+   ]
+  },
+  {
+   "id": "SS",
+   "name": "Sample size and power",
+   "definition": "Sample size justified; attrition accounted for.",
+   "checks": [
+    {
+     "id": "SS1",
+     "text": "A priori sample size with effect size source, alpha and power"
+    },
+    {
+     "id": "SS2",
+     "text": "Actual vs planned sample, exclusions and attrition reported"
+    }
+   ]
+  },
+  {
+   "id": "RR",
+   "name": "Results reporting",
+   "definition": "Numbers complete and consistent.",
+   "checks": [
+    {
+     "id": "RR1",
+     "text": "Effect sizes with confidence intervals"
+    },
+    {
+     "id": "RR2",
+     "text": "Exact p values with test statistics / degrees of freedom"
+    },
+    {
+     "id": "RR3",
+     "text": "Tables/figures agree with the text and the abstract"
+    },
+    {
+     "id": "RR4",
+     "text": "Reporting guideline items for the design (CONSORT/STROBE/ARRIVE/...)"
+    }
+   ]
+  },
+  {
+   "id": "OT",
+   "name": "Other required categories",
+   "definition": "Quick pass over the remaining categories.",
+   "checks": [
+    {
+     "id": "OT1",
+     "text": "Methods borrowed from others are cited (citation support)"
+    },
+    {
+     "id": "OT2",
+     "text": "Conclusions do not exceed what the statistics show (significance vs importance, causal wording)"
+    },
+    {
+     "id": "OT3",
+     "text": "Ethics / registration / data availability relevant to the design"
+    }
+   ]
+  }
+ ],
+ "boundaries": [
+  "Judged only from the supplied material; cited papers that were not supplied are not read, so citation-support judgements about them rely on the reference entry and the citing sentence and are marked needs_review.",
+  "Figures are images the model cannot view; figure content is judged from captions and text only.",
+  "Retraction/correction status and journal policies are not looked up online; only what the material states is used.",
+  "Out of scope: language polishing, translation, plagiarism/similarity checking, typesetting, re-analysis of raw data."
+ ]
+}

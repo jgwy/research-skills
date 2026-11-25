@@ -1,0 +1,168 @@
+{
+ "_comment": "EXAMPLE SHAPE ONLY: every value below is an invented placeholder. Replace all of it with the case's own content and locators.",
+ "summary": "Per version verdict in one line each, the blocking items, the earliest feasible start, the confirmations needed.",
+ "status": {
+  "state": "complete",
+  "reason": "..."
+ },
+ "checklist": [
+  {
+   "id": "V2-EQ-01",
+   "version": "v2",
+   "category": "equipment_materials",
+   "plan_locator": "draft_B.md L<n>",
+   "requirement": "<item the version names>",
+   "evidence": "stores.csv L<n>: <status>",
+   "resource_state": "outsource",
+   "verdict": "conditional",
+   "condition": "<what must happen>",
+   "action": "<edit or order>",
+   "source": "stores.csv L<n>"
+  },
+  {
+   "id": "V1-ETH-01",
+   "version": "v1",
+   "category": "ethics_safety",
+   "plan_locator": "draft_A.md (silent)",
+   "requirement": "<rule requirement>",
+   "evidence": "policy.md L<n>",
+   "resource_state": "",
+   "verdict": "not_stated",
+   "condition": "...",
+   "action": "...",
+   "source": "policy.md L<n>"
+  }
+ ],
+ "verdict": [
+  {
+   "version": "v1",
+   "verdict": "conditionally_feasible",
+   "conditions": [
+    {
+     "item": "<edit to the plan>",
+     "class": "protocol_edit",
+     "cost_or_date": "none",
+     "owner_role": "PI",
+     "source": "draft_A.md L<n>"
+    }
+   ],
+   "blocking": [],
+   "earliest_start": "<date from exp_dates>",
+   "earliest_finish": "<date from exp_dates>",
+   "source": "plan_ledger.md"
+  },
+  {
+   "version": "v2",
+   "verdict": "not_feasible",
+   "conditions": [
+    {
+     "item": "order <item> (<lead time>)",
+     "class": "purchase",
+     "cost_or_date": "arrives <date>",
+     "owner_role": "lab manager",
+     "source": "stores.csv L<n>"
+    }
+   ],
+   "blocking": [
+    {
+     "item": "<blocking item>",
+     "why_unresolvable": "<rule + computed date>",
+     "source": "<file L<n>>"
+    }
+   ],
+   "earliest_start": "...",
+   "earliest_finish": "...",
+   "source": "plan_ledger.md"
+  }
+ ],
+ "conditions": [
+  {
+   "version": "v2",
+   "condition": "<condition>",
+   "check": "<document>",
+   "owner_role": "PI",
+   "source": "<file L<n>>"
+  }
+ ],
+ "time_estimate": [
+  {
+   "version": "v2",
+   "device_h": "...",
+   "hands_on_h": "...",
+   "waiting": "...",
+   "approval_lead_time": "...",
+   "total": "<ledger>",
+   "formula": "<count> x <hours each> = <total>",
+   "source": "plan_ledger.md"
+  }
+ ],
+ "sample_check": [
+  {
+   "sample": "...",
+   "source_of_sample": "...",
+   "needed": "...",
+   "available": "...",
+   "storage": "...",
+   "approval": "...",
+   "verdict": "cannot_determine",
+   "source": "specimens.csv L<n>"
+  }
+ ],
+ "risks": [
+  {
+   "failure_mode": "no signal above blank",
+   "detection_criterion": "readout < 3x blank SD in the first run",
+   "consequence": "day 1-2 lost",
+   "mitigation": "include positive control in run 1",
+   "stop_loss": "stop after 2 failed runs",
+   "fallback": "switch to the alternative readout named in the source",
+   "source": "source.pdf p<n>"
+  }
+ ],
+ "confirmations": [
+  {
+   "item": "hazard assessment of reagent X",
+   "type": "safety",
+   "why": "inputs give no SDS",
+   "owner_role": "lab safety officer",
+   "blocking": true,
+   "source": "stores.csv L<n>"
+  }
+ ],
+ "assumptions": [
+  {
+   "assumption": "contract prices are planning values, not quotes",
+   "impact": "totals change if real quotes differ",
+   "source": "case.json:$.notes"
+  }
+ ],
+ "uncertainty": [
+  {
+   "item": "response at untested settings",
+   "why": "only nearest measured point available",
+   "effect": "+/- one domain step"
+  }
+ ],
+ "missing_information": [
+  {
+   "item": "price of item Y",
+   "needed_for": "total cost",
+   "how_to_obtain": "ask facility manager",
+   "source": "rates.csv (absent)"
+  }
+ ],
+ "change_log": [
+  {
+   "version": "answer-1",
+   "change": "first complete answer",
+   "reason": "ledger computed"
+  }
+ ],
+ "contract": {
+  "<output_contract field>": [
+   "<section>",
+   "<section>"
+  ],
+  "<another field>": "<section>"
+ }
+}

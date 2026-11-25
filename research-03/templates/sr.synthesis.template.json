@@ -1,0 +1,107 @@
+{
+ "question": "<the case research question, verbatim>",
+ "pico": {
+  "population_or_object": "",
+  "intervention_or_exposure": "",
+  "comparator": "",
+  "outcomes": "",
+  "study_designs": "",
+  "time_window": "",
+  "language": ""
+ },
+ "search_strings": [
+  {
+   "database": "<database named in the case, e.g. the record source>",
+   "string": "(<concept A synonyms OR ...>) AND (<concept B> ...)",
+   "fields": "title/abstract",
+   "limits": "<years, language>",
+   "intent": "<what this line captures>",
+   "executed": "no: records were supplied by the case (prospective protocol)"
+  }
+ ],
+ "quality": [
+  {
+   "source": "S1",
+   "tool": "<named checklist adapted to the design>",
+   "domains": [
+    {
+     "domain": "selection",
+     "judgement": "low | some | high | unclear",
+     "evidence": [
+      "E5"
+     ],
+     "basis": "<if no quote>"
+    }
+   ],
+   "overall": "low_risk | some_concerns | high_risk",
+   "effect_on_synthesis": "<down-weighted / sensitivity note>"
+  }
+ ],
+ "status": "complete | partial | cannot_determine",
+ "status_reason": "<what was answered, what could not be and why>",
+ "summary": "<3-6 sentences: direct answer, strength, main conflict, main boundary>",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "<one conclusion sentence>",
+   "evidence": [
+    "E1",
+    "E3"
+   ],
+   "label": "fact | inference | uncertain",
+   "strength": "established | suggestive | contested | insufficient",
+   "scope": "<population/material/condition the claim is limited to>"
+  }
+ ],
+ "conflicts": [
+  {
+   "id": "K1",
+   "topic": "<what is disputed>",
+   "sides": [
+    {
+     "position": "<side A>",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "position": "<side B>",
+     "evidence": [
+      "E2"
+     ]
+    }
+   ],
+   "explanation": "<differing design/condition/metric with both values, or 'unexplained'>",
+   "status": "explained | unresolved"
+  }
+ ],
+ "gaps": [
+  {
+   "id": "G1",
+   "text": "<specific missing evidence>",
+   "kind": "evidence_gap | unresolved_conflict | method_limit | scope",
+   "basis": "<which sub-question/field has no row; which sources were checked>",
+   "searched": "<regex re-run by the kit over every source>",
+   "hits_explained": "<why the hits, if any, do not close the gap>"
+  }
+ ],
+ "uncertainty": [
+  {
+   "type": "bias | conflict | gap | cannot_determine | missing_material | parse_failure",
+   "item": "<what>",
+   "detail": "<why and what it affects>"
+  }
+ ],
+ "exceptions": [
+  {
+   "kind": "no_fulltext | duplicate | parse_failure | off_topic | empty_search",
+   "item": "R2",
+   "detail": "<what happened>",
+   "action": "<what was done>"
+  }
+ ],
+ "human_review": [
+  "<what a person should check first>"
+ ],
+ "contract": {}
+}

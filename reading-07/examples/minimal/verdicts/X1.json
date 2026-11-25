@@ -1,0 +1,70 @@
+{
+  "claim_id": "X1",
+  "subclaims": [
+    {
+      "id": "X1.a",
+      "text": "reminder R shortened the return delay vs no reminder",
+      "type": "comparison",
+      "core": true,
+      "verdict": "supported",
+      "evidence": [
+        {
+          "pid": "SYN-A-P002",
+          "quote": "Books in the reminder group came back after a median of 4 days and books in the comparison group after a median of 9 days",
+          "stance": "supports"
+        }
+      ],
+      "rationale": "same measure, reminder group shorter"
+    },
+    {
+      "id": "X1.b",
+      "text": "the delay with the reminder was 2 days",
+      "type": "numeric",
+      "core": true,
+      "verdict": "contradicted",
+      "evidence": [
+        {
+          "pid": "SYN-A-P002",
+          "quote": "came back after a median of 4 days",
+          "stance": "contradicts"
+        }
+      ],
+      "rationale": "the source gives 4 days; no passage states 2 days"
+    },
+    {
+      "id": "X1.c",
+      "text": "reminder R reduced lost books",
+      "type": "comparison",
+      "core": true,
+      "verdict": "contradicted",
+      "evidence": [
+        {
+          "pid": "SYN-A-P003",
+          "quote": "More books were lost in the reminder group (five) than in the comparison group (three).",
+          "stance": "contradicts"
+        }
+      ],
+      "rationale": "the reported direction is the opposite"
+    },
+    {
+      "id": "X1.d",
+      "text": "the effect arose because borrowers found the reminder friendly",
+      "type": "causal",
+      "core": false,
+      "verdict": "insufficient_evidence",
+      "evidence": [],
+      "searched": "all paragraphs; grep 'friendl|opinion|because'",
+      "rationale": "no passage reports borrower opinions or a mechanism"
+    }
+  ],
+  "verdict": "partially_supported",
+  "qualifier": "shorter delay supported; the 2-day value and the lost-books part contradicted; the stated reason is not reported",
+  "limitations": [
+    {
+      "detail": "120 loans per group",
+      "pid": "SYN-A-P002"
+    }
+  ],
+  "counter_evidence_check": "read all three paragraphs; P003 reports more lost books with the reminder and is quoted as contradicts",
+  "corrected_claim": "With reminder R, books came back after a median of 4 days versus 9 days without it (120 loans per group); more books were lost with the reminder (five versus three)."
+}

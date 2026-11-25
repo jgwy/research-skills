@@ -1,0 +1,6 @@
+{"paper_id": "EX-PAPER", "note": "SYNTHETIC EXAMPLE TEXT, not a real study", "paragraphs": [
+ {"paragraph_id": "EX-P001", "kind": "title", "section": "Title", "text": "A zinc-rich coating slows corrosion of steel coupons in salt spray (synthetic example)"},
+ {"paragraph_id": "EX-P002", "kind": "paragraph", "section": "Abstract", "text": "We tested a zinc-rich coating (ZRC) on 24 steel coupons in a neutral salt spray (NSS) chamber for 500 h. Coated coupons lost on average 62% less mass than uncoated controls (n = 12 per group). The coating may extend service life, but field exposure was not tested."},
+ {"paragraph_id": "EX-P003", "kind": "paragraph", "section": "Methods", "text": "Coupons measured 75 x 150 mm. Mass loss was measured after removing corrosion products according to the lab protocol."},
+ {"paragraph_id": "EX-P004", "kind": "paragraph", "section": "Discussion", "text": "Salt spray is an accelerated test; its results do not translate directly into years of outdoor life. Coating thickness varied between 60 and 80 um, which could affect the result."}
+]}

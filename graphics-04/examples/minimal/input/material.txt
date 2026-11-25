@@ -1,0 +1,9 @@
+EXAMPLE ONLY - invented bench for making hand-made paper sheets; it demonstrates the interface.
+
+A wooden ladle carries linen pulp from the steeping tub to the deckle frame.
+
+The deckle frame rests on a wire mesh, and drained water falls from the wire mesh into the drip tray.
+
+The wet sheet is lifted from the wire mesh onto a felt blanket.
+
+The felt blanket is placed in the screw press. A spring gauge on the screw press shows the force on a dial.

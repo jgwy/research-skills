@@ -1,0 +1,1 @@
+status=completed entities=5 relations=4 groups=3 FAIL=0 WARN=0 canvas=89.0x129.17mm files=figure.svg,figure.pdf,figure.png +v2 (0.6s)

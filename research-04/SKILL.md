@@ -1,0 +1,141 @@
+---
+name: research-trend-evolution-kit
+description: "Required for every 研究前沿与趋势分析 case (/input/case.json): read this SKILL.md first and follow its steps with its bundled scripts; do not solve the case by hand. Trend analysis over supplied records + full texts: script-computed year counts (versions merged), theme assignment, stages with drivers and criteria-based representative works, evolution events, gaps backed by absence searches."
+---
+
+# Research frontier and trend analysis: dated counts, theme evolution, representative works, evidenced gaps (research-trend-evolution-kit 1.0.0)
+
+**Start here.** Read this whole file before any other tool call on the case, then follow the steps in order with
+the bundled scripts. Do not hand-build the deliverables and do not write your own generator scripts.
+
+What this adds over reading the sources and writing an answer: year counts computed from record metadata, not estimated (one count per study: preprint/journal versions merged; date basis and missing years stated; small corpora flagged as corpus description, not field trend); every source assigned to themes with the words that justify it; stages whose drivers and representative works are tied to evidence rows, with a selection criterion per representative work (first method, turning point, most complete) instead of citation counts alone; evolution events with when and why; gaps confirmed by re-run absence searches instead of 'not retrieved'.
+
+## Hard limits of this run
+
+- 64 model requests, 900 s, 16,384 tokens per reply **including reasoning**. A reply that hits the cap ends the run.
+  Keep every reply below ~6,000 tokens: think briefly, then write. Write one work file per reply.
+- Tool output over 8 KB is cut to its first 4 KB + last 1 KB; the scripts print less than that.
+- **Use only the /input materials.** Do not use web search, the network or external APIs unless the case itself
+  provides an endpoint; the record responses in /input are the retrieval results. No subagents. Do not read the
+  scripts' source.
+- Target: 18-30 requests and under 600 s; replies that write files stay short (no long deliberation before
+  writing: the scripts check the details). Finalize prints the elapsed time; follow its TIME IS SHORT hint.
+  A contract-complete draft `result.json` exists from step 1 on; each later
+  step improves it.
+
+SKILL_DIR = `/skills/weekly-skill` (read-only). Work in `/app/work`; deliverables go to `/app/output`.
+
+## Steps
+
+1. **Prepare (1 call).**
+   `python3 /skills/weekly-skill/scripts/rk_prepare.py --profile trend`
+   It prints case.json compactly (question, protocol, constraints, output_contract keys), a source table (SID, parse
+   status, year, DOI, linked records, flags) and a record table (RID, year, DOI, linked source, flags such as
+   `duplicate_of`, `possible_version_of`, `preprint`, `no_fulltext(abstract_only)`, `year_missing`), and warnings.
+   Record abstracts without full text become citable sources (anchor `ABS`). If the case print was cut, run
+   `cat /app/work/case_brief.md`.
+2. **Read every source once.** `cat /app/work/docs/<SID>.digest.md` (complete text when short; key sentences
+   otherwise). Several short digests may share one call when their chars sum below ~6,500. Read the case's
+   question/protocol/constraints as binding. Never cite a paragraph you have not seen; read a whole paragraph with
+   `python3 /skills/weekly-skill/scripts/rk_find.py --show <SID>:<anchor>` and search all sources with
+   `python3 /skills/weekly-skill/scripts/rk_find.py "regex|regex" --max 3` (every call is logged).
+3. **Screen (1 reply): write `/app/work/screening.json`** (start from `/app/work/screening.prefill.json`:
+   criteria found in case.json + one row per record/source with `kit_hint`s; fill the rows, drop `kit_hint`).
+   `criteria`: copy the case's inclusion/exclusion rules with their ids verbatim; when the case gives none, derive
+   IC/EC ids from its question, scope, time window, language and evidence types and say so in `basis`. Add
+   `EC-DUP` (repeated record or version). Then one decision per record id **and** per source not linked to a
+   record: `include | exclude | duplicate | not_retrievable | uncertain`, with `criterion` (ids) and `reason`
+   (what the record or text says). Abstract-only records may be included as abstract-level evidence (say so).
+4. **Extract evidence (1-2 replies).** Rows from every included source; `field` = theme, method, object,
+   finding, limitation or open_problem; `answers` = the stage or theme the row informs. Use the record table's
+   years; when online and print years differ, note it.
+
+   **Evidence rows** (`/app/work/evidence.json`, shape `/app/work/evidence.template.json`; 12-16 rows; with many
+   rows split into `evidence_1.json`, `evidence_2.json`, one per reply): `{"id":"E1","source":"<SID>","pid":"<anchor>",
+   "quote":"...","field":"...","value":"...","answers":"...","direction":"...","strength":"...","note":"..."}`.
+   - `quote` = 6-25 consecutive words copied exactly from that paragraph (keep numbers, units, symbols as printed;
+     `...` only joins two exact fragments of the same paragraph). `pid` = the anchor before the first `|` in the
+     digest line. The script checks every quote verbatim and catches quotes from the wrong source.
+   - `value` = the finding as the source reports it (number + unit + condition + comparator; keep "may"/"suggests").
+     `field` = a comparison field used the same way for every source (e.g. design, object, setting, condition,
+     effect, mechanism, limitation). `direction` = increase | decrease | no_effect | mixed | n/a, for the same
+     outcome so the kit can detect opposite findings. `strength` = strong | moderate | weak (design, n, duration,
+     peer review; an abstract-only record or a preprint is at most moderate).
+   - Every included source gets at least one row; record limitations the authors state.
+5. **Write `/app/work/synthesis.json` (1 reply).** Shape: `/app/work/synthesis.template.json`. Keep the file under
+   ~8 KB: short phrases (drivers <= 45 words; gap basis, claim scope, conflict
+   explanation <= 30 words each), say each fact once, cite E ids instead of restating quotes or values already in the evidence rows. Common keys:
+   - `question` (verbatim), `summary` (3-6 sentences: the direct answer, its strength, the main conflict, the main
+     boundary), `status` (complete | partial | cannot_determine) and `status_reason` (never empty).
+   - `claims` (4-7): one sentence each with `evidence` ids, `label` (fact = stated by a cited source; inference =
+     your reasoning over cited rows, name them; uncertain = cannot be decided from the sources), `strength`
+     (established = several consistent strong rows; suggestive = few/weak rows; contested = credible rows disagree;
+     insufficient) and `scope` (object/setting/condition the claim is limited to). Wording follows strength:
+     never "proves"/"clearly" for suggestive or contested evidence.
+   - `conflicts`: every pair of rows with opposite findings on the same outcome, both `sides` with evidence ids,
+     an `explanation` naming the differing condition, design, metric or time with both values (or "unexplained"),
+     and `status`. Do not pick one side silently and do not reduce a conflict to "controversial".
+   - `gaps` (2-4): each a specific missing piece of evidence, `kind`, `basis` (which sub-question/field/condition has
+     no or only weak rows, which sources were checked) and `searched` = a regex the kit re-runs over every source;
+     when it reports hits, read them and say in `hits_explained` why they do not close the gap. "Not found in these
+     sources" is never written as "nobody has studied it".
+   - `uncertainty` (bias, small n, single setting, version differences, abstract-only, year basis...), `exceptions`
+     (only real ones: no_fulltext, duplicate/version, parse_failure, off_topic, empty_search, conflicting metadata,
+     with the action taken), `human_review` (what a person should check first).
+   - `contract` (optional): text for an output_contract key whose meaning the standard sections do not cover.
+   - `year_basis` (which date the counts use and why), `theme_assignment`: one entry per source and abstract-only
+     record `{source, themes:[...], year, basis}` (basis <= 10 words); use the same theme names everywhere (merge synonyms and say so).
+     The kit computes the year x theme table from these (`year_counts.csv`); quote its numbers, never hand-count.
+   - `stages` (2-3): `{id, period:"YYYY-YYYY", label, themes, drivers, evidence, representative:[{source, criterion:
+     first_method | turning_point | most_complete | most_cited_in_corpus | only_available, reason}]}`; a
+     representative work must fall inside its period.
+   - `evolution` (2-4 events): `{event: emerge | merge | split | decline | term_drift, theme, when, why, evidence}`.
+   - With fewer than ~30 dated studies the counts describe this corpus only: say so; no growth rates or turning
+     points from counts alone.
+
+6. **Finalize (1 call):** `python3 /skills/weekly-skill/scripts/rk_finalize.py --profile trend`
+   It verifies quotes, anchors, numbers, claim links, screening coverage, conflicts, absence searches and the
+   trend sections, then writes a compact set of text files to `/app/output`: `result.json` (case_id + every
+   output_contract key + status; each fact once, evidence rows with anchor and quote), `report.md` (year table, absence
+   searches, checks, re-run notes), `sources.csv`, `year_counts.csv`; `evidence_matrix.csv` (comparison
+   fields) only when they do not fit result.json. What was moved is listed under `omitted`. It prints the defects.
+7. **Fix and re-run (1-3 rounds).** For each ERROR and each WARN: correct the row or entry with a small edit (re-copy
+   the quote from the paragraph, fix the source id or anchor, add the missing decision or conflict, explain absence
+   hits), then run step 6 again. Stop at 0 errors or after 3 rounds; remaining items stay listed and the status
+   becomes partial with the reason. Make the **last** run
+   `python3 /skills/weekly-skill/scripts/rk_finalize.py --profile trend` (a final consistency pass; every deliverable is
+   text: do not create or copy images, PDF, HTML or other reports into /app/output; only when the output_contract
+   requires a named file the script does not write, write that one file). End with a 3-line summary (status, counts,
+   main limit).
+
+## Rules
+
+- Facts come only from the supplied sources and records. Never invent a study, DOI, author, year, number, quote or
+  tool result. Material missing, undeterminable and run failure are reported separately, never filled.
+- Every substantive conclusion links to a verified evidence row (source + anchor + verbatim quote).
+- Criteria are written before decisions and applied the same way to every record; every record and source gets a
+  decision with a criterion id and reason. Versions of one study (preprint + journal, duplicate records) count
+  once: say which version is used and compare their numbers if they differ.
+- Conflicting findings are shown side by side with the condition that may explain them.
+- Separate what a source states (fact), what you infer (inference) and what cannot be decided (uncertain).
+- Conclusions stay inside the evidence: corpus size, designs, settings and years bound every statement.
+- Strength calibration: `established` needs at least two independent sources pointing the same way (one pooled
+  analysis is not enough alone); a single setting, small n, a preprint or an abstract-only record makes it
+  `suggestive` at most. Each number keeps its own source: never merge values from different studies into one
+  series as if they came from a single study.
+- A review in the set may overlap with primary studies in the set: say so in `uncertainty` instead of counting
+  the same data twice.
+- A side of a conflict is stated as the source states it (a non-significant result is "no clear effect", not a
+  change in either direction). Causal or reconciling sentences that no source states are `inference`, never fact.
+- What the sources cannot decide goes into `cannot_determine` (e.g. conditions outside the measured range);
+  `human_review` items name the right source.
+- A trend statement cites the computed year table; an evolution statement cites rows from both periods; a gap
+  cites its absence search, never only "not found".
+
+## Files
+
+- `scripts/rk_prepare.py` (case brief, records, anchors, digests, draft), `scripts/rk_find.py` (search/show across
+  sources, logged), `scripts/rk_finalize.py` (verification + deliverables), `scripts/rk_lib.py` (loaders: PyMuPDF if
+  present, else poppler `pdftotext`, else OCR; HTML, DOCX, Markdown, JSON; Crossref/EuropePMC/CSV/BibTeX/RIS records).
+- `templates/*.template.json` (shapes of the files you write), `README.md` (usage, method, outputs, limits,
+  maintenance), `examples/minimal/` (a synthetic example, labelled as an example).

@@ -1,0 +1,109 @@
+{
+ "_comment": "Two writes before the first rv_run.py call: (3a) /app/work/plan.json = scope, materials, parameters, environment_differences; (3b) /app/work/tolerances.json = the `tolerances` list below. rv_run freezes both as plan.preregistered.json at the first run. Anchors: file#p<page>.<para> (PDF), file#L<line> (text/code), case.json#<field>. quote = verbatim text at that anchor (6-20 words, or the code line). Keep note/conflict/impact/basis <= 15 words.",
+ "scope": "One or two sentences: which claim/metric of the paper is verified with which package material; what is explicitly NOT done (e.g. no original code, no physical experiment, no full benchmark).",
+ "materials": [
+  {
+   "item": "paper text",
+   "category": "paper",
+   "status": "found",
+   "source": "paper.pdf",
+   "version": "sha256 from digest",
+   "note": ""
+  },
+  {
+   "item": "candidate solver A implementation",
+   "category": "code",
+   "status": "found",
+   "source": "solver_a.py",
+   "version": "sha256 from digest",
+   "note": "organiser candidate, not the authors' code"
+  },
+  {
+   "item": "original authors' repository",
+   "category": "original_repo",
+   "status": "missing",
+   "source": "paper.pdf#p3.4",
+   "version": "",
+   "note": "URL cited but not in package; no network; register, do not reconstruct"
+  },
+  {
+   "item": "original dataset",
+   "category": "original_data",
+   "status": "needs_request",
+   "source": "paper.pdf#p2.5",
+   "version": "",
+   "note": "available on request only"
+  },
+  {
+   "item": "evaluation script / metric definition",
+   "category": "evaluation_script",
+   "status": "partial",
+   "source": "",
+   "version": "",
+   "note": ""
+  },
+  {
+   "item": "licence",
+   "category": "license",
+   "status": "missing",
+   "source": "",
+   "version": "",
+   "note": "not stated in the package"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "relaxation factor omega",
+   "paper_value": "1.5",
+   "code_values": {
+    "A": "1.5 @ solver_a.py#L7",
+    "B": "1.0 @ solver_b.py#L4"
+   },
+   "used_value": "1.5",
+   "origin": "paper_explicit",
+   "source": "paper.pdf#p3.2",
+   "quote": "with a relaxation factor of omega = 1.5",
+   "conflict": "B's default 1.0 differs from the paper's 1.5"
+  }
+ ],
+ "environment_differences": [
+  {
+   "item": "numpy",
+   "paper": "1.26 (paper.pdf#p5.1)",
+   "actual": "2.1.3 (env_snapshot)",
+   "impact": "none expected for float64 arithmetic; not tested"
+  }
+ ],
+ "tolerances": [
+  {
+   "metric": "final residual",
+   "rel": 0.1,
+   "abs": null,
+   "origin": "case_given",
+   "basis": "case.json#tolerance: relative 10%",
+   "reference": {
+    "value": 8.7e-09,
+    "source": "paper.pdf#p6.1",
+    "quote": "the final residual is 8.7 × 10^-9"
+   },
+   "key": "residual_final",
+   "runs": ["A", "B"],
+   "keys": {
+    "B_w1.5": "residual_final"
+   }
+  },
+  {
+   "metric": "iterations to tolerance",
+   "rel": null,
+   "abs": 2,
+   "origin": "self_set",
+   "basis": "self-set before running: iteration counts are integers; allow +-2 for stopping-rule details",
+   "reference": {
+    "value": 42,
+    "source": "paper.pdf#p6.1",
+    "quote": "converges in 42 iterations"
+   },
+   "key": "iterations"
+  }
+ ]
+}

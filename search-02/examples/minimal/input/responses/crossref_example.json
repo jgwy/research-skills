@@ -1,0 +1,8 @@
+{"request": {"url": "https://api.crossref.org/works?query.bibliographic=placeholder+method+x&rows=3", "retrieved_at": "2000-01-01T00:00:00Z"},
+ "http_status": 200,
+ "response": {"status": "ok", "message-type": "work-list", "message": {"total-results": 120, "items": [
+  {"DOI": "10.0000/example.0001", "title": ["Placeholder method X applied to placeholder material Y"], "author": [{"family": "Example", "given": "A."}], "issued": {"date-parts": [[2001, 1]]}, "container-title": ["Journal of Examples"], "type": "journal-article", "abstract": "<p>We apply placeholder method X to placeholder material Y.</p>",
+   "relation": {"has-preprint": [{"id-type": "doi", "id": "10.0000/example.preprint.0001"}]}},
+  {"DOI": "10.0000/example.preprint.0001", "title": ["Placeholder method X applied to placeholder material Y"], "author": [{"family": "Example", "given": "A."}], "posted": {"date-parts": [[2000, 6]]}, "type": "posted-content", "subtype": "preprint", "institution": [{"name": "Example preprint server"}]},
+  {"DOI": "10.0000/example.0002", "title": ["An unrelated placeholder topic Z"], "author": [{"family": "Sample", "given": "B."}], "issued": {"date-parts": [[2002]]}, "container-title": ["Example Letters"], "type": "journal-article"}
+ ]}}}

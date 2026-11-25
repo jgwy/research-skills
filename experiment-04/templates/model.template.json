@@ -1,0 +1,230 @@
+{
+ "_comment": "EXAMPLE SHAPE ONLY (invented values). Copy to /app/work/model.json and replace every value with the case's own numbers; put the input locator in every source.",
+ "currency": "CNY",
+ "time_unit": "h",
+ "labor_unit": "h",
+ "resources": [
+  {
+   "id": "INSTR-1",
+   "name": "example instrument",
+   "unit": "h",
+   "unit_price": 85,
+   "status": "available",
+   "capacity": 30,
+   "earliest_start_day": 2,
+   "source": "terms.json:$.equipment[<i>]",
+   "windows": [
+    [
+     3,
+     6
+    ],
+    [
+     10,
+     13
+    ]
+   ]
+  },
+  {
+   "id": "REAGENT-1",
+   "name": "example reagent pack",
+   "unit": "pack",
+   "unit_price": 170,
+   "status": "purchase",
+   "lead_time_days": 5,
+   "source": "rates.csv L<n>"
+  },
+  {
+   "id": "LABOR",
+   "name": "operator time",
+   "unit": "h",
+   "unit_price": 45,
+   "status": "available",
+   "capacity": 32,
+   "source": "terms.json:$.staff"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "temp_C",
+   "unit": "C",
+   "values": [
+    40,
+    50,
+    60
+   ],
+   "source": "ranges.json:$.temp_C"
+  },
+  {
+   "name": "dwell_h",
+   "unit": "h",
+   "min": 2,
+   "max": 8,
+   "step": 2,
+   "source": "manual p<n>"
+  }
+ ],
+ "constraints": [
+  {
+   "id": "BUDGET",
+   "metric": "total_cost",
+   "op": "<=",
+   "value": 3600,
+   "source": "case.json:$.limits.budget"
+  },
+  {
+   "id": "DEADLINE",
+   "metric": "makespan",
+   "op": "<=",
+   "value": 168,
+   "source": "case.json:$.limits.window_days (7 d x 24 h)"
+  },
+  {
+   "id": "MATERIAL",
+   "expr": "temp_C + 2 * dwell_h <= 75",
+   "source": "sop.md L<n>",
+   "hard": true
+  }
+ ],
+ "derived": {
+  "samples_total": "n_conditions * replicates"
+ },
+ "plans": [
+  {
+   "id": "P1",
+   "version": "v1",
+   "label": "as submitted",
+   "params": {
+    "temp_C": 50,
+    "dwell_h": 4
+   },
+   "quantities": {
+    "n_conditions": 3,
+    "replicates": 3
+   },
+   "metrics": {
+    "evidence_strength": 2
+   },
+   "steps": [
+    {
+     "id": "S1",
+     "name": "preparation",
+     "duration": 3,
+     "labor": 3,
+     "uses": [
+      {
+       "resource": "REAGENT-1",
+       "qty": 1
+      },
+      {
+       "resource": "LABOR",
+       "qty": 3
+      }
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "measurement",
+     "after": [
+      "S1"
+     ],
+     "duration": 6,
+     "wait": 12,
+     "labor": 2,
+     "uses": [
+      {
+       "resource": "INSTR-1",
+       "qty_expr": "n_conditions * replicates * 25 / 60",
+       "basis": "25 min per run (invented placeholder)"
+      },
+      {
+       "resource": "LABOR",
+       "qty": 2
+      }
+     ]
+    }
+   ],
+   "fixed_costs": [
+    {
+     "item": "shipping",
+     "amount": 80,
+     "source": "terms.json:$.fees.shipping"
+    }
+   ]
+  }
+ ],
+ "criteria": [
+  {
+   "id": "cost",
+   "metric": "total_cost",
+   "direction": "min",
+   "weight": 0.3,
+   "source": "case goal: budget"
+  },
+  {
+   "id": "time",
+   "metric": "makespan",
+   "direction": "min",
+   "weight": 0.2,
+   "source": "case goal: deadline"
+  },
+  {
+   "id": "evidence",
+   "metric": "evidence_strength",
+   "direction": "max",
+   "weight": 0.5,
+   "source": "rating rule in answer.comparison_fields"
+  }
+ ],
+ "search": {
+  "parameters": [
+   "temp_C",
+   "dwell_h"
+  ],
+  "constraints": [
+   "temp_C + 2 * dwell_h <= 75"
+  ],
+  "objective": "maximize",
+  "response_expr": "0.1*temp_C + 0.5*dwell_h",
+  "response_table": "",
+  "response_column": "response",
+  "cost_expr": "85*dwell_h + 170",
+  "cost_budget": 900,
+  "response_model": "linear",
+  "extra_responses": [
+   {
+    "column": "purity_pct",
+    "op": ">=",
+    "value": 95
+   }
+  ],
+  "target": 9.0,
+  "batch_key": "temp_C",
+  "batch_capacity": 3,
+  "rounds": [
+   {
+    "id": "R1",
+    "points": [
+     {
+      "temp_C": 50,
+      "dwell_h": 4
+     },
+     {
+      "temp_C": 60,
+      "dwell_h": 2
+     }
+    ],
+    "extra_runs": [
+     {
+      "label": "reference repeat of the current standard setting",
+      "cost": 90
+     }
+    ]
+   }
+  ],
+  "duration_param": "dwell_h",
+  "load_overhead": 0.5,
+  "round_wait": 30,
+  "time_budget": 150,
+  "cost_budget_total": 3600
+ }
+}

@@ -1,0 +1,4 @@
+Fictional mechanism used only to demonstrate the skill interface.
+The ligand LGX binds the membrane receptor RCX. Bound RCX phosphorylates the kinase KNA in the cytoplasm.
+KNA translocates into the nucleus, where it activates transcription of the gene TGA. The TGA protein inhibits RCX,
+closing a negative-feedback loop. Table V (data/values.csv) gives fold changes.

@@ -1,0 +1,31 @@
+{
+ "paper_id": "SYN-B",
+ "title": "Invented trial of supplement Z (synthetic, for benchmarking only)",
+ "paragraphs": [
+  {
+   "paragraph_id": "SYN-B-P001",
+   "section": "Abstract",
+   "text": "In a randomised trial of 120 adults aged 60-75, supplement Z improved grip strength after 12 weeks. These findings suggest that Z may slow muscle loss."
+  },
+  {
+   "paragraph_id": "SYN-B-P002",
+   "section": "Methods",
+   "text": "Participants (n = 60 per arm) received 5 g of Z or placebo daily for 12 weeks. Only community-dwelling adults without diabetes were enrolled."
+  },
+  {
+   "paragraph_id": "SYN-B-P003",
+   "section": "Results",
+   "text": "Grip strength rose by 2.1 kg in the Z arm and 0.4 kg in the placebo arm (difference 1.7 kg, 95% CI 0.6-2.8, p = 0.003). Walking speed did not differ between arms (p = 0.41)."
+  },
+  {
+   "paragraph_id": "SYN-B-P004",
+   "section": "Results",
+   "text": "Table 2 Outcomes at 12 weeks. Outcome | Z | Placebo\nGrip strength change (kg) | 2.1 | 0.4\nWalking speed change (m/s) | 0.03 | 0.02\nAdverse events (n) | 7 | 6"
+  },
+  {
+   "paragraph_id": "SYN-B-P005",
+   "section": "Discussion",
+   "text": "Earlier work reported that Z reduced fall rates in nursing-home residents [12]. Our trial was not powered for falls, and longer follow-up is needed before clinical recommendations can be made."
+  }
+ ]
+}

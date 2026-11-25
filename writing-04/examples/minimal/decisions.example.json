@@ -1,0 +1,6 @@
+{"style": "gbt7714", "system": "numeric", "marker": "superscript", "uncited": "drop",
+ "edits": [
+  {"op": "delete_unit", "unit": "MANUSC-P014", "reason": "case: delete the review paragraph"},
+  {"op": "insert_citation", "sid": "MANUSC-P015.S1", "refs": ["L1"], "reason": "L1 title: plasma pre-treatment for adhesion"}],
+ "claim_checks": [{"sid": "MANUSC-P003.S1", "ref": "R1", "verdict": "supported", "reason": "title states silica coatings on soft polymers"}],
+ "human_confirmation": ["EXAMPLE: confirm that the preprint R5 and the article R2 report the same results"]}

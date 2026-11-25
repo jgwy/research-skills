@@ -1,0 +1,6 @@
+{"questions": [
+ {"id": "Q1", "question": "How much rooftop rainwater does a dry town yield?", "question_language": "en", "target_languages": ["es", "en"], 
+  "queries": [{"language": "es", "query": "(agua AND lluvia) AND techo*", "from_terms": ["rainwater", "roof"]}, {"language": "en", "query": "rainwater AND roof*", "from_terms": ["rainwater", "roof"]}], 
+  "answer": {"work": "W1", "views": ["V1", "V2"], "full_text_language": "es", "statement": "EXAMPLE: mean yield 0.62 m3 per m2"}, 
+  "evidence_pairs": [{"claim": "mean yield", "source": {"view": "V1", "quote": "El rendimiento medio fue de 0,62 metros cubicos por metro cuadrado"}, "target": {"view": "V2", "quote": "Mean yield was 0.62 cubic metres per square metre"}}], 
+  "literal_baseline": [{"language": "es", "query": "(rendimiento AND agua AND lluvia AND tejado) AND seco*"}]}]}

@@ -1,0 +1,4 @@
+{"case_id": "EXAMPLE-SYNTHETIC-01",
+ "task_instruction": "SYNTHETIC EXAMPLE. Write a 6-month research plan for one student (full time) based only on notes.md. Budget cap 10 units. Ask exactly 1 research question. At least 4 risks and at least 2 human confirmations.",
+ "output_contract": {"case_id": "keep", "deliverable": "editable plan", "preserved_facts": "facts with sources", "evidence_map": "claim to source", "change_log": "decisions and open items"},
+ "brief": {"planning_months": 6, "planning_unit_cap": 10, "staff": "1 student, full time"}}

@@ -1,0 +1,8 @@
+{
+ "case_id": "EXAMPLE-WELLS-001",
+ "task_instruction": "EXAMPLE ONLY (invented): interpret absorbance of 6 wells per group.",
+ "output_contract": {
+  "interpretation": "...",
+  "next_steps": "..."
+ }
+}

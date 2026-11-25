@@ -1,0 +1,137 @@
+{
+ "_comment": "EXAMPLE SHAPE ONLY: every value below is an invented placeholder. Replace all of it with the case's own content and locators.",
+ "summary": "Recommended setting with intervals, predicted response and its basis, cost/time per run and per round, search plan and stopping rule, binding limits.",
+ "status": {
+  "state": "complete",
+  "reason": "..."
+ },
+ "parameters": [
+  {
+   "name": "temp_C",
+   "unit": "C",
+   "domain": "[40..80 step 10]",
+   "hard_limits": "<limit with its condition>",
+   "interactions": "<which parameters interact>",
+   "source": "sop.md L<n>"
+  }
+ ],
+ "response_metrics": [
+  {
+   "name": "yield_pct",
+   "definition": "...",
+   "unit": "%",
+   "method": "...",
+   "acceptable_variation": "replicate SD 1.2 % (logbook L<a>-L<b>)",
+   "prediction_basis": "nearest measured point in logbook.csv",
+   "uncertainty": "...",
+   "source": "logbook.csv"
+  }
+ ],
+ "recommendation": [
+  {
+   "param": "temp_C",
+   "value": 60,
+   "interval": "[50, 70]",
+   "unit": "C",
+   "basis": "best feasible grid point; inside every hard limit",
+   "source": "plan_ledger.md"
+  }
+ ],
+ "predicted_response": {
+  "value": "...",
+  "basis": "measured|nearest-measured|stated relation|unknown",
+  "uncertainty": "...",
+  "source": "plan_ledger.md"
+ },
+ "search_strategy": {
+  "round_1": "6 space-filling feasible points from plan_calc",
+  "next_rounds": "...",
+  "points_per_round": 3,
+  "cost_per_round": "<ledger>",
+  "total_runs_vs_budget": "...",
+  "source": "plan_ledger.md"
+ },
+ "stopping_rule": "stop when the target is met in 2 replicate runs, or no improvement > 5 % over 2 rounds, or the run cap is reached",
+ "tradeoffs": [
+  {
+   "option": "cheapest feasible point",
+   "cost": "...",
+   "response": "...",
+   "given_up": "...",
+   "source": "plan_ledger.md"
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "type": "reference setting",
+   "what_it_rules_out": "day-to-day drift",
+   "implementation": "repeat the current standard setting each round",
+   "source": "..."
+  }
+ ],
+ "basis": [
+  {
+   "design_choice": "...",
+   "basis": "source",
+   "source": "..."
+  }
+ ],
+ "risks": [
+  {
+   "failure_mode": "no signal above blank",
+   "detection_criterion": "readout < 3x blank SD in the first run",
+   "consequence": "day 1-2 lost",
+   "mitigation": "include positive control in run 1",
+   "stop_loss": "stop after 2 failed runs",
+   "fallback": "switch to the alternative readout named in the source",
+   "source": "source.pdf p<n>"
+  }
+ ],
+ "confirmations": [
+  {
+   "item": "hazard assessment of reagent X",
+   "type": "safety",
+   "why": "inputs give no SDS",
+   "owner_role": "lab safety officer",
+   "blocking": true,
+   "source": "stores.csv L<n>"
+  }
+ ],
+ "assumptions": [
+  {
+   "assumption": "contract prices are planning values, not quotes",
+   "impact": "totals change if real quotes differ",
+   "source": "case.json:$.notes"
+  }
+ ],
+ "uncertainty": [
+  {
+   "item": "response at untested settings",
+   "why": "only nearest measured point available",
+   "effect": "+/- one domain step"
+  }
+ ],
+ "missing_information": [
+  {
+   "item": "price of item Y",
+   "needed_for": "total cost",
+   "how_to_obtain": "ask facility manager",
+   "source": "rates.csv (absent)"
+  }
+ ],
+ "change_log": [
+  {
+   "version": "answer-1",
+   "change": "first complete answer",
+   "reason": "ledger computed"
+  }
+ ],
+ "contract": {
+  "<output_contract field>": [
+   "<section>",
+   "<section>"
+  ],
+  "<another field>": "<section>"
+ }
+}

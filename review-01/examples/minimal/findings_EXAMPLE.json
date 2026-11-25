@@ -1,0 +1,202 @@
+{
+ "_note": "EXAMPLE ONLY: findings for the invented example manuscript (battery-cell bench test); not a real case result",
+ "findings": [
+  {
+   "id": "F01",
+   "facet": "FC",
+   "check": "FC1",
+   "title": "Capacity measurement rate differs between methods and the table caption",
+   "pid": "EX-P03",
+   "quote": "capacity was measured every 80 cycles at 0.2C",
+   "evidence": [
+    {
+     "pid": "EX-P06",
+     "quote": "capacity measured at 0.5C",
+     "role": "conflicting value"
+    }
+   ],
+   "nature": "inconsistency",
+   "severity": "minor",
+   "severity_basis": "retention values depend on the measurement rate, but both groups were measured the same way; fixable by correcting one place",
+   "reasoning": "methods state 0.2C capacity checks; the Table 1 caption says 0.5C; a higher rate gives lower apparent capacity",
+   "revision": "State the rate actually used in both places, e.g. Table 1 caption: 'capacity measured at 0.2C'.",
+   "confidence": "high"
+  },
+  {
+   "id": "F02",
+   "facet": "AC",
+   "check": "AC1",
+   "title": "Conclusion generalised from one cell type at one temperature to all lithium-ion batteries",
+   "pid": "EX-P01",
+   "quote": "Fast charging therefore shortens the life of all lithium-ion batteries.",
+   "evidence": [
+    {
+     "pid": "EX-P03",
+     "quote": "Ten pouch cells of one type (nominal 5 Ah) were bought from one supplier",
+     "role": "scope of the data"
+    }
+   ],
+   "nature": "insufficient_evidence",
+   "severity": "major",
+   "severity_basis": "the headline conclusion exceeds the tested conditions; fixable by narrowing the claim",
+   "reasoning": "one cell model, one supplier, 23 °C, two charge rates and five cells per group cannot support a statement about all chemistries and formats",
+   "revision": "Replace with 'In this cell type at 23 °C, 3C charging reduced capacity retention after 640 cycles compared with 1C.'",
+   "confidence": "high",
+   "checks": [
+    "ST2",
+    "MD2"
+   ]
+  },
+  {
+   "id": "F03",
+   "facet": "CS",
+   "check": "CS3",
+   "title": "Strong general statement attributed to a reference about a different topic",
+   "pid": "EX-P02",
+   "quote": "Charging above 2C always halves cycle life [3].",
+   "evidence": [
+    {
+     "pid": "EX-P12",
+     "quote": "Recycling routes for spent battery packs: a review.",
+     "role": "cited entry"
+    }
+   ],
+   "nature": "insufficient_evidence",
+   "severity": "minor",
+   "severity_basis": "an introduction premise, not a result; fixable by citing a matching source or softening",
+   "reasoning": "entry [3] is a review of recycling routes; its title does not cover charge-rate effects, and 'always halves' is a universal claim; the cited text is not supplied, so the judgement rests on the entry only",
+   "revision": "Cite a study of charge rate vs cycle life, or rewrite as 'High charging rates can shorten cycle life' with a matching reference.",
+   "confidence": "medium"
+  },
+  {
+   "id": "F04",
+   "facet": "SR",
+   "check": "SR2",
+   "title": "Group comparison reported with p < 0.05 but no named test, statistic or CI",
+   "pid": "EX-P04",
+   "quote": "Final capacity retention was compared between groups.",
+   "evidence": [
+    {
+     "pid": "EX-P05",
+     "quote": "mean retention was 82% (SD 2) at 1C and 67% (SD 4) at 3C (p < 0.05)",
+     "role": "result"
+    }
+   ],
+   "nature": "reporting_gap",
+   "severity": "minor",
+   "severity_basis": "recomputation from the means/SDs confirms a large difference, so the conclusion stands; the report cannot be checked as written",
+   "reasoning": "no test named, no statistic, no CI, software 'a spreadsheet program' without version; Welch t from 82/2/5 vs 67/4/5 = 15/sqrt(0.8+3.2) = 7.5 (df about 5.9), consistent with p < 0.05",
+   "revision": "State 'Welch t-test, t = 7.5, df about 5.9' (or the test actually used), give the mean difference with 95% CI and the software and version.",
+   "absent_terms": [
+    "t-test|Welch|Mann|ANOVA|Wilcoxon",
+    "confidence interval|95% CI"
+   ],
+   "confidence": "high",
+   "checks": [
+    "SR1"
+   ]
+  }
+ ],
+ "checks": {
+  "ST1": {
+   "status": "pass",
+   "note": "Abstract, Introduction, Methods, Results, Discussion, Declarations, References present",
+   "loc": "EX-P01..EX-P12"
+  },
+  "ST2": {
+   "status": "issue",
+   "note": "abstract generalisation (see F02)",
+   "loc": "EX-P01#s3"
+  },
+  "ST3": {
+   "status": "pass",
+   "note": "the question (capacity loss 3C vs 1C) is answered in EX-P05",
+   "loc": "EX-P05#s1"
+  },
+  "ST4": {
+   "status": "needs_review",
+   "note": "no limitations paragraph; methods omit the cycling voltage window",
+   "loc": "EX-P03"
+  },
+  "FC2": {
+   "status": "pass",
+   "note": "ten cells, two groups of five, all completed: counts agree",
+   "loc": "EX-P03#s1"
+  },
+  "FC3": {
+   "status": "pass",
+   "note": "1C/3C and 'retention' used consistently",
+   "loc": "EX-P05#s1"
+  },
+  "CS1": {
+   "status": "pass",
+   "note": "markers [1]-[3] all resolve; every entry cited",
+   "loc": "EX-P10..EX-P12"
+  },
+  "CS2": {
+   "status": "pass",
+   "note": "no uncited 'well known' statement found",
+   "loc": ""
+  },
+  "MD1": {
+   "status": "pass",
+   "note": "1C group serves as comparator",
+   "loc": "EX-P03#s1"
+  },
+  "MD2": {
+   "status": "issue",
+   "note": "one supplier, one cell type (see F02)",
+   "loc": "EX-P03#s1"
+  },
+  "MD3": {
+   "status": "pass",
+   "note": "capacity retention is a standard measure for the question",
+   "loc": "EX-P03#s2"
+  },
+  "MD4": {
+   "status": "needs_review",
+   "note": "allocation of cells to groups and tester channels not described",
+   "loc": "EX-P03#s1"
+  },
+  "SR1": {
+   "status": "issue",
+   "note": "test not named (see F04)",
+   "loc": "EX-P04#s1"
+  },
+  "SR3": {
+   "status": "not_applicable",
+   "note": "single comparison; no missing data",
+   "loc": "EX-P05#s2"
+  },
+  "AC2": {
+   "status": "pass",
+   "note": "assigned charge rates; causal wording acceptable for this bench design",
+   "loc": "EX-P03#s1"
+  },
+  "AC3": {
+   "status": "needs_review",
+   "note": "no limitations discussed",
+   "loc": "EX-P08"
+  },
+  "AN1": {
+   "status": "needs_review",
+   "note": "deposit announced, accession pending",
+   "loc": "EX-P09#s1"
+  },
+  "AN2": {
+   "status": "not_applicable",
+   "note": "no human or animal participants",
+   "loc": ""
+  },
+  "AN3": {
+   "status": "pass",
+   "note": "competing-interest statement present",
+   "loc": "EX-P09#s2"
+  },
+  "AN4": {
+   "status": "needs_review",
+   "note": "Fig 1 reproduced without a permission line",
+   "loc": "EX-P07"
+  }
+ }
+}

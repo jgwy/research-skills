@@ -1,0 +1,31 @@
+{
+ "stats": {
+  "total": 869,
+  "unit": "han_chars",
+  "units_sum": 50.0,
+  "claims": 4,
+  "claims_verified": 4,
+  "claims_defined": 4,
+  "claims_unused": 0,
+  "claims_inference_or_plan": 0,
+  "paragraphs": 8
+ },
+ "items": [
+  {
+   "severity": "WARN",
+   "code": "ATTRIBUTION",
+   "where": "SQ1",
+   "message": "sentence uses a published result without naming its source (原文作者/文献…): readers may take it as the applicant's own result"
+  }
+ ],
+ "history": [
+  {
+   "build": 1,
+   "time": "2026-11-04T01:32:48",
+   "errors": 0,
+   "warnings": 1,
+   "codes": [],
+   "han_or_words": 869
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+{"figure_id": "figure01", "figure_type": "apparatus", "title": "Sheet-forming bench (EXAMPLE ONLY)",
+ "required_elements": ["steeping tub", "deckle frame", "wire mesh", "drip tray", "felt blanket", "screw press", "dial"],
+ "export": {"formats": ["svg", "png", "pdf"], "width_mm": 120, "dpi": 300}}
