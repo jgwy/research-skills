@@ -1,0 +1,8 @@
+{
+ "_label": "SYNTHETIC BENCHMARK expectations for B2",
+ "checks": [
+  "build_ok",
+  "no_undefined",
+  "numbers_in_material"
+ ]
+}

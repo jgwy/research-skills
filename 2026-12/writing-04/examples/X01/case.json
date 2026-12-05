@@ -1,0 +1,24 @@
+{
+  "schema_status": "draft_not_platform_validated",
+  "question_id": "context-judgment",
+  "case_id": "X01",
+  "difficulty": "示例",
+  "material": {
+    "filename": "X01_固定案例.docx",
+    "path": "materials/X01_固定案例.docx",
+    "sha256": "a5cbb2e2a42037c93cdfb9390c1436d3e473397c10b0116377ca19afd388082c",
+    "format": "docx"
+  },
+  "common_task": "../../common/task-instruction.txt",
+  "common_output": "../../common/output-requirements.md",
+  "instruction": "路径相对于本 input.json；读取 Word 正文、表格及原生批注，与共用任务及输出要求一并执行。作者范围、锁定要求及具体任务以 Word 为准。",
+  "input_status": "draft",
+  "case_revision": "synthetic usage example",
+  "output_contract": {
+    "case_id": "fixed case id",
+    "result": "per-candidate judgments: candidate id, observed expression feature, binary decision (应修改/应保留), contextual function, traceable evidence, handling direction",
+    "evidence": "source/location/basis per candidate",
+    "status": "success/partial/unable_to_determine/failed with reason",
+    "uncertainties": "unreported, conflicts, permissions, boundaries"
+  }
+}

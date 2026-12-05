@@ -1,0 +1,15 @@
+{
+ "_label": "EXAMPLE OUTPUT for the synthetic minimal input; not a formal result",
+ "cells_S-A": [
+  {"field": "corrosion_rate", "value": "0.18", "unit": "mm/year", "context": "coated, 500 h neutral salt spray, 35 °C, n = 6; control 0.42 mm/year", "status": "reported", "pid": "A-P1", "quote": "reduced the corrosion rate of mild steel from 0.42 to 0.18 mm/year"},
+  {"field": "limitations", "value": "single coating thickness", "unit": "", "context": "", "status": "reported", "pid": "A-P3", "quote": "Only one coating thickness was tested"}
+ ],
+ "cells_S-B": [
+  {"field": "corrosion_rate", "value": "1.9", "unit": "uA/cm2", "context": "corrosion current density, 1000 h cyclic salt fog; bare steel 6.4 uA/cm2", "status": "reported", "pid": "B-P1", "quote": "corrosion current density of 1.9 uA/cm2 after 1000 h of cyclic salt fog"},
+  {"field": "limitations", "value": "", "unit": "", "context": "", "status": "not_reported", "searched": "limitation|only one|not tested", "note": "decline after 800 h is a result, not a stated limitation"}
+ ],
+ "synthesis_excerpt": {
+  "comparability": [{"dimension": "metric", "values": {"S-A": "mass-loss rate", "S-B": "corrosion current density"}, "verdict": "not_comparable", "groups": [["S-A"], ["S-B"]], "reason": "different quantities; no conversion without Faraday-law assumptions not given in either paper"}],
+  "claims": [{"claim": "Coating W lowers corrosion relative to bare steel", "docs": ["S-A", "S-B"], "relation": "consistent", "strength": "A firm (measured), B hedged ('may')", "attribution": ["none"], "explanation": "same direction in both; magnitudes not comparable (metric, unit and exposure differ)", "evidence": [{"doc": "S-A", "pid": "A-P1", "quote": "reduced the corrosion rate of mild steel from 0.42 to 0.18 mm/year"}, {"doc": "S-B", "pid": "B-P3", "quote": "We conclude that W may slow corrosion"}]}]
+ }
+}

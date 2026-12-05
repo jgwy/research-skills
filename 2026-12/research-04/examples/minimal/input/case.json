@@ -1,0 +1,5 @@
+{"case_id": "example-001",
+ "research_question": "Does placeholder treatment X change outcome Y in system Z?",
+ "scope": {"time_window": "2001-2005", "language": "English"},
+ "materials": [{"id": "SA", "path": "sources/SA.md"}, {"id": "SB", "path": "sources/SB.md"}],
+ "output_contract": {"research_product": "synthesis", "evidence_matrix": "sources and locators", "uncertainty": "conflicts and gaps"}}

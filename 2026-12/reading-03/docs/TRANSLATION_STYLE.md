@@ -1,0 +1,42 @@
+# Academic translation conventions (EN <-> ZH)
+
+Use these unless the case instruction or a supplied style/glossary says otherwise (the case always wins).
+
+## Both directions
+
+- Faithful and complete: every sentence, heading, caption, table cell and footnote. No summary, no added
+  explanation in the text (put explanations in `%% note:`).
+- Facts are invariant: numbers, ranges (15–20%), signs, units, statistics (p, n, t, F, R², CI), citation markers,
+  formulas, gene/protein/species names, chemical formulas, sample ids, software and instrument names.
+- Claim strength is invariant: keep hedges, negations, modality (can/may/must), and the difference between
+  association and causation. "significant" means statistical significance only when the source says so.
+- One term, one rendering: lock it in the glossary and use it everywhere, including headings and captions.
+- Keep sentence boundaries where possible; merging two short units is allowed with `=`, splitting is not.
+
+## English -> Chinese
+
+- Punctuation: full-width （），、；：。“” in Chinese text; keep half-width inside numbers, formulas, citations
+  ([1–5]), units and Latin names.
+- Spacing: no spaces between Chinese characters and numbers is acceptable; keep a space between a number and a
+  Latin unit symbol when the source has one (6 kJ). ℃ or °C both accepted; keep what the journal style needs.
+- Figures/tables: Fig 1 -> 图1, Table 2 -> 表2, Eq. (3) -> 式(3), Supplementary Fig S1 -> 补充图S1.
+- Acronyms: first occurrence 全称（ACR）, later the acronym or the Chinese term consistently.
+- Author-year citations keep Latin names: Olsen等（2019）; "et al." -> 等.
+- Verbs: avoid upgrading "rise sharply" to 显著 (reads as statistically significant); use 大幅/明显.
+- "we" in methods: 我们 or impersonal 本文/本研究, consistently.
+- Latin species and gene names stay in Latin (italic in the docx when formatting allows).
+
+## Chinese -> English
+
+- Methods and results in past tense; established facts in present tense.
+- Articles and plurals made explicit; avoid Chinglish calques (进行研究 -> studied, not "carried out research on").
+- Units with SI spacing (5 mm, 37 °C), % without space (8%), thousands with commas (3,480).
+- 万/亿: 150万 -> 1.5 million; 3亿 -> 300 million. Check every conversion (the checker compares values).
+- 显著: confirm statistical meaning before writing "significant" (the checker asks for confirmation).
+- Chinese names: family name first as in the source citation style; keep pinyin as given.
+
+## Post-editing and revision
+
+- Change only what is wrong or unclear; every change carries `%% reason:` (accuracy, terminology, fluency,
+  style, fact error in draft). Preferential rewrites without a reason are not made.
+- A suspected error in the source itself is not corrected silently: translate faithfully and add a note.

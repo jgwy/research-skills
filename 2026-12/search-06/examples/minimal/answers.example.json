@@ -1,0 +1,6 @@
+{"queries": [{"id": "Q1", "type": "number", "query": "numbers printed on the front page", "strategy": "read fields (10), (21), (22), (45)",
+  "results": [{"pid": "P1", "numbers": ["US1234567B2"], "role": "document in hand",
+    "number_relations": {"grant": "US1234567B2", "application": "US09/000001", "pre_grant_publication": "not in material", "priority": "not in material"},
+    "legal_status": "unknown (not in material)", "legal_status_source": "none supplied", "last_observed_event": "granted Jun. 12, 2001 per INID (45)",
+    "quotes": [{"pid": "P1", "quote": "A widget comprising a frame and a lever."}], "kind": "patent", "confidence": "high", "human_review": "check current status in the official register"}]}],
+ "source_register": [{"source": "front_page.txt", "type": "EXAMPLE office front page", "grade": "green", "displayable": "bibliographic data and claims"}]}

@@ -1,0 +1,12 @@
+{
+ "summary": "EXAMPLE ONLY. 2 works from 4 files; one duplicate copy; analysis notes v2 supersede v1.",
+ "rules": {"layout": "{project}/{year}/{doc_type}", "naming": "{first_author}_{year}_{short_title}{version_suffix}{ext}", "rules_source": "case: by project and year"},
+ "documents": [
+  {"doc_id": "D01", "files": [{"file": "F01", "version_label": "v1", "role": "superseded", "superseded_by": "F02", "basis": "v2 adds an outlier rule (diff); its header names it as the revision in force"}, {"file": "F02", "version_label": "v2", "role": "canonical", "basis": "latest version"}],
+   "title": "Example analysis notes", "authors": "Doe, J.", "year": "2024", "doi": "", "venue": "", "doc_type": "notes", "project": "PRJ-X",
+   "field_sources": {"title": "F02 p1 heading", "authors": "F02 'Author' line", "year": "F02 'Date' line", "project": "F02 'Project' line"}, "missing_fields": ["doi", "venue"], "category": "", "tags": [], "notes": ""}
+ ],
+ "answers": [{"id": "Q1", "question": "Which version of the analysis notes defines the outlier rule, and what is it?", "status": "answered", "answer": "Version 2: runs with baseline drift above 2 % are excluded (v1 has no rule).", "confidence": "high",
+   "claims": [{"text": "v2: drift > 2 % excluded", "evidence": [{"chunk": "F02-p1-c3", "quote": "Exclude any run whose baseline drift exceeds 2 %."}]}]}],
+ "exceptions": []
+}

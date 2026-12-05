@@ -1,0 +1,219 @@
+{
+ "_comment": "EXAMPLE SHAPE ONLY (invented values). Copy to /app/work/model.json and replace every value with the case's own numbers; put the input locator in every source.",
+ "currency": "CNY",
+ "time_unit": "h",
+ "labor_unit": "h",
+ "resources": [
+  {
+   "id": "INSTR-1",
+   "name": "example instrument",
+   "unit": "h",
+   "unit_price": 100,
+   "status": "available",
+   "capacity": 20,
+   "earliest_start_day": 1,
+   "source": "contract.json:$.instruments[0]"
+  },
+  {
+   "id": "REAGENT-1",
+   "name": "example reagent pack",
+   "unit": "pack",
+   "unit_price": 250,
+   "status": "purchase",
+   "lead_time_days": 3,
+   "source": "prices.csv R4"
+  },
+  {
+   "id": "LABOR",
+   "name": "operator time",
+   "unit": "h",
+   "unit_price": 50,
+   "status": "available",
+   "capacity": 40,
+   "source": "contract.json:$.labor"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "temp_C",
+   "unit": "C",
+   "values": [
+    40,
+    50,
+    60
+   ],
+   "source": "domains.json:$.temp_C"
+  },
+  {
+   "name": "time_h",
+   "unit": "h",
+   "min": 1,
+   "max": 8,
+   "step": 1,
+   "source": "manual p3"
+  }
+ ],
+ "constraints": [
+  {
+   "id": "BUDGET",
+   "metric": "total_cost",
+   "op": "<=",
+   "value": 5000,
+   "source": "case.json:$.constraints.budget"
+  },
+  {
+   "id": "DEADLINE",
+   "metric": "makespan",
+   "op": "<=",
+   "value": 240,
+   "source": "case.json:$.constraints.deadline_days (10 d x 24 h)"
+  },
+  {
+   "id": "MATERIAL",
+   "expr": "temp_C <= 55 or time_h <= 4",
+   "source": "datasheet L12",
+   "hard": true
+  }
+ ],
+ "derived": {
+  "samples_total": "n_conditions * replicates"
+ },
+ "plans": [
+  {
+   "id": "P1",
+   "version": "v1",
+   "label": "as submitted",
+   "params": {
+    "temp_C": 50,
+    "time_h": 4
+   },
+   "quantities": {
+    "n_conditions": 3,
+    "replicates": 3
+   },
+   "metrics": {
+    "evidence_strength": 2
+   },
+   "steps": [
+    {
+     "id": "S1",
+     "name": "preparation",
+     "duration": 3,
+     "labor": 3,
+     "uses": [
+      {
+       "resource": "REAGENT-1",
+       "qty": 1
+      },
+      {
+       "resource": "LABOR",
+       "qty": 3
+      }
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "measurement",
+     "after": [
+      "S1"
+     ],
+     "duration": 6,
+     "wait": 12,
+     "labor": 2,
+     "uses": [
+      {
+       "resource": "INSTR-1",
+       "qty": 6
+      },
+      {
+       "resource": "LABOR",
+       "qty": 2
+      }
+     ]
+    }
+   ],
+   "fixed_costs": [
+    {
+     "item": "shipping",
+     "amount": 80,
+     "source": "contract.json:$.fees.shipping"
+    }
+   ]
+  }
+ ],
+ "criteria": [
+  {
+   "id": "cost",
+   "metric": "total_cost",
+   "direction": "min",
+   "weight": 0.3,
+   "source": "case goal: budget"
+  },
+  {
+   "id": "time",
+   "metric": "makespan",
+   "direction": "min",
+   "weight": 0.2,
+   "source": "case goal: deadline"
+  },
+  {
+   "id": "evidence",
+   "metric": "evidence_strength",
+   "direction": "max",
+   "weight": 0.5,
+   "source": "rating rule in answer.comparison_fields"
+  }
+ ],
+ "search": {
+  "parameters": [
+   "temp_C",
+   "time_h"
+  ],
+  "constraints": [
+   "temp_C <= 55 or time_h <= 4"
+  ],
+  "objective": "maximize",
+  "response_expr": "0.1*temp_C + 0.5*time_h",
+  "response_table": "",
+  "response_column": "response",
+  "cost_expr": "100*time_h + 250",
+  "cost_budget": 1000,
+  "response_model": "linear",
+  "extra_responses": [
+   {
+    "column": "purity_pct",
+    "op": ">=",
+    "value": 95
+   }
+  ],
+  "target": 9.0,
+  "batch_key": "temp_C",
+  "batch_capacity": 4,
+  "rounds": [
+   {
+    "id": "R1",
+    "points": [
+     {
+      "temp_C": 50,
+      "time_h": 4
+     },
+     {
+      "temp_C": 60,
+      "time_h": 2
+     }
+    ],
+    "extra_runs": [
+     {
+      "label": "reference repeat of the current standard setting",
+      "cost": 100
+     }
+    ]
+   }
+  ],
+  "duration_param": "time_h",
+  "load_overhead": 1,
+  "round_wait": 48,
+  "time_budget": 192,
+  "cost_budget_total": 5000
+ }
+}

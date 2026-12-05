@@ -1,0 +1,116 @@
+{
+ "task_id": "review-04",
+ "skill_name": "argument-logic-review",
+ "title": "论文逻辑与论证审查 (manuscript logic and argument review)",
+ "title_cn": "论文逻辑与论证审查",
+ "scope": "Claims, evidence, reasoning chains and section coherence.",
+ "scan_focus": "logic, numbers, structure, citations, stats",
+ "ledger_name": "claim_evidence_ledger",
+ "facets": [
+  {
+   "id": "CL",
+   "name": "Claim extraction",
+   "definition": "The core claims with their qualifiers.",
+   "checks": [
+    {
+     "id": "CL1",
+     "text": "Core claims listed from abstract, introduction, results, discussion and conclusion"
+    },
+    {
+     "id": "CL2",
+     "text": "Author claims separated from cited views and hypotheticals"
+    }
+   ]
+  },
+  {
+   "id": "EV",
+   "name": "Evidence support",
+   "definition": "Each claim has evidence of matching strength.",
+   "checks": [
+    {
+     "id": "EV1",
+     "text": "Each core claim has evidence from this study or a cited work"
+    },
+    {
+     "id": "EV2",
+     "text": "Wording strength matches the evidence (no overclaim, hedges kept)"
+    },
+    {
+     "id": "EV3",
+     "text": "Cited support plausibly matches (needs_review when the cited work is not supplied)"
+    }
+   ]
+  },
+  {
+   "id": "RC",
+   "name": "Reasoning chain",
+   "definition": "Premises to conclusion without gaps.",
+   "checks": [
+    {
+     "id": "RC1",
+     "text": "No jumps or unstated assumptions between result and conclusion"
+    },
+    {
+     "id": "RC2",
+     "text": "Alternative explanations considered"
+    },
+    {
+     "id": "RC3",
+     "text": "Correlation not presented as causation"
+    },
+    {
+     "id": "RC4",
+     "text": "No circular reasoning or generalisation beyond the sample/conditions"
+    }
+   ]
+  },
+  {
+   "id": "SC",
+   "name": "Section coherence",
+   "definition": "Sections agree and deliver.",
+   "checks": [
+    {
+     "id": "SC1",
+     "text": "Aims/questions from the introduction are delivered in methods and results"
+    },
+    {
+     "id": "SC2",
+     "text": "Abstract conclusions match the body"
+    },
+    {
+     "id": "SC3",
+     "text": "Methods and results use the same definitions, groups and measures"
+    },
+    {
+     "id": "SC4",
+     "text": "Figures/tables match the text that describes them"
+    }
+   ]
+  },
+  {
+   "id": "OT",
+   "name": "Other required categories",
+   "definition": "Quick pass over the remaining categories.",
+   "checks": [
+    {
+     "id": "OT1",
+     "text": "Numbers that carry a claim are consistent (fact check)"
+    },
+    {
+     "id": "OT2",
+     "text": "Statistics behind key claims are reported (statistical reporting)"
+    },
+    {
+     "id": "OT3",
+     "text": "Declarations that bear on the claims (data availability, competing interests)"
+    }
+   ]
+  }
+ ],
+ "boundaries": [
+  "Judged only from the supplied material; cited papers that were not supplied are not read, so citation-support judgements about them rely on the reference entry and the citing sentence and are marked needs_review.",
+  "Figures are images the model cannot view; figure content is judged from captions and text only.",
+  "Retraction/correction status and journal policies are not looked up online; only what the material states is used.",
+  "Out of scope: language polishing, translation, plagiarism/similarity checking, typesetting, re-analysis of raw data."
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "_comment": "EXAMPLE SHAPE ONLY: invented placeholder values (instrument Q, reagent R, rule 7). Replace everything with the case's own content and locators. answer_1.json = summary, status, checklist, verdict, recommended_plan. answer_2.json = the other keys.",
+ "summary": "One line per version: verdict, the deciding items, earliest finish vs window end, cost vs budget.",
+ "status": {
+  "state": "complete",
+  "reason": "all contract fields answered from the inputs; 2 items need confirmation"
+ },
+ "checklist": [
+  {
+   "id": "V1-EM-01",
+   "version": "v1",
+   "category": "equipment_materials",
+   "plan_locator": "plan_v1.md L6 (section 3)",
+   "requirement": "instrument Q at setting S",
+   "evidence": "contract.json:$.instruments[1] rated range covers S",
+   "resource_state": "available",
+   "verdict": "pass",
+   "condition": "",
+   "action": "book 2 slots",
+   "source": "contract.json:$.instruments[1]"
+  },
+  {
+   "id": "V2-CO-01",
+   "version": "v2",
+   "category": "controls",
+   "plan_locator": "plan_v2.md (silent)",
+   "requirement": "baseline condition matched to the new treatment",
+   "evidence": "source.pdf p2 uses a baseline at every level",
+   "resource_state": "",
+   "verdict": "not_stated",
+   "condition": "add the baseline arm",
+   "action": "PI edits section 2 before ordering",
+   "source": "source.pdf p2"
+  }
+ ],
+ "verdict": [
+  {
+   "version": "v1",
+   "verdict": "conditionally_feasible",
+   "conditions": [
+    {
+     "item": "order reagent R",
+     "class": "purchase",
+     "cost_or_date": "calc: r_arrival",
+     "owner_role": "lab manager",
+     "source": "stock.csv L4"
+    }
+   ],
+   "blocking": [],
+   "earliest_finish": "calc: v1_end",
+   "window_end": "contract.json:$.window.end",
+   "source": "calc_sheet.md"
+  },
+  {
+   "version": "v2",
+   "verdict": "not_feasible",
+   "conditions": [],
+   "blocking": [
+    {
+     "item": "required channels exceed capacity even when batched",
+     "why_unresolvable": "calc: v2_end after window end",
+     "smallest_unblocking_change": "cut levels to fit one batch",
+     "source": "calc_sheet.md"
+    }
+   ],
+   "earliest_finish": "calc: v2_end",
+   "source": "calc_sheet.md"
+  }
+ ],
+ "recommended_plan": {
+  "based_on": "v1",
+  "changes": [
+   {
+    "change": "add the baseline arm",
+    "reason": "V2-CO-01 not_stated"
+   }
+  ],
+  "hypothesis": "setting S improves outcome O by more than the replicate spread",
+  "variables": {
+   "independent": "S at levels a, b (inside the domain)",
+   "dependent": "O",
+   "fixed": "T, t as in source.pdf p2"
+  },
+  "controls": [
+   "baseline arm",
+   "reference material"
+  ],
+  "steps": [
+   {
+    "step": "order reagent R",
+    "when": "calc: r_order"
+   },
+   {
+    "step": "runs 1-3",
+    "when": "calc: v1_runs"
+   }
+  ],
+  "parameters": {
+   "S": "a, b"
+  },
+  "resources": [
+   {
+    "item": "instrument Q",
+    "state": "available",
+    "booking": "2 slots"
+   }
+  ],
+  "readout_criteria": "success if O(b) - O(a) > combined SD; stop after two failed baselines",
+  "still_missing": [
+   "price of item Y"
+  ],
+  "source": "calc_sheet.md"
+ },
+ "conditions": [
+  {
+   "version": "v1",
+   "condition": "reagent R delivered by its calc date",
+   "check": "delivery note",
+   "owner_role": "lab manager",
+   "by": "date",
+   "source": "stock.csv L4"
+  }
+ ],
+ "time_estimate": [
+  {
+   "version": "v1",
+   "chain": "order -> arrival -> prep -> runs -> readout",
+   "end": "calc: v1_end",
+   "occupancy": "calc: v1_q_hours vs capacity",
+   "cost": "calc: v1_cost vs budget",
+   "source": "calc_sheet.md"
+  }
+ ],
+ "sample_check": [
+  {
+   "sample": "material M",
+   "needed": "calc: m_need",
+   "available": "stock.csv L3",
+   "storage": "as stated",
+   "approval": "not required (rule 7 does not apply)",
+   "verdict": "pass",
+   "source": "stock.csv L3"
+  }
+ ],
+ "risks": [
+  {
+   "failure_mode": "reference run out of range",
+   "detection": "first run outside the source's reported range",
+   "fallback": "repeat once, then stop and escalate",
+   "hand_off": "PI decides",
+   "source": "source.pdf p3"
+  }
+ ],
+ "confirmations": [
+  {
+   "item": "risk assessment for step 4",
+   "type": "safety",
+   "why": "rule 7 requires sign-off; inputs show none",
+   "owner_role": "safety officer",
+   "document": "signed assessment",
+   "lead_time": "rule 7: 3 working days",
+   "blocking": true,
+   "source": "rules.md L7"
+  }
+ ],
+ "assumptions": [
+  {
+   "assumption": "contract prices and bookings are planning inputs, not quotes or confirmed bookings",
+   "impact": "totals change with real quotes",
+   "source": "case.json"
+  }
+ ],
+ "uncertainty": [
+  {
+   "item": "duration of step 2 at the new setting",
+   "why": "source reports only the original setting",
+   "effect": "end date +/- 1 day"
+  }
+ ],
+ "missing_information": [
+  {
+   "item": "price of item Y",
+   "needed_for": "total cost",
+   "how_to_obtain": "facility manager",
+   "source": "prices.csv (absent)"
+  }
+ ],
+ "change_log": [
+  {
+   "version": "answer-1",
+   "change": "first complete answer",
+   "reason": "calc sheet computed"
+  }
+ ],
+ "contract": {
+  "<output_contract field>": [
+   "<section>",
+   "<section>"
+  ],
+  "<another field>": "<section>"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "case_id": "EXAMPLE-SYNTHETIC-01",
+ "_label": "SYNTHETIC EXAMPLE for documentation only - not a test case, not real data",
+ "task_instruction": "Synthetic example: write a short English research note (Abstract, Methods, Results, Data availability, References) from material.json only. Mark anything missing.",
+ "output_contract": {
+  "case_id": "keep verbatim",
+  "deliverable": "editable manuscript",
+  "preserved_facts": "numbers and sources unchanged",
+  "evidence_map": "claim to source location",
+  "change_log": "actions, human confirmation, open issues"
+ },
+ "source": {
+  "paper_id": "EX-PAPER",
+  "title": "A synthetic note on coating thickness and corrosion rate",
+  "doi": null
+ },
+ "organizer_workorder": {
+  "sections": [
+   {
+    "title": "Abstract"
+   },
+   {
+    "title": "Methods"
+   },
+   {
+    "title": "Results"
+   },
+   {
+    "title": "Data availability"
+   },
+   {
+    "title": "References"
+   }
+  ],
+  "draft_size": "80-400 words",
+  "required_supporting_files": [
+   "editable manuscript (docx or md)",
+   "claim-paragraph map",
+   "at least 2 human confirmation items"
+  ]
+ }
+}

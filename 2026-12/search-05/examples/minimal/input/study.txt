@@ -1,0 +1,13 @@
+Effect of night-time lighting on moth counts at field margins: a paired field experiment
+
+Abstract
+We compared moth counts at 12 lit and 12 unlit field margins over 20 nights. Counts were 41% lower at lit sites.
+
+Methods
+Sites were paired by habitat and the lamp was assigned to one site of each pair by coin toss. Trap bags carried only a code, and the code list was opened after counting. Rainy nights were left out after the counts had been read.
+
+Results
+Mean count per night was 14.2 (SD 5.1) at unlit and 8.4 (SD 4.0) at lit sites (paired t-test, p = 0.003).
+
+Limitations
+Only one season was sampled.

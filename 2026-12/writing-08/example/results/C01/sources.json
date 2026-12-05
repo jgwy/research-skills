@@ -1,0 +1,194 @@
+{
+  "sources": [
+    {
+      "source_id": "PY-en",
+      "work_id": "PSF-statistics-3.13",
+      "language": "en",
+      "url": "https://docs.python.org/3.13/library/statistics.html",
+      "title": "Python 3.13.18 Library Reference, statistics",
+      "author": "Python Software Foundation and contributors",
+      "read_scope": "Selected entries in the location/spread function tables and their function descriptions.",
+      "version": "3.13.18",
+      "excerpts": [
+        {
+          "excerpt_id": "mean",
+          "locator": "Function summary table, row statistics.mean, https://docs.python.org/3.13/library/statistics.html#statistics.mean",
+          "quote": "Arithmetic mean",
+          "context_note": "The sum of the observations divided by their count.",
+          "parallel_key": "statistics.mean",
+          "scope_note": "Use for numerical observations with equal weights. An extreme value can shift the result sharply."
+        },
+        {
+          "excerpt_id": "median",
+          "locator": "Function summary table, row statistics.median, https://docs.python.org/3.13/library/statistics.html#statistics.median",
+          "quote": "Median",
+          "context_note": "The middle value of ordered observations, averaging the two central values for an even numerical sample.",
+          "parallel_key": "statistics.median",
+          "scope_note": "For even-sized ordinal categories without an arithmetic midpoint, specify a lower or upper convention."
+        },
+        {
+          "excerpt_id": "mode",
+          "locator": "Function summary table, row statistics.mode, https://docs.python.org/3.13/library/statistics.html#statistics.mode",
+          "quote": "mode",
+          "context_note": "A value at the largest observed frequency.",
+          "parallel_key": "statistics.mode",
+          "scope_note": "Ties can produce several modes. A continuous density peak is a separate application."
+        },
+        {
+          "excerpt_id": "variance",
+          "locator": "Function summary table, row statistics.variance, https://docs.python.org/3.13/library/statistics.html#statistics.variance",
+          "quote": "Sample variance",
+          "context_note": "Sum of squared departures from the sample mean divided by the sample size minus one.",
+          "parallel_key": "statistics.variance",
+          "scope_note": "Requires at least two observations. The divisor distinguishes this statistic from population variance."
+        },
+        {
+          "excerpt_id": "pvariance",
+          "locator": "Function summary table, row statistics.pvariance, https://docs.python.org/3.13/library/statistics.html#statistics.pvariance",
+          "quote": "Population variance",
+          "context_note": "Mean of the squared departures from the population mean.",
+          "parallel_key": "statistics.pvariance",
+          "scope_note": "Use divisor N for the population described. Label the sampling frame explicitly."
+        },
+        {
+          "excerpt_id": "stdev",
+          "locator": "Function summary table, row statistics.stdev, https://docs.python.org/3.13/library/statistics.html#statistics.stdev",
+          "quote": "Sample standard deviation",
+          "context_note": "Square root of the corrected sample variance.",
+          "parallel_key": "statistics.stdev",
+          "scope_note": "Report in the units measured. A sample standard error estimates uncertainty of a statistic and answers a different question."
+        },
+        {
+          "excerpt_id": "pstdev",
+          "locator": "Function summary table, row statistics.pstdev, https://docs.python.org/3.13/library/statistics.html#statistics.pstdev",
+          "quote": "Population standard deviation",
+          "context_note": "Square root of the population variance.",
+          "parallel_key": "statistics.pstdev",
+          "scope_note": "Use for a described population. The squared deviations use the population divisor."
+        }
+      ],
+      "cited_excerpt_ids": [
+        "mean",
+        "median",
+        "mode",
+        "pvariance",
+        "stdev",
+        "variance"
+      ]
+    },
+    {
+      "source_id": "PY-zh",
+      "work_id": "PSF-statistics-3.13",
+      "language": "zh",
+      "url": "https://docs.python.org/zh-cn/3.13/library/statistics.html",
+      "title": "Python 3.13.18 Library Reference, statistics",
+      "author": "Python Software Foundation and contributors",
+      "read_scope": "Selected entries in the location/spread function tables and their function descriptions.",
+      "version": "3.13.18",
+      "excerpts": [
+        {
+          "excerpt_id": "mean",
+          "locator": "Function summary table, row statistics.mean, https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.mean",
+          "quote": "算术平均数",
+          "context_note": "The sum of the observations divided by their count.",
+          "parallel_key": "statistics.mean",
+          "scope_note": "Use for numerical observations with equal weights. An extreme value can shift the result sharply."
+        },
+        {
+          "excerpt_id": "median",
+          "locator": "Function summary table, row statistics.median, https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.median",
+          "quote": "中位数",
+          "context_note": "The middle value of ordered observations, averaging the two central values for an even numerical sample.",
+          "parallel_key": "statistics.median",
+          "scope_note": "For even-sized ordinal categories without an arithmetic midpoint, specify a lower or upper convention."
+        },
+        {
+          "excerpt_id": "mode",
+          "locator": "Function summary table, row statistics.mode, https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.mode",
+          "quote": "众数",
+          "context_note": "A value at the largest observed frequency.",
+          "parallel_key": "statistics.mode",
+          "scope_note": "Ties can produce several modes. A continuous density peak is a separate application."
+        },
+        {
+          "excerpt_id": "variance",
+          "locator": "Function summary table, row statistics.variance, https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.variance",
+          "quote": "样本方差",
+          "context_note": "Sum of squared departures from the sample mean divided by the sample size minus one.",
+          "parallel_key": "statistics.variance",
+          "scope_note": "Requires at least two observations. The divisor distinguishes this statistic from population variance."
+        },
+        {
+          "excerpt_id": "pvariance",
+          "locator": "Function summary table, row statistics.pvariance, https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.pvariance",
+          "quote": "总体方差",
+          "context_note": "Mean of the squared departures from the population mean.",
+          "parallel_key": "statistics.pvariance",
+          "scope_note": "Use divisor N for the population described. Label the sampling frame explicitly."
+        },
+        {
+          "excerpt_id": "stdev",
+          "locator": "Function summary table, row statistics.stdev, https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.stdev",
+          "quote": "样本标准差",
+          "context_note": "Square root of the corrected sample variance.",
+          "parallel_key": "statistics.stdev",
+          "scope_note": "Report in the units measured. A sample standard error estimates uncertainty of a statistic and answers a different question."
+        },
+        {
+          "excerpt_id": "pstdev",
+          "locator": "Function summary table, row statistics.pstdev, https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.pstdev",
+          "quote": "总体标准差",
+          "context_note": "Square root of the population variance.",
+          "parallel_key": "statistics.pstdev",
+          "scope_note": "Use for a described population. The squared deviations use the population divisor."
+        }
+      ],
+      "cited_excerpt_ids": [
+        "mean",
+        "median",
+        "mode",
+        "pvariance",
+        "stdev",
+        "variance"
+      ]
+    },
+    {
+      "source_id": "NIST",
+      "work_id": "NIST-SEMATECH-EDA-1.3.5.1",
+      "language": "en",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+      "author": "NIST/SEMATECH",
+      "title": "e-Handbook of Statistical Methods, Measures of Location",
+      "read_scope": "Section 1.3.5.1, definitions of mean, median and mode.",
+      "excerpts": [
+        {
+          "excerpt_id": "mode-definition",
+          "quote": "occurs with the greatest frequency",
+          "locator": "Section 1.3.5.1, Definition of Location, item 3 (mode)",
+          "context_note": "Several values can share the highest count. A continuous distribution can instead be discussed through a density.",
+          "parallel_key": null,
+          "supports_key": "statistics.mode"
+        }
+      ],
+      "cited_excerpt_ids": [
+        "mode-definition"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "work_id": "PSF-statistics-3.13",
+      "source_ids": [
+        "PY-en",
+        "PY-zh"
+      ]
+    },
+    {
+      "work_id": "NIST-SEMATECH-EDA-1.3.5.1",
+      "source_ids": [
+        "NIST"
+      ]
+    }
+  ],
+  "independent_work_count": 2
+}

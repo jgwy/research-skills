@@ -1,0 +1,14 @@
+# EXAMPLE ONLY (invented seed germination case). Run: python3 ../../scripts/calc.py calc.example.txt --out /tmp/ex_out --work /tmp/ex_work
+window_start = date('2030-01-07') @ example_contract.json:$.window.start
+window_end = date('2030-01-11') @ example_contract.json:$.window.end
+budget = 2000 @ example_contract.json:$.budget
+chamber_price_h = 10 @ example_contract.json:$.chamber.price
+seed_pack_price = 30 @ example_contract.json:$.seeds.price
+v1_regimes = 2 @ plan_v1.md L3
+v1_dishes = v1_regimes * 3 @ plan_v1.md L4 (3 dishes per regime)
+v1_seed_packs = ceil(v1_dishes * 25 / 50) @ plan_v1.md L4 (25 seeds per dish); example_contract.json:$.seeds.pack (50 seeds)
+v1_chamber_h = 96 @ plan_v1.md L5
+v1_end = window_start + days(4) @ derived: 96 h incubation from day 1
+v1_in_window = v1_end <= window_end @ derived
+v1_cost = v1_seed_packs * seed_pack_price + v1_chamber_h * chamber_price_h @ derived
+v1_within_budget = v1_cost <= budget @ derived

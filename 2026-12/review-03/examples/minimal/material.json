@@ -1,0 +1,30 @@
+{
+ "paper_id": "EX",
+ "title": "EXAMPLE: Fast charging and capacity fade of pouch cells in a bench test (invented)",
+ "paragraphs": [
+  {"paragraph_id": "EX-P01", "section": "Abstract", "kind": "abstract",
+   "text": "We cycled ten commercial pouch cells at 1C or 3C charging for 640 cycles. Cells charged at 3C retained 67% of their initial capacity versus 82% at 1C (p < 0.05). Fast charging therefore shortens the life of all lithium-ion batteries."},
+  {"paragraph_id": "EX-P02", "section": "Introduction", "kind": "paragraph",
+   "text": "Fast charging is a key requirement for electric scooters. Charging above 2C always halves cycle life [3]. We asked how much capacity a common pouch cell loses under 3C charging compared with 1C."},
+  {"paragraph_id": "EX-P03", "section": "Methods", "kind": "paragraph",
+   "text": "Ten pouch cells of one type (nominal 5 Ah) were bought from one supplier and split into two groups of five. Each group was cycled at 23 °C on an eight-channel tester; capacity was measured every 80 cycles at 0.2C."},
+  {"paragraph_id": "EX-P04", "section": "Methods > Statistical analysis", "kind": "paragraph",
+   "text": "Final capacity retention was compared between groups. Analyses were run in a spreadsheet program."},
+  {"paragraph_id": "EX-P05", "section": "Results", "kind": "paragraph",
+   "text": "After 640 cycles, mean retention was 82% (SD 2) at 1C and 67% (SD 4) at 3C (p < 0.05). All cells completed the test."},
+  {"paragraph_id": "EX-P06", "section": "Results", "kind": "table_caption",
+   "text": "Table 1. Capacity retention after 640 cycles, capacity measured at 0.5C (five cells per group)."},
+  {"paragraph_id": "EX-P07", "section": "Results", "kind": "figure_caption",
+   "text": "Fig 1. Cell construction diagram reproduced from the supplier's datasheet."},
+  {"paragraph_id": "EX-P08", "section": "Discussion", "kind": "paragraph",
+   "text": "Our results confirm that fast charging degrades lithium-ion cells, consistent with earlier reports [1, 2]. Manufacturers should cap charging at 1C. Table 1 repeats the retention table of our earlier conference abstract."},
+  {"paragraph_id": "EX-P09", "section": "Declarations", "kind": "paragraph",
+   "text": "Cycling data will be deposited in an institutional archive (accession pending). The authors declare no competing interests."},
+  {"paragraph_id": "EX-P10", "section": "References", "kind": "reference",
+   "text": "1. Author A, Author B. Capacity fade of pouch cells under high-rate charging. J Example Energy. 2017;4:211-219."},
+  {"paragraph_id": "EX-P11", "section": "References", "kind": "reference",
+   "text": "2. Author C. Lithium plating at low temperature. Example Electrochem Lett. 2018;7:47-53."},
+  {"paragraph_id": "EX-P12", "section": "References", "kind": "reference",
+   "text": "3. Author D, Author E. Recycling routes for spent battery packs: a review. Example Waste Sci. 2016;9:301-329."}
+ ]
+}

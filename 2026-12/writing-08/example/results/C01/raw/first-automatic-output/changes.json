@@ -1,0 +1,248 @@
+{
+  "from_version": "0.1",
+  "to_version": "1.0",
+  "changes": [
+    {
+      "change_id": "CH-01",
+      "action": "revise",
+      "term_id": "T01",
+      "before": {
+        "definition": null,
+        "usage_boundary": null,
+        "aliases": null,
+        "evidence_ids": null,
+        "status": null,
+        "status_reason": null
+      },
+      "after": {
+        "definition": "The sum of the observations divided by their count.",
+        "usage_boundary": "Use for numerical observations with equal weights. An extreme value can shift the result sharply.",
+        "aliases": [],
+        "evidence_ids": [
+          "EV-T01-01",
+          "EV-T01-02"
+        ],
+        "status": "collected",
+        "status_reason": "The same version and operation statistics.mean pair both language editions. Their shared work counts once."
+      },
+      "reason": "The same version and operation statistics.mean pair both language editions. Their shared work counts once.",
+      "issues_found": [],
+      "request_ids": [],
+      "evidence_ids": [
+        "EV-T01-01",
+        "EV-T01-02"
+      ],
+      "actor": "skill"
+    },
+    {
+      "change_id": "CH-02",
+      "action": "revise",
+      "term_id": "T02",
+      "before": {
+        "definition": null,
+        "usage_boundary": null,
+        "aliases": null,
+        "evidence_ids": null,
+        "status": null,
+        "status_reason": null
+      },
+      "after": {
+        "definition": "The middle value of ordered observations, averaging the two central values for an even numerical sample.",
+        "usage_boundary": "For even-sized ordinal categories without an arithmetic midpoint, specify a lower or upper convention.",
+        "aliases": [],
+        "evidence_ids": [
+          "EV-T02-01",
+          "EV-T02-02"
+        ],
+        "status": "collected",
+        "status_reason": "The same version and operation statistics.median pair both language editions. Their shared work counts once."
+      },
+      "reason": "The same version and operation statistics.median pair both language editions. Their shared work counts once.",
+      "issues_found": [],
+      "request_ids": [],
+      "evidence_ids": [
+        "EV-T02-01",
+        "EV-T02-02"
+      ],
+      "actor": "skill"
+    },
+    {
+      "change_id": "CH-03",
+      "action": "revise",
+      "term_id": "T03",
+      "before": {
+        "definition": null,
+        "usage_boundary": null,
+        "aliases": null,
+        "evidence_ids": null,
+        "status": null,
+        "status_reason": null
+      },
+      "after": {
+        "definition": "A value at the largest observed frequency.",
+        "usage_boundary": "Ties can produce several modes. A continuous density peak is a separate application.",
+        "aliases": [],
+        "evidence_ids": [
+          "EV-T03-01",
+          "EV-T03-02",
+          "EV-T03-03"
+        ],
+        "status": "collected",
+        "status_reason": "The same version and operation statistics.mode pair both language editions. Their shared work counts once."
+      },
+      "reason": "The same version and operation statistics.mode pair both language editions. Their shared work counts once.",
+      "issues_found": [],
+      "request_ids": [],
+      "evidence_ids": [
+        "EV-T03-01",
+        "EV-T03-02",
+        "EV-T03-03"
+      ],
+      "actor": "skill"
+    },
+    {
+      "change_id": "CH-04",
+      "action": "revise",
+      "term_id": "T04",
+      "before": {
+        "zh": "总体方差",
+        "definition": null,
+        "usage_boundary": null,
+        "aliases": null,
+        "evidence_ids": null,
+        "status": null,
+        "status_reason": null
+      },
+      "after": {
+        "zh": "样本方差",
+        "definition": "Sum of squared departures from the sample mean divided by the sample size minus one.",
+        "usage_boundary": "Requires at least two observations. The divisor distinguishes this statistic from population variance.",
+        "aliases": [],
+        "evidence_ids": [
+          "EV-T04-01",
+          "EV-T04-02"
+        ],
+        "status": "collected",
+        "status_reason": "The same version and operation statistics.variance pair both language editions. Their shared work counts once. The legacy Chinese form 总体方差 used a different sampling frame."
+      },
+      "reason": "The same version and operation statistics.variance pair both language editions. Their shared work counts once. The legacy Chinese form 总体方差 used a different sampling frame.",
+      "issues_found": [],
+      "request_ids": [],
+      "evidence_ids": [
+        "EV-T04-01",
+        "EV-T04-02"
+      ],
+      "actor": "skill"
+    },
+    {
+      "change_id": "CH-05",
+      "action": "revise",
+      "term_id": "T05",
+      "before": {
+        "definition": null,
+        "usage_boundary": null,
+        "aliases": null,
+        "evidence_ids": null,
+        "status": null,
+        "status_reason": null
+      },
+      "after": {
+        "definition": "Mean of the squared departures from the population mean.",
+        "usage_boundary": "Use divisor N for the population described. Label the sampling frame explicitly.",
+        "aliases": [],
+        "evidence_ids": [
+          "EV-T05-01",
+          "EV-T05-02"
+        ],
+        "status": "collected",
+        "status_reason": "The same version and operation statistics.pvariance pair both language editions. Their shared work counts once."
+      },
+      "reason": "The same version and operation statistics.pvariance pair both language editions. Their shared work counts once.",
+      "issues_found": [],
+      "request_ids": [],
+      "evidence_ids": [
+        "EV-T05-01",
+        "EV-T05-02"
+      ],
+      "actor": "skill"
+    },
+    {
+      "change_id": "CH-06",
+      "action": "revise",
+      "term_id": "T06",
+      "before": {
+        "definition": null,
+        "usage_boundary": null,
+        "aliases": null,
+        "evidence_ids": null,
+        "status": null,
+        "status_reason": null
+      },
+      "after": {
+        "definition": "Square root of the corrected sample variance.",
+        "usage_boundary": "Report in the units measured. A sample standard error estimates uncertainty of a statistic and answers a different question.",
+        "aliases": [],
+        "evidence_ids": [
+          "EV-T06-01",
+          "EV-T06-02"
+        ],
+        "status": "collected",
+        "status_reason": "The same version and operation statistics.stdev pair both language editions. Their shared work counts once."
+      },
+      "reason": "The same version and operation statistics.stdev pair both language editions. Their shared work counts once.",
+      "issues_found": [],
+      "request_ids": [],
+      "evidence_ids": [
+        "EV-T06-01",
+        "EV-T06-02"
+      ],
+      "actor": "skill"
+    },
+    {
+      "change_id": "CH-07",
+      "action": "move_to_pending",
+      "term_id": "T10",
+      "before": {
+        "definition": null,
+        "usage_boundary": null,
+        "aliases": null,
+        "evidence_ids": null,
+        "status": null,
+        "status_reason": null
+      },
+      "after": {
+        "definition": "",
+        "usage_boundary": "",
+        "aliases": [],
+        "evidence_ids": [],
+        "status": "pending",
+        "status_reason": "Missing a passage for the proposed concept in the frozen corpus. Obtain a definition and a bilingual usage locator."
+      },
+      "reason": "Missing a passage for the proposed concept in the frozen corpus. Obtain a definition and a bilingual usage locator.",
+      "issues_found": [],
+      "request_ids": [],
+      "evidence_ids": [],
+      "actor": "skill"
+    },
+    {
+      "change_id": "CH-08",
+      "action": "merge",
+      "term_id": "T09",
+      "merged_into": "T02",
+      "before": {
+        "term_id": "T09",
+        "zh": "中位数",
+        "en": "Median"
+      },
+      "after": {
+        "redirect_to": "T02"
+      },
+      "reason": "Same bilingual labels after case-folding and same concept at statistics.median.",
+      "issues_found": [],
+      "request_ids": [],
+      "actor": "skill"
+    }
+  ],
+  "retired_old_evidence": [],
+  "request_answers": []
+}

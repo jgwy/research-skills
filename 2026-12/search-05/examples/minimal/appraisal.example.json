@@ -1,0 +1,6 @@
+{"doc": "D01", "design": "paired field experiment (lab/field checklist)", "checklist": "experimental_lab", "design_evidence": [{"sid": "D01-p1-s1", "quote": "a paired field experiment"}],
+ "items": [{"id": "B2", "judgement": "low", "bias_status": "no_signal", "evidence": [{"sid": "D01-p1-s4", "quote": "assigned to one site of each pair by coin toss"}, {"sid": "D01-p1-s5", "quote": "the code list was opened after counting"}], "rationale": "coin toss within pairs; bags were coded"},
+  {"id": "B5", "judgement": "some_concerns", "bias_status": "possible", "evidence": [{"sid": "D01-p1-s6", "quote": "Rainy nights were left out after the counts had been read"}], "rationale": "the exclusion was decided with the counts known"},
+  {"id": "R5", "judgement": "not_reported", "bias_status": "insufficient_evidence", "evidence": [], "searched": "availab|deposit|archive|accession", "rationale": "no data-sharing statement"}],
+ "overall": "some_concerns", "key_concerns": ["exclusion decided after reading the counts"], "review_flags": ["EXAMPLE ONLY"],
+ "opinion_checks": [{"source": "input/ratings.json::ratings[0]", "reviewer": "X1", "claim": "the counts cover the whole year", "item": "D1", "verdict": "contradicted", "evidence": [{"sid": "D01-p1-s8", "quote": "Only one season was sampled"}], "reason": "the text names one season only; the comment is not supported"}]}

@@ -1,0 +1,193 @@
+{
+ "case_id": "X01",
+ "result": {
+  "decisions": [
+   {
+    "id": "X01-1",
+    "observed_feature": "common-knowledge opener with a superlative about the whole field",
+    "decision": "应修改",
+    "function": "empty background lead-in; the following sentence carries the actual interface problem",
+    "evidence": [
+     {
+      "paragraph": 31,
+      "quote": "众所周知，固态电池是未来储能领域最具革命性的技术方向之一。"
+     },
+     {
+      "paragraph": 31,
+      "quote": "使对称电池过电位持续上升"
+     }
+    ],
+    "direction": "remove the opener; start from the Li6PS5Cl/Li interface reaction",
+    "protect": "the named interphase products and the rising overpotential",
+    "trigger_vs_rule": "script trigger: background lead-in -> the form matches; it is pure packaging here",
+    "locator": "P31",
+    "marked_text": "众所周知，固态电池是未来储能领域最具革命性的技术方向之一。",
+    "script_trigger": "宏大背景铺垫"
+   },
+   {
+    "id": "X01-2",
+    "observed_feature": "sequence words joining two procedure steps",
+    "decision": "应保留",
+    "function": "method order: formation cycling precedes long cycling, and both coatings share it",
+    "evidence": [
+     {
+      "paragraph": 33,
+      "quote": "先在 25 °C 下以 0.1 mA cm-2 预循环 5 圈形成稳定界面"
+     },
+     {
+      "paragraph": 33,
+      "quote": "两组涂层采用相同程序"
+     }
+    ],
+    "direction": "keep as written",
+    "protect": "step order, temperature, both current densities, 5 formation cycles",
+    "trigger_vs_rule": "script trigger: sequence words -> surface hit only; the words encode a real two-step procedure",
+    "locator": "P33",
+    "marked_text": "先在 25 °C 下以 0.1 mA cm-2 预循环 5 圈形成稳定界面，再升至 0.5 mA cm-2 进行长循环",
+    "script_trigger": "顺序词"
+   },
+   {
+    "id": "X01-3",
+    "observed_feature": "negation sentence",
+    "decision": "应保留",
+    "function": "evidence boundary: the result is not extended beyond the tested current density",
+    "evidence": [
+     {
+      "paragraph": 35,
+      "quote": "这不能说明 LiF 在更高电流密度下同样有效："
+     },
+     {
+      "paragraph": 35,
+      "quote": "本研究未测试 1 mA cm-2 以上的条件。"
+     }
+    ],
+    "direction": "keep; it scopes the 400 h result",
+    "protect": "the untested condition above 1 mA cm-2",
+    "trigger_vs_rule": "script trigger: negation -> surface hit only; the negation limits the evidence",
+    "locator": "P35",
+    "marked_text": "这不能说明 LiF 在更高电流密度下同样有效：",
+    "script_trigger": "否定结构"
+   },
+   {
+    "id": "X01-4",
+    "observed_feature": "absolute completion claim",
+    "decision": "应修改",
+    "function": "overclaim: contradicts the same sentence's restriction to tested conditions and the 38 to 52 mV rise",
+    "evidence": [
+     {
+      "paragraph": 37,
+      "quote": "彻底解决了硫化物电解质与锂金属的界面问题，"
+     },
+     {
+      "paragraph": 35,
+      "quote": "过电位由 38 mV 升至 52 mV"
+     }
+    ],
+    "direction": "remove the absolute claim; keep the conditional lifetime result",
+    "protect": "在本文测试条件下 and the comparison with the Al2O3 group",
+    "trigger_vs_rule": "script trigger: emphasis -> matches; the intensity exceeds the reported data",
+    "locator": "P37",
+    "marked_text": "彻底解决了硫化物电解质与锂金属的界面问题，",
+    "script_trigger": "强调语"
+   }
+  ],
+  "summary": {
+   "candidates": 4,
+   "应修改": 2,
+   "应保留": 2
+  },
+  "scope_note": "Only the listed candidates are judged; no rewritten text is produced."
+ },
+ "evidence": [
+  {
+   "id": "X01-1",
+   "locator": "P31",
+   "quotes": [
+    {
+     "paragraph": 31,
+     "quote": "众所周知，固态电池是未来储能领域最具革命性的技术方向之一。"
+    },
+    {
+     "paragraph": 31,
+     "quote": "使对称电池过电位持续上升"
+    }
+   ]
+  },
+  {
+   "id": "X01-2",
+   "locator": "P33",
+   "quotes": [
+    {
+     "paragraph": 33,
+     "quote": "先在 25 °C 下以 0.1 mA cm-2 预循环 5 圈形成稳定界面"
+    },
+    {
+     "paragraph": 33,
+     "quote": "两组涂层采用相同程序"
+    }
+   ]
+  },
+  {
+   "id": "X01-3",
+   "locator": "P35",
+   "quotes": [
+    {
+     "paragraph": 35,
+     "quote": "这不能说明 LiF 在更高电流密度下同样有效："
+    },
+    {
+     "paragraph": 35,
+     "quote": "本研究未测试 1 mA cm-2 以上的条件。"
+    }
+   ]
+  },
+  {
+   "id": "X01-4",
+   "locator": "P37",
+   "quotes": [
+    {
+     "paragraph": 37,
+     "quote": "彻底解决了硫化物电解质与锂金属的界面问题，"
+    },
+    {
+     "paragraph": 35,
+     "quote": "过电位由 38 mV 升至 52 mV"
+    }
+   ]
+  }
+ ],
+ "status": "success",
+ "uncertainties": [
+  "none beyond those recorded per candidate"
+ ],
+ "run_record": {
+  "skill": "context-flag-judgement",
+  "skill_version": "4.0",
+  "tools": [
+   "extract_candidates.py 4.0",
+   "finalize.py 4.0"
+  ],
+  "input": {
+   "case_file": "case/case.json",
+   "docx": "case/materials/X01_固定案例.docx",
+   "sha256": "a5cbb2e2a42037c93cdfb9390c1436d3e473397c10b0116377ca19afd388082c",
+   "declared_sha256": "a5cbb2e2a42037c93cdfb9390c1436d3e473397c10b0116377ca19afd388082c",
+   "sha256_match": true
+  },
+  "case_id": "X01",
+  "model": "none: hand-written example decisions, not a model run",
+  "sampling": "harness defaults; no seed exposed",
+  "python": "3.12.2",
+  "steps": [
+   "extract_candidates.py -> manuscript.md, candidates.json, placeholder result.json",
+   "agent read manuscript.md in full and judged each candidate in context",
+   "finalize.py validated ids, labels, fields and verbatim quotes, wrote result.json/result.md"
+  ],
+  "checks": {
+   "candidates": 4,
+   "answered": 4,
+   "problems": []
+  },
+  "finished_at": "2026-12-04T13:27:58Z"
+ }
+}

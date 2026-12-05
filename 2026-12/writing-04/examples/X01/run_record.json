@@ -1,0 +1,30 @@
+{
+ "skill": "context-flag-judgement",
+ "skill_version": "4.0",
+ "tools": [
+  "extract_candidates.py 4.0",
+  "finalize.py 4.0"
+ ],
+ "input": {
+  "case_file": "case/case.json",
+  "docx": "case/materials/X01_固定案例.docx",
+  "sha256": "a5cbb2e2a42037c93cdfb9390c1436d3e473397c10b0116377ca19afd388082c",
+  "declared_sha256": "a5cbb2e2a42037c93cdfb9390c1436d3e473397c10b0116377ca19afd388082c",
+  "sha256_match": true
+ },
+ "case_id": "X01",
+ "model": "none: hand-written example decisions, not a model run",
+ "sampling": "harness defaults; no seed exposed",
+ "python": "3.12.2",
+ "steps": [
+  "extract_candidates.py -> manuscript.md, candidates.json, placeholder result.json",
+  "agent read manuscript.md in full and judged each candidate in context",
+  "finalize.py validated ids, labels, fields and verbatim quotes, wrote result.json/result.md"
+ ],
+ "checks": {
+  "candidates": 4,
+  "answered": 4,
+  "problems": []
+ },
+ "finished_at": "2026-12-04T13:27:58Z"
+}

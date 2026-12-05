@@ -1,0 +1,9 @@
+{
+ "_label": "SYNTHETIC BENCHMARK project files (invented); unpack with bench/unpack.py",
+ "files": {
+  "project/main.tex": "\\documentclass[11pt]{article}\n\\usepackage{amsmath}\n\\usepackage{booktabs}\n\\usepackage{graphicx}\n\\usepackage[numbers]{natbib}\n\\title{Seasonal mass balance of a small cirque glacier (SYNTHETIC BENCHMARK)}\n\\author{Benchmark authors}\n\\begin{document}\n\\maketitle\n\\input{sections/method}\n\\input{sections/result}\n\\bibliographystyle{unsrtnat}\n\\bibliography{refs}\n\\end{document}\n",
+  "project/refs.bib": "@book{ostrem1991,\n  author = {{\\O}strem, Gunnar and Brugman, Melinda},\n  title = {Glacier Mass-Balance Measurements: A Manual for Field and Office Work},\n  publisher = {Environment Canada}\n  year = {1991}\n}\n",
+  "project/sections/method.tex": "\\section{Method}\n\\label{sec:method}\nStake readings were combined with snow-pit densities following the glaciological method~\\cite{ostrem1991}.\nThe specific balance of stake $i$ is\n\\begin{equation}\n  b_i = h_i \\, \\rho_i / \\rho_w\n  \\label{eq:balance}\n\\end{equation}\nwhere $h_i$ is the height change and $\\rho_w = 1000$ kg m$^{-3}$ (Eq.~\\eqref{eq:balance}).\nStake stake_A3 was redrilled in July; its record is used from that date on.\n",
+  "project/sections/result.tex": "\\section{Results}\n\\label{sec:result}\nThe annual balance was −0.62 m w.e.\\ (Table~\\ref{tab:bal}), close to the long-term mean reported by\n\\citet{hagen2003}.\nFigure~\\ref{fig:map} shows the stake network.\n\\begin{figure}[htbp]\n  \\centering\n  \\includegraphics[width=0.7]{figures/stake_map}\n  \\caption{Stake network.}\n  \\label{fig:map}\n\\end{figure}\n\\begin{table}[htbp]\n  \\centering\n  \\caption{Seasonal balances (m w.e.).}\n  \\label{tab:bal}\n  \\begin{tabular}{lccc}\n    \\toprule\n    Year & Winter & Summer & Annual \\\\\n    \\midrule\n    2023 & 1.17 & $-1.74$ & $-0.62$ \\\\\n    \\bottomrule\n  \\end{tabular}\n\\end{figure}\n"
+ }
+}

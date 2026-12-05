@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "id": "A",
+      "access": "allowed",
+      "rk_source": "S01",
+      "work": "work-a",
+      "date": "2024-02-01"
+    }
+  ],
+  "cutoff": "2025-03-01",
+  "claims": [
+    {
+      "id": "C1",
+      "question": "Which benchmark was measured?",
+      "claim": "The work measured a held-out set.",
+      "citations": [
+        {
+          "id": "A",
+          "locator": "L2",
+          "quote": "held-out",
+          "role": "supports"
+        }
+      ]
+    }
+  ]
+}

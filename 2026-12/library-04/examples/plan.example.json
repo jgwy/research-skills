@@ -1,0 +1,134 @@
+{
+ "summary": "EXAMPLE ONLY. 2 works from 4 files; one duplicate copy; analysis notes v2 supersede v1.",
+ "rules": {
+  "layout": "{project}/{year}/{doc_type}",
+  "naming": "{first_author}_{year}_{short_title}{version_suffix}{ext}",
+  "rules_source": "case: by project and year"
+ },
+ "documents": [
+  {
+   "doc_id": "D01",
+   "files": [
+    {
+     "file": "F01",
+     "version_label": "v1",
+     "role": "superseded",
+     "superseded_by": "F02",
+     "basis": "v2 adds an outlier rule (diff); its header names it as the revision in force"
+    },
+    {
+     "file": "F02",
+     "version_label": "v2",
+     "role": "canonical",
+     "basis": "latest version"
+    }
+   ],
+   "title": "Example analysis notes",
+   "authors": "Doe, J.",
+   "year": "2024",
+   "doi": "",
+   "venue": "",
+   "doc_type": "notes",
+   "project": "PRJ-X",
+   "field_sources": {
+    "title": "F02 p1 heading",
+    "authors": "F02 'Author' line",
+    "year": "F02 'Date' line",
+    "project": "F02 'Project' line"
+   },
+   "missing_fields": [
+    "doi",
+    "venue"
+   ],
+   "category": "",
+   "tags": [],
+   "notes": ""
+  }
+ ],
+ "answers": [
+  {
+   "id": "Q1",
+   "question": "Which version of the analysis notes defines the outlier rule, and what is it?",
+   "status": "answered",
+   "answer": "Version 2 (note N1, mark A01): runs with baseline drift above 2 % are excluded; v1 has no rule. N2 records the open doubt about the threshold.",
+   "confidence": "high",
+   "claims": [
+    {
+     "text": "v2: drift > 2 % excluded",
+     "evidence": [
+      {
+       "chunk": "F02-p1-c3",
+       "quote": "Exclude any run whose baseline drift exceeds 2 %."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "exceptions": [],
+ "annotation_edits": [
+  {
+   "annotation": "A01",
+   "meaning": "green mark (example convention: green = method change): the v2 outlier rule",
+   "tags": [
+    "outlier rule",
+    "quality control",
+    "analysis notes"
+   ]
+  },
+  {
+   "annotation": "A02",
+   "meaning": "sticky note asking whether the 2 % limit was validated; open doubt",
+   "tags": [
+    "to verify",
+    "outlier rule"
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "note_id": "N1",
+   "kind": "method",
+   "text": "From v2 on, runs with baseline drift above 2 % are excluded.",
+   "from_annotations": [
+    "A01"
+   ],
+   "evidence": [
+    {
+     "chunk": "F02-p1-c3",
+     "quote": "Exclude any run whose baseline drift exceeds 2 %."
+    }
+   ],
+   "tags": [
+    "outlier rule",
+    "drift",
+    "quality control"
+   ]
+  },
+  {
+   "note_id": "N2",
+   "kind": "to_verify",
+   "text": "The 2 % drift limit has no stated validation in the notes.",
+   "from_annotations": [
+    "A02"
+   ],
+   "evidence": [
+    {
+     "chunk": "F02-p1-c3",
+     "quote": "Exclude any run whose baseline drift exceeds 2 %."
+    }
+   ],
+   "tags": [
+    "to verify",
+    "drift"
+   ],
+   "links": [
+    {
+     "to": "N1",
+     "relation": "questions",
+     "basis": "N2 doubts the threshold that N1 records (same sentence F02-p1-c3)"
+    }
+   ]
+  }
+ ]
+}

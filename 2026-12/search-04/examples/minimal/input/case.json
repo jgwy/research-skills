@@ -1,0 +1,3 @@
+{"case_id": "EXAMPLE-01",
+ "task_instruction": "EXAMPLE ONLY (invented records). How much of the list cited by 10.0000/example.review does search S1 find? Explain every item it does not find. S2 is a designed query.",
+ "output_contract": {"case_id": "keep", "answer": "numbers for S1", "item_notes": "one line per cited item", "status": "open points"}}

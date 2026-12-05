@@ -1,0 +1,192 @@
+{
+  "rows": [
+    {
+      "term_id": "T01",
+      "action": "revise",
+      "zh": "算术平均数",
+      "en": "arithmetic mean",
+      "definition": "The sum of the observations divided by their count.",
+      "usage_boundary": "Use for numerical observations with equal weights. An extreme value can shift the result sharply.",
+      "aliases": [],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.mean pair both language editions. Their shared work counts once.",
+      "request_ids": [],
+      "supports": [
+        {
+          "source_id": "PY-en",
+          "excerpt_id": "mean",
+          "support_type": "term_usage",
+          "concept_note": "Same operation statistics.mean in the en edition."
+        },
+        {
+          "source_id": "PY-zh",
+          "excerpt_id": "mean",
+          "support_type": "term_usage",
+          "concept_note": "Same operation statistics.mean in the zh edition."
+        }
+      ]
+    },
+    {
+      "term_id": "T02",
+      "action": "revise",
+      "zh": "中位数",
+      "en": "median",
+      "definition": "The middle value of ordered observations, averaging the two central values for an even numerical sample.",
+      "usage_boundary": "For even-sized ordinal categories without an arithmetic midpoint, specify a lower or upper convention.",
+      "aliases": [],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.median pair both language editions. Their shared work counts once.",
+      "request_ids": [],
+      "supports": [
+        {
+          "source_id": "PY-en",
+          "excerpt_id": "median",
+          "support_type": "term_usage",
+          "concept_note": "Same operation statistics.median in the en edition."
+        },
+        {
+          "source_id": "PY-zh",
+          "excerpt_id": "median",
+          "support_type": "term_usage",
+          "concept_note": "Same operation statistics.median in the zh edition."
+        }
+      ]
+    },
+    {
+      "term_id": "T03",
+      "action": "revise",
+      "zh": "众数",
+      "en": "mode",
+      "definition": "A value at the largest observed frequency.",
+      "usage_boundary": "Ties can produce several modes. A continuous density peak is a separate application.",
+      "aliases": [],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.mode pair both language editions. Their shared work counts once.",
+      "request_ids": [],
+      "supports": [
+        {
+          "source_id": "PY-en",
+          "excerpt_id": "mode",
+          "support_type": "term_usage",
+          "concept_note": "Same operation statistics.mode in the en edition."
+        },
+        {
+          "source_id": "PY-zh",
+          "excerpt_id": "mode",
+          "support_type": "term_usage",
+          "concept_note": "Same operation statistics.mode in the zh edition."
+        },
+        {
+          "source_id": "NIST",
+          "excerpt_id": "mode-definition",
+          "support_type": "definition",
+          "concept_note": "Several values can share the highest count. A continuous distribution can instead be discussed through a density."
+        }
+      ]
+    },
+    {
+      "term_id": "T04",
+      "action": "revise",
+      "zh": "样本方差",
+      "en": "sample variance",
+      "definition": "Sum of squared departures from the sample mean divided by the sample size minus one.",
+      "usage_boundary": "Requires at least two observations. The divisor distinguishes this statistic from population variance.",
+      "aliases": [],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.variance pair both language editions. Their shared work counts once. The legacy Chinese form 总体方差 used a different sampling frame.",
+      "request_ids": [],
+      "supports": [
+        {
+          "source_id": "PY-en",
+          "excerpt_id": "variance",
+          "support_type": "term_usage",
+          "concept_note": "Same operation statistics.variance in the en edition."
+        },
+        {
+          "source_id": "PY-zh",
+          "excerpt_id": "variance",
+          "support_type": "term_usage",
+          "concept_note": "Same operation statistics.variance in the zh edition."
+        }
+      ]
+    },
+    {
+      "term_id": "T05",
+      "action": "revise",
+      "zh": "总体方差",
+      "en": "population variance",
+      "definition": "Mean of the squared departures from the population mean.",
+      "usage_boundary": "Use divisor N for the population described. Label the sampling frame explicitly.",
+      "aliases": [],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.pvariance pair both language editions. Their shared work counts once.",
+      "request_ids": [],
+      "supports": [
+        {
+          "source_id": "PY-en",
+          "excerpt_id": "pvariance",
+          "support_type": "term_usage",
+          "concept_note": "Same operation statistics.pvariance in the en edition."
+        },
+        {
+          "source_id": "PY-zh",
+          "excerpt_id": "pvariance",
+          "support_type": "term_usage",
+          "concept_note": "Same operation statistics.pvariance in the zh edition."
+        }
+      ]
+    },
+    {
+      "term_id": "T06",
+      "action": "revise",
+      "zh": "样本标准差",
+      "en": "sample standard deviation",
+      "definition": "Square root of the corrected sample variance.",
+      "usage_boundary": "Report in the units measured. A sample standard error estimates uncertainty of a statistic and answers a different question.",
+      "aliases": [],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.stdev pair both language editions. Their shared work counts once.",
+      "request_ids": [],
+      "supports": [
+        {
+          "source_id": "PY-en",
+          "excerpt_id": "stdev",
+          "support_type": "term_usage",
+          "concept_note": "Same operation statistics.stdev in the en edition."
+        },
+        {
+          "source_id": "PY-zh",
+          "excerpt_id": "stdev",
+          "support_type": "term_usage",
+          "concept_note": "Same operation statistics.stdev in the zh edition."
+        }
+      ]
+    },
+    {
+      "term_id": "T10",
+      "action": "revise",
+      "zh": "中位数绝对偏差",
+      "en": "median absolute deviation",
+      "definition": "",
+      "usage_boundary": "",
+      "aliases": [],
+      "status": "pending",
+      "status_reason": "Missing a passage for the proposed concept in the frozen corpus. Obtain a definition and a bilingual usage locator.",
+      "request_ids": [],
+      "supports": []
+    },
+    {
+      "term_id": "T09",
+      "action": "merge",
+      "merge_into": "T02",
+      "status_reason": "Same bilingual labels after case-folding and same concept at statistics.median."
+    }
+  ],
+  "library_version": "1.0",
+  "summary_notes": "Processed 6 scope keys. Recorded 1 legacy redirects. Every accepted pair has an English and Chinese passage locator.",
+  "limitations": [
+    "Coverage is restricted to supplied excerpts for Descriptive statistics for scientific reports. Language editions of one work supply parallel usage.",
+    "Re-compiled offline with scripts/build.py from the archived decision worksheet of the previous release (no model call in this compilation)."
+  ],
+  "request_answers": []
+}

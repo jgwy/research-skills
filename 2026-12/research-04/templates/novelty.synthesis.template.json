@@ -1,0 +1,129 @@
+{
+ "question": "<the case research question, verbatim>",
+ "problem": {
+  "statement": "<testable question>",
+  "object": "",
+  "key_variables": "",
+  "baseline": "",
+  "expected_result": "",
+  "falsification": "<observation that would refute it>"
+ },
+ "comparison": [
+  {
+   "source": "S1",
+   "task": "",
+   "method": "",
+   "data": "",
+   "metric": "",
+   "result": "",
+   "comparable": "yes | partial | no",
+   "reason": "<why (not) directly comparable>",
+   "evidence": [
+    "E1"
+   ]
+  }
+ ],
+ "innovations": [
+  {
+   "id": "I1",
+   "claim": "<proposed novelty>",
+   "type": "method | data | scenario_transfer | conclusion_revision",
+   "closest": [
+    "S1"
+   ],
+   "verdict": "covered | partially_covered | not_covered_in_corpus | cannot_determine",
+   "evidence": [
+    "E1"
+   ],
+   "reasoning": "<features the closest work has / lacks; boundary vs the closest work>",
+   "reframed_claim": "<narrower statement that stays defensible>"
+  }
+ ],
+ "feasibility": [
+  {
+   "premise": "<data/compute/equipment/time/personnel condition>",
+   "category": "data | compute | equipment | time | personnel | other",
+   "status": "sourced | case_constraint | assumption | unknown",
+   "evidence": [
+    "E2"
+   ],
+   "basis": "<case.json key if case_constraint>",
+   "risk": "",
+   "mitigation": ""
+  }
+ ],
+ "verdict": {
+  "decision": "go | go_with_conditions | revise | no_go",
+  "conditions": [
+   "<condition>"
+  ],
+  "confidence": "<low/medium/high and why>"
+ },
+ "status": "complete | partial | cannot_determine",
+ "status_reason": "<what was answered, what could not be and why>",
+ "summary": "<3-6 sentences: direct answer, strength, main conflict, main boundary>",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "<one conclusion sentence>",
+   "evidence": [
+    "E1",
+    "E3"
+   ],
+   "label": "fact | inference | uncertain",
+   "strength": "established | suggestive | contested | insufficient",
+   "scope": "<population/material/condition the claim is limited to>"
+  }
+ ],
+ "conflicts": [
+  {
+   "id": "K1",
+   "topic": "<what is disputed>",
+   "sides": [
+    {
+     "position": "<side A>",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "position": "<side B>",
+     "evidence": [
+      "E2"
+     ]
+    }
+   ],
+   "explanation": "<differing design/condition/metric with both values, or 'unexplained'>",
+   "status": "explained | unresolved"
+  }
+ ],
+ "gaps": [
+  {
+   "id": "G1",
+   "text": "<specific missing evidence>",
+   "kind": "evidence_gap | unresolved_conflict | method_limit | scope",
+   "basis": "<which sub-question/field has no row; which sources were checked>",
+   "searched": "<regex re-run by the kit over every source>",
+   "hits_explained": "<why the hits, if any, do not close the gap>"
+  }
+ ],
+ "uncertainty": [
+  {
+   "type": "bias | conflict | gap | cannot_determine | missing_material | parse_failure",
+   "item": "<what>",
+   "detail": "<why and what it affects>"
+  }
+ ],
+ "exceptions": [
+  {
+   "kind": "no_fulltext | duplicate | parse_failure | off_topic | empty_search",
+   "item": "R2",
+   "detail": "<what happened>",
+   "action": "<what was done>"
+  }
+ ],
+ "human_review": [
+  "<what a person should check first>"
+ ],
+ "contract": {}
+}

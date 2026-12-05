@@ -1,0 +1,5 @@
+# SYNTHETIC DEMO INPUT (format illustration only): term lines the model locks; "#" lines are ignored.
+biochar	生物炭	term bank
+water holding capacity	持水能力	soil science usage
+total pore volume	总孔隙体积
+porosity	孔隙率	term bank

@@ -1,0 +1,18 @@
+{
+  "library_version": "1.0",
+  "terms": [
+    {
+      "term_id": "T10",
+      "zh": "中位数绝对偏差",
+      "en": "median absolute deviation",
+      "subfield": "Descriptive statistics for scientific reports",
+      "definition": "",
+      "usage_boundary": "",
+      "aliases": [],
+      "evidence_ids": [],
+      "status": "pending",
+      "status_reason": "Missing a passage for the proposed concept in the frozen corpus. Obtain a definition and a bilingual usage locator.",
+      "review_status": "not_reviewed"
+    }
+  ]
+}

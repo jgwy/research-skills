@@ -1,0 +1,121 @@
+{
+  "library_version": "1.1",
+  "case_id": "C03",
+  "subfield": "Descriptive statistics for scientific reports",
+  "status_note": "collected = accepted by the compiler of this table; review_status is separate.",
+  "terms": [
+    {
+      "term_id": "T01",
+      "zh": "算术平均数",
+      "en": "arithmetic mean",
+      "subfield": "Descriptive statistics for scientific reports",
+      "definition": "The sum of the observations divided by their count.",
+      "usage_boundary": "Use for numerical observations with equal weights. An extreme value can shift the result sharply.",
+      "aliases": [],
+      "evidence_ids": [
+        "EV-T01-01",
+        "EV-T01-02"
+      ],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.mean pair both language editions. Their shared work counts once.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "term_id": "T02",
+      "zh": "中位数",
+      "en": "median",
+      "subfield": "Descriptive statistics for scientific reports",
+      "definition": "The middle value of ordered observations, averaging the two central values for an even numerical sample.",
+      "usage_boundary": "For even-sized ordinal categories without an arithmetic midpoint, specify a lower or upper convention.",
+      "aliases": [],
+      "evidence_ids": [
+        "EV-T02-01",
+        "EV-T02-02"
+      ],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.median pair both language editions. Their shared work counts once.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "term_id": "T03",
+      "zh": "众数",
+      "en": "mode",
+      "subfield": "Descriptive statistics for scientific reports",
+      "definition": "A value at the largest observed frequency.",
+      "usage_boundary": "Ties can produce several modes. A continuous density peak is a separate application.",
+      "aliases": [],
+      "evidence_ids": [
+        "EV-T03-01",
+        "EV-T03-02",
+        "EV-T03-03"
+      ],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.mode pair both language editions. Their shared work counts once.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "term_id": "T04",
+      "zh": "样本方差",
+      "en": "sample variance",
+      "subfield": "Descriptive statistics for scientific reports",
+      "definition": "Sum of squared departures from the sample mean divided by the sample size minus one.",
+      "usage_boundary": "Requires at least two observations. The divisor distinguishes this statistic from population variance.",
+      "aliases": [],
+      "evidence_ids": [
+        "EV-T04-01",
+        "EV-T04-02"
+      ],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.variance pair both language editions. Their shared work counts once. The legacy Chinese form 总体方差 used a different sampling frame.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "term_id": "T05",
+      "zh": "总体方差",
+      "en": "population variance",
+      "subfield": "Descriptive statistics for scientific reports",
+      "definition": "Mean of the squared departures from the population mean.",
+      "usage_boundary": "Use divisor N for the population described. Label the sampling frame explicitly.",
+      "aliases": [],
+      "evidence_ids": [
+        "EV-T05-01",
+        "EV-T05-02"
+      ],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.pvariance pair both language editions. Their shared work counts once.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "term_id": "T06",
+      "zh": "样本标准差",
+      "en": "sample standard deviation",
+      "subfield": "Descriptive statistics for scientific reports",
+      "definition": "Square root of the corrected sample variance.",
+      "usage_boundary": "Report in the units measured. A sample standard error estimates uncertainty of a statistic and answers a different question.",
+      "aliases": [],
+      "evidence_ids": [
+        "EV-T06-01",
+        "EV-T06-02"
+      ],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.stdev pair both language editions. Their shared work counts once.",
+      "review_status": "not_reviewed"
+    },
+    {
+      "term_id": "T07",
+      "zh": "总体标准差",
+      "en": "population standard deviation",
+      "subfield": "Descriptive statistics for scientific reports",
+      "definition": "Square root of the population variance.",
+      "usage_boundary": "Use for a described population. The squared deviations use the population divisor.",
+      "aliases": [],
+      "evidence_ids": [
+        "EV-T07-01",
+        "EV-T07-02"
+      ],
+      "status": "collected",
+      "status_reason": "The same version and operation statistics.pstdev pair both language editions. Their shared work counts once.",
+      "review_status": "not_reviewed"
+    }
+  ]
+}

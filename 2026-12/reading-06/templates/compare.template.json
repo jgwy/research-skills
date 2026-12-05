@@ -1,0 +1,121 @@
+{
+  "_comment": "Write /app/work/compare.json AFTER the runs and after `rv_finalize.py --table`. The auto rows T1.. (paper value vs each run, from plan tolerances with reference + key) are NOT repeated here: cite them by id. Add here only what the auto rows do not cover: run_vs_run, derived formulas, metrics without a plan reference. Numbers from runs are never typed: reference them as {run, key}; a derived quantity is {formula, inputs}.",
+  "comparisons": [
+    {
+      "id": "C1",
+      "metric": "final residual, solver A",
+      "tolerance": "final residual",
+      "type": "paper_vs_run",
+      "reference": {
+        "value": 8.7e-09,
+        "source": "paper.pdf#p6.1",
+        "quote": "the final residual is 8.7 × 10^-9"
+      },
+      "candidate": {
+        "run": "A",
+        "key": "final residual"
+      }
+    },
+    {
+      "id": "C2",
+      "metric": "final residual, solver B as shipped",
+      "tolerance": "final residual",
+      "type": "paper_vs_run",
+      "reference": {
+        "value": 8.7e-09,
+        "source": "paper.pdf#p6.1",
+        "quote": "the final residual is 8.7 × 10^-9"
+      },
+      "candidate": {
+        "run": "B",
+        "key": "final residual"
+      }
+    },
+    {
+      "id": "C3",
+      "metric": "final residual, solver B with the paper's omega",
+      "tolerance": "final residual",
+      "type": "ablation",
+      "reference": {
+        "value": 8.7e-09,
+        "source": "paper.pdf#p6.1",
+        "quote": "the final residual is 8.7 × 10^-9"
+      },
+      "candidate": {
+        "run": "B_w1.5",
+        "key": "final residual"
+      }
+    },
+    {
+      "id": "C4",
+      "metric": "A vs B agreement",
+      "tolerance": "final residual",
+      "type": "run_vs_run",
+      "reference": {
+        "run": "A",
+        "key": "final residual"
+      },
+      "candidate": {
+        "run": "B",
+        "key": "final residual"
+      }
+    },
+    {
+      "id": "C5",
+      "metric": "residual ratio B/A (derived from two runs)",
+      "tolerance": "final residual",
+      "type": "run_vs_run",
+      "reference": {
+        "value": 1.0,
+        "source": "case.json#L5",
+        "quote": "(the value the ratio should reach, with its quote)"
+      },
+      "candidate": {
+        "formula": "b / a",
+        "inputs": {
+          "a": {
+            "run": "A",
+            "key": "final residual"
+          },
+          "b": {
+            "run": "B",
+            "key": "final residual"
+          }
+        }
+      }
+    }
+  ],
+  "attributions": [
+    {
+      "id": "D1",
+      "comparisons": [
+        "C2"
+      ],
+      "category": "parameter",
+      "cause": "B ships omega = 1.0 as default while the paper states omega = 1.5",
+      "evidence": [
+        {
+          "source": "solver_b.py#L4",
+          "quote": "OMEGA = 1.0"
+        },
+        {
+          "source": "paper.pdf#p3.2",
+          "quote": "with a relaxation factor of omega = 1.5"
+        }
+      ],
+      "test_comparison": "C3",
+      "confidence": "confirmed"
+    }
+  ],
+  "conclusion": {
+    "grade": "partially_reproduced",
+    "summary": "A reproduces the reported residual within the pre-registered 10%; B misses it because of its relaxation-factor default (confirmed by ablation C3).",
+    "paper_level": "Original repository and data are not in the package; this verifies the method on the organiser's synthetic test only, not the authors' full experiment."
+  },
+  "unresolved": [
+    "Licence of the candidate code not stated"
+  ],
+  "contract": {
+    "<output_contract key>": "Answer for that key in the instruction's language, citing anchors (file#p<page>.<para>, file#L<line>) and comparison/attribution ids."
+  }
+}

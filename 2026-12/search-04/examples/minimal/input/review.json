@@ -1,0 +1,5 @@
+{"status": "ok", "message-type": "work", "message": {"DOI": "10.0000/example.review", "title": ["Dust soiling of photovoltaic panels: a review"], "issued": {"date-parts": [[2023]]},
+ "reference": [
+  {"key": "r1", "unstructured": "Doe J. Anti-soiling coatings for PV glass. Example Journal. 2021."},
+  {"key": "r2", "DOI": "10.0000/example.b", "article-title": "Dust deposition on solar glass and cleaning intervals", "year": "2015"},
+  {"key": "r3", "DOI": "10.0000/example.a", "article-title": "Soiling losses of photovoltaic modules in desert sites", "year": "2018"}]}}

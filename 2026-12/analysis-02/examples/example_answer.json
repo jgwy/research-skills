@@ -1,0 +1,23 @@
+{
+ "_note": "EXAMPLE ONLY - placeholder values showing the shape; not a result of any real case",
+ "case_id": "EXAMPLE-ONLY",
+ "analysis_result": {
+  "summary": "Group B mean exceeds group A by 1.2 units (95% CI 0.4 to 2.0); Welch t p = 0.004; Hedges g = 0.8 [0.3, 1.3].",
+  "evidence": [
+   "stats/q1.md",
+   "figures/fig1.svg"
+  ],
+  "status": "complete"
+ },
+ "quality_evidence": {
+  "input_sha256": "see evidence/input_manifest.json",
+  "rerun": "rerun.sh",
+  "row_flow": "40 loaded, 0 excluded, 40 analysed"
+ },
+ "exception_notes": {
+  "missing": "none found",
+  "needs_human_confirmation": [
+   "one value above the plausible range kept and flagged"
+  ]
+ }
+}

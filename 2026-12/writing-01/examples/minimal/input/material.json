@@ -1,0 +1,41 @@
+{
+ "paper_id": "EX-PAPER",
+ "paragraphs": [
+  {
+   "paragraph_id": "EX-P001",
+   "section": "Title",
+   "type": "title",
+   "text": "A synthetic note on coating thickness and corrosion rate"
+  },
+  {
+   "paragraph_id": "EX-P002",
+   "section": "Methods",
+   "type": "text",
+   "text": "Steel coupons (n = 12) were coated with 20, 40 or 60 µm epoxy and exposed to 3.5 wt% NaCl spray for 240 h, following the approach of earlier salt-spray studies [1]."
+  },
+  {
+   "paragraph_id": "EX-P003",
+   "section": "Results",
+   "type": "text",
+   "text": "The mean corrosion rate fell from 0.42 mm/y at 20 µm to 0.11 mm/y at 60 µm (Table 1). Thicker coatings were associated with lower rates [2]."
+  },
+  {
+   "paragraph_id": "EX-P004",
+   "section": "Results",
+   "type": "table",
+   "text": "Table 1. Corrosion rate by coating thickness.\nThickness (µm) | Rate (mm/y) | SD\n20 | 0.42 | 0.05\n40 | 0.23 | 0.04\n60 | 0.11 | 0.02"
+  },
+  {
+   "paragraph_id": "EX-P005",
+   "section": "References",
+   "type": "reference",
+   "text": "1. Doe J, Roe R. Salt spray testing of coatings. J Synthetic Corros. 2020;1:1-10. doi:10.0000/synthetic.0001"
+  },
+  {
+   "paragraph_id": "EX-P006",
+   "section": "References",
+   "type": "reference",
+   "text": "2. Poe A. Coating thickness effects. Synthetic Mater Lett. 2021;2:11-20."
+  }
+ ]
+}

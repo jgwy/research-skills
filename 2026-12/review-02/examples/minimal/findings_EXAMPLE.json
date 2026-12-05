@@ -1,0 +1,172 @@
+{
+ "_note": "EXAMPLE ONLY: findings for the invented example manuscript (battery-cell bench test); not a real case result",
+ "findings": [
+  {
+   "id": "F01",
+   "facet": "RR",
+   "check": "RR2",
+   "title": "Group comparison reported with p < 0.05 but no named test, statistic or CI",
+   "pid": "EX-P04",
+   "quote": "Final capacity retention was compared between groups.",
+   "evidence": [
+    {
+     "pid": "EX-P05",
+     "quote": "mean retention was 82% (SD 2) at 1C and 67% (SD 4) at 3C (p < 0.05)",
+     "role": "result"
+    }
+   ],
+   "nature": "reporting_gap",
+   "severity": "minor",
+   "severity_basis": "recomputation from the means/SDs confirms a large difference, so the conclusion stands; the report cannot be checked as written",
+   "reasoning": "no test named, no statistic, no CI, software 'a spreadsheet program' without version; Welch t from 82/2/5 vs 67/4/5 = 15/sqrt(0.8+3.2) = 7.5 (df about 5.9), consistent with p < 0.05",
+   "revision": "State 'Welch t-test, t = 7.5, df about 5.9' (or the test actually used), give the mean difference with 95% CI and the software and version.",
+   "absent_terms": [
+    "t-test|Welch|Mann|ANOVA|Wilcoxon",
+    "confidence interval|95% CI"
+   ],
+   "confidence": "high",
+   "checks": [
+    "SM1",
+    "SM4",
+    "RR1"
+   ]
+  },
+  {
+   "id": "F02",
+   "facet": "RR",
+   "check": "RR3",
+   "title": "Capacity measurement rate differs between methods and the table caption",
+   "pid": "EX-P03",
+   "quote": "capacity was measured every 80 cycles at 0.2C",
+   "evidence": [
+    {
+     "pid": "EX-P06",
+     "quote": "capacity measured at 0.5C",
+     "role": "conflicting value"
+    }
+   ],
+   "nature": "inconsistency",
+   "severity": "minor",
+   "severity_basis": "retention values depend on the measurement rate, but both groups were measured the same way; fixable by correcting one place",
+   "reasoning": "methods state 0.2C capacity checks; the Table 1 caption says 0.5C; a higher rate gives lower apparent capacity",
+   "revision": "State the rate actually used in both places, e.g. Table 1 caption: 'capacity measured at 0.2C'.",
+   "confidence": "high",
+   "checks": [
+    "VA2"
+   ]
+  },
+  {
+   "id": "F03",
+   "facet": "OT",
+   "check": "OT2",
+   "title": "Conclusion generalised from one cell type at one temperature to all lithium-ion batteries",
+   "pid": "EX-P01",
+   "quote": "Fast charging therefore shortens the life of all lithium-ion batteries.",
+   "evidence": [
+    {
+     "pid": "EX-P03",
+     "quote": "Ten pouch cells of one type (nominal 5 Ah) were bought from one supplier",
+     "role": "scope of the data"
+    }
+   ],
+   "nature": "insufficient_evidence",
+   "severity": "major",
+   "severity_basis": "the headline conclusion exceeds the tested conditions; fixable by narrowing the claim",
+   "reasoning": "one cell model, one supplier, 23 °C, two charge rates and five cells per group cannot support a statement about all chemistries and formats",
+   "revision": "Replace with 'In this cell type at 23 °C, 3C charging reduced capacity retention after 640 cycles compared with 1C.'",
+   "confidence": "high"
+  }
+ ],
+ "checks": {
+  "DS1": {
+   "status": "pass",
+   "note": "two-arm bench comparison fits the question",
+   "loc": "EX-P03#s1"
+  },
+  "DS2": {
+   "status": "pass",
+   "note": "1C group is the comparator",
+   "loc": "EX-P03#s1"
+  },
+  "DS3": {
+   "status": "needs_review",
+   "note": "allocation of cells and tester channels not described",
+   "loc": "EX-P03#s1"
+  },
+  "DS4": {
+   "status": "pass",
+   "note": "question stated in EX-P02#s3",
+   "loc": "EX-P02#s3"
+  },
+  "VA1": {
+   "status": "pass",
+   "note": "capacity checks every 80 cycles",
+   "loc": "EX-P03#s2"
+  },
+  "VA2": {
+   "status": "issue",
+   "note": "measurement rate differs (see F02)",
+   "loc": "EX-P06"
+  },
+  "VA3": {
+   "status": "not_applicable",
+   "note": "all cells completed the test",
+   "loc": "EX-P05#s2"
+  },
+  "VA4": {
+   "status": "pass",
+   "note": "continuous outcome, two groups",
+   "loc": ""
+  },
+  "SM1": {
+   "status": "issue",
+   "note": "test not named (see F01)",
+   "loc": "EX-P04#s1"
+  },
+  "SM2": {
+   "status": "not_applicable",
+   "note": "one comparison",
+   "loc": ""
+  },
+  "SM3": {
+   "status": "needs_review",
+   "note": "repeated capacity measurements analysed only at the last check",
+   "loc": "EX-P04#s1"
+  },
+  "SM4": {
+   "status": "issue",
+   "note": "software without version (part of F01)",
+   "loc": "EX-P04#s2"
+  },
+  "SS1": {
+   "status": "needs_review",
+   "note": "no basis given for five cells per group",
+   "loc": "EX-P03#s1"
+  },
+  "SS2": {
+   "status": "pass",
+   "note": "ten cells planned and all analysed",
+   "loc": "EX-P05#s2"
+  },
+  "RR1": {
+   "status": "issue",
+   "note": "no CI (see F01)",
+   "loc": "EX-P05#s1"
+  },
+  "RR4": {
+   "status": "not_applicable",
+   "note": "no reporting guideline covers battery bench tests",
+   "loc": ""
+  },
+  "OT1": {
+   "status": "pass",
+   "note": "methods are standard and need no borrowed citation",
+   "loc": ""
+  },
+  "OT3": {
+   "status": "needs_review",
+   "note": "deposit announced, accession pending",
+   "loc": "EX-P09#s1"
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "question": "shared research question",
+ "summary": "3-5 sentences: what agrees, what conflicts and why, what cannot be compared.",
+ "comparability": [
+  {
+   "dimension": "metric",
+   "values": {
+    "D1": "yield % at 4 h",
+    "D2": "turnover frequency h-1"
+   },
+   "verdict": "not_comparable",
+   "groups": [
+    [
+     "D1"
+    ],
+    [
+     "D2"
+    ]
+   ],
+   "reason": "different metric definitions; no conversion without catalyst loading"
+  }
+ ],
+ "comparable_subsets": [
+  {
+   "subset_id": "S1",
+   "docs": [
+    "D1",
+    "D3"
+   ],
+   "basis": "same substrate, metric, unit and reaction time"
+  }
+ ],
+ "quantitative": [
+  {
+   "subset_id": "S1",
+   "field": "main_result",
+   "values": {
+    "D1": "73.4 %",
+    "D3": "78 %"
+   },
+   "statement": "D3 higher by 4.6 points under matched conditions",
+   "caveats": "different substrate concentration"
+  },
+  {
+   "scope": "within_document",
+   "field": "main_result",
+   "values": {
+    "D2": "35.0 -> 62.5 % (+27.5 points vs unmodified control)"
+   },
+   "statement": "effect inside one paper, own control",
+   "caveats": ""
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Higher temperature lowers selectivity to the main product",
+   "docs": [
+    "D1",
+    "D2"
+   ],
+   "relation": "conflicting",
+   "strength": "D1 firm, D2 hedged",
+   "attribution": [
+    "condition",
+    "material"
+   ],
+   "explanation": "D1 tested 40-80 C, D2 100-140 C; the ranges do not overlap",
+   "evidence": [
+    {
+     "doc": "D1",
+     "pid": "P010",
+     "quote": "selectivity decreased as temperature increased"
+    },
+    {
+     "doc": "D2",
+     "pid": "p5.3",
+     "quote": "selectivity increased at higher temperature"
+    }
+   ],
+   "origin": "author"
+  }
+ ],
+ "exceptions": [
+  {
+   "doc": "D4",
+   "kind": "off_topic",
+   "detail": "studies a different reaction class",
+   "action": "excluded from synthesis, kept in matrix"
+  }
+ ],
+ "status": "complete",
+ "status_reason": "",
+ "human_review": [
+  "D2 yield read from a figure caption only"
+ ],
+ "contract": {}
+}

@@ -1,0 +1,21 @@
+{
+  "sources": [
+    {
+      "id": "A",
+      "access": "unknown",
+      "file_id": "F01"
+    }
+  ],
+  "rule_version": "taxonomy-a",
+  "rules": [
+    {
+      "label": "statistics",
+      "terms": {
+        "confidence interval": 2
+      },
+      "exclude": [
+        "obsolete glossary"
+      ]
+    }
+  ]
+}

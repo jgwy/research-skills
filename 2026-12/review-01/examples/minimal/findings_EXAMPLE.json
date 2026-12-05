@@ -1,0 +1,194 @@
+{
+ "_note": "EXAMPLE ONLY: findings for the invented example manuscript (battery-cell bench test); not a real case result",
+ "findings": [
+  {
+   "id": "F01",
+   "facet": "CS",
+   "check": "CS1",
+   "title": "Strong general statement attributed to a reference about a different topic",
+   "pid": "EX-P02",
+   "quote": "Charging above 2C always halves cycle life [3].",
+   "evidence": [
+    {
+     "pid": "EX-P12",
+     "quote": "Recycling routes for spent battery packs: a review.",
+     "role": "cited entry"
+    }
+   ],
+   "nature": "insufficient_evidence",
+   "severity": "minor",
+   "severity_basis": "an introduction premise, not a result; fixable by citing a matching source or softening",
+   "reasoning": "entry [3] is a review of recycling routes; its title does not cover charge-rate effects, and 'always halves' is a universal claim; the cited text is not supplied, so the judgement rests on the entry only",
+   "revision": "Cite a study of charge rate vs cycle life, or rewrite as 'High charging rates can shorten cycle life' with a matching reference.",
+   "confidence": "medium"
+  },
+  {
+   "id": "F02",
+   "facet": "CS",
+   "check": "CS2",
+   "title": "Earlier reports cited as confirming the result cover different conditions",
+   "pid": "EX-P08",
+   "quote": "Our results confirm that fast charging degrades lithium-ion cells, consistent with earlier reports [1, 2].",
+   "evidence": [
+    {
+     "pid": "EX-P11",
+     "quote": "Lithium plating at low temperature.",
+     "role": "cited entry [2]"
+    }
+   ],
+   "nature": "insufficient_evidence",
+   "severity": "minor",
+   "severity_basis": "a comparison sentence; the result itself does not depend on it",
+   "reasoning": "entry [1] (high-rate charging of pouch cells) plausibly matches; entry [2] is about low-temperature plating while this test ran at 23 °C, so it supports at most part of the sentence; cited texts not supplied",
+   "revision": "Keep [1]; cite [2] only for the low-temperature mechanism, e.g. '... consistent with [1]; at low temperature plating adds further loss [2].'",
+   "confidence": "medium"
+  },
+  {
+   "id": "F03",
+   "facet": "NC",
+   "check": "NC1",
+   "title": "Capacity measurement rate differs between methods and the table caption",
+   "pid": "EX-P03",
+   "quote": "capacity was measured every 80 cycles at 0.2C",
+   "evidence": [
+    {
+     "pid": "EX-P06",
+     "quote": "capacity measured at 0.5C",
+     "role": "conflicting value"
+    }
+   ],
+   "nature": "inconsistency",
+   "severity": "minor",
+   "severity_basis": "retention values depend on the measurement rate, but both groups were measured the same way; fixable by correcting one place",
+   "reasoning": "methods state 0.2C capacity checks; the Table 1 caption says 0.5C; a higher rate gives lower apparent capacity",
+   "revision": "State the rate actually used in both places, e.g. Table 1 caption: 'capacity measured at 0.2C'.",
+   "confidence": "high",
+   "checks": [
+    "EL2"
+   ]
+  },
+  {
+   "id": "F04",
+   "facet": "AC",
+   "check": "AC1",
+   "title": "Conclusion generalised from one cell type at one temperature to all lithium-ion batteries",
+   "pid": "EX-P01",
+   "quote": "Fast charging therefore shortens the life of all lithium-ion batteries.",
+   "evidence": [
+    {
+     "pid": "EX-P03",
+     "quote": "Ten pouch cells of one type (nominal 5 Ah) were bought from one supplier",
+     "role": "scope of the data"
+    }
+   ],
+   "nature": "insufficient_evidence",
+   "severity": "major",
+   "severity_basis": "the headline conclusion exceeds the tested conditions; fixable by narrowing the claim",
+   "reasoning": "one cell model, one supplier, 23 °C, two charge rates and five cells per group cannot support a statement about all chemistries and formats",
+   "revision": "Replace with 'In this cell type at 23 °C, 3C charging reduced capacity retention after 640 cycles compared with 1C.'",
+   "confidence": "high"
+  }
+ ],
+ "checks": {
+  "CM1": {
+   "status": "pass",
+   "note": "[1]-[3] resolve to entries",
+   "loc": "EX-P10..EX-P12"
+  },
+  "CM2": {
+   "status": "pass",
+   "note": "every entry is cited",
+   "loc": ""
+  },
+  "CM3": {
+   "status": "needs_review",
+   "note": "entries lack DOIs; metadata cannot be verified offline",
+   "loc": "EX-P10"
+  },
+  "CM4": {
+   "status": "pass",
+   "note": "numeric style throughout",
+   "loc": ""
+  },
+  "CS3": {
+   "status": "pass",
+   "note": "no secondary citation found",
+   "loc": ""
+  },
+  "SR1": {
+   "status": "pass",
+   "note": "no preprints or unpublished sources cited",
+   "loc": ""
+  },
+  "SR2": {
+   "status": "needs_review",
+   "note": "no retraction or correction notes in the material; not checked online",
+   "loc": ""
+  },
+  "SR3": {
+   "status": "pass",
+   "note": "no unsourced 'well known' statement",
+   "loc": ""
+  },
+  "EL1": {
+   "status": "pass",
+   "note": "abstract retention values traceable to EX-P05",
+   "loc": "EX-P05#s1"
+  },
+  "EL2": {
+   "status": "issue",
+   "note": "Table 1 caption conflicts with the methods (see F03)",
+   "loc": "EX-P06"
+  },
+  "NC2": {
+   "status": "pass",
+   "note": "two groups of five = ten cells",
+   "loc": "EX-P03#s1"
+  },
+  "NC3": {
+   "status": "needs_review",
+   "note": "p < 0.05 without test or statistic",
+   "loc": "EX-P05#s1"
+  },
+  "AC2": {
+   "status": "pass",
+   "note": "charge rate was assigned by the experimenters",
+   "loc": "EX-P03#s1"
+  },
+  "AN1": {
+   "status": "needs_review",
+   "note": "deposit announced, accession pending",
+   "loc": "EX-P09#s1"
+  },
+  "AN2": {
+   "status": "pass",
+   "note": "competing-interest statement present",
+   "loc": "EX-P09#s2"
+  },
+  "AN3": {
+   "status": "needs_review",
+   "note": "Table 1 also appeared in an earlier abstract that is not cited",
+   "loc": "EX-P08#s3"
+  }
+ },
+ "ledger": [
+  {
+   "id": "L01",
+   "pid": "EX-P02",
+   "quote": "Charging above 2C always halves cycle life [3].",
+   "refs": "[3]",
+   "reference_entry": "Recycling routes for spent battery packs: a review.",
+   "support": "not_supported",
+   "note": "entry title is about recycling; universal 'always halves' not covered (entry only, confidence medium)"
+  },
+  {
+   "id": "L02",
+   "pid": "EX-P08",
+   "quote": "consistent with earlier reports [1, 2].",
+   "refs": "[1, 2]",
+   "reference_entry": "[1] Capacity fade of pouch cells under high-rate charging; [2] Lithium plating at low temperature",
+   "support": "partially_supported",
+   "note": "[1] matches the topic; [2] concerns low temperature, not 23 °C"
+  }
+ ]
+}

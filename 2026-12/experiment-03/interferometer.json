@@ -1,0 +1,1 @@
+{"source":"Constructed balanced step-height pilot, bracketed reference; each group is one independent remount","unit":"nm","pilot":[[99.4,99.6,99.5],[100.2,100.4,100.3],[99.8,100.0,99.9],[100.5,100.7,100.6]],"shared_u":0.08,"setup_min":6,"remount_min":3,"read_min":1,"max_min":45,"target_u":0.20,"independent_units":[2,3,4,6,8],"repeat_reads":[1,2,4]}

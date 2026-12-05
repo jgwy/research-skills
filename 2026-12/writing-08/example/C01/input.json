@@ -1,0 +1,28 @@
+{
+  "case_id": "C01",
+  "mode": "audit",
+  "domain": "Quantitative methods",
+  "subfield": "Descriptive statistics for scientific reports",
+  "network_policy": "offline_materials_only",
+  "source_index": "../sources.json",
+  "scope": [
+    "equal-weight center",
+    "order-based center",
+    "most frequent category",
+    "corrected quadratic dispersion",
+    "quadratic dispersion of all population members",
+    "square-root spread in a sample"
+  ],
+  "target_term_count": 6,
+  "material_version": "1.0",
+  "output_directory": "outputs/C01",
+  "existing_library": "../initial.json",
+  "scope_keys": [
+    "statistics.mean",
+    "statistics.median",
+    "statistics.mode",
+    "statistics.variance",
+    "statistics.pvariance",
+    "statistics.stdev"
+  ]
+}
