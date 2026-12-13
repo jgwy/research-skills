@@ -1,0 +1,26 @@
+[
+ {
+  "id": "E1",
+  "source": "S1",
+  "pid": "p2.3",
+  "quote": "<6-30 consecutive words copied verbatim from that paragraph>",
+  "field": "result",
+  "value": "<value as reported, unit kept>",
+  "answers": "SQ1",
+  "direction": "increase",
+  "strength": "moderate",
+  "note": "<design, n, condition that limits it>"
+ },
+ {
+  "id": "E2",
+  "source": "S4",
+  "pid": "L12",
+  "quote": "<verbatim>",
+  "field": "result",
+  "value": "<value>",
+  "answers": "SQ1",
+  "direction": "no_effect",
+  "strength": "weak",
+  "note": ""
+ }
+]

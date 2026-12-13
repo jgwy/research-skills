@@ -1,0 +1,9 @@
+{"case_id": "example-001",
+ "task_instruction": "EXAMPLE: protocol-driven systematic review of the supplied records (invented placeholders).",
+ "review_question": "Does placeholder treatment X change outcome Y in system Z?",
+ "protocol": {"databases": ["Crossref"], "years": "2001-2005", "language": "English",
+              "inclusion": ["IC1: outcome Y measured with and without treatment X", "IC2: primary study"],
+              "exclusion": ["EC1: outcome Y not measured", "EC2: duplicate or superseded version"]},
+ "materials": [{"id": "SA", "path": "sources/SA.md"}, {"id": "SB", "path": "sources/SB.md"}],
+ "output_contract": {"search_strategy": "", "screening_log": "", "quality_assessment": "", "evidence_matrix": "",
+                     "review_conclusions": "", "uncertainty": ""}}

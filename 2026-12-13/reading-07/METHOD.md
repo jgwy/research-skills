@@ -1,0 +1,3 @@
+# Method
+
+The intake step preserves file-local identifiers, literal extraction text, original units and citation locators in a persisted table. Unverified rows remain pending. The curator states the source reading once per passage and measurement role. The comparator checks signed values, the printed comparison, uncertainty directions, dimensions and stated confidence before admitting a row. Confirming copies of the same physical observation link back to the preferred source. Different measurement roles remain distinguishable at identical values. The manifest records the scope of remaining review after each batch.

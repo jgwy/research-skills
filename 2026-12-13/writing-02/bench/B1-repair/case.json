@@ -1,0 +1,16 @@
+{
+ "case_id": "BENCH-B1-REPAIR",
+ "_label": "SYNTHETIC BENCHMARK CASE (invented content)",
+ "task_instruction": "Synthetic benchmark. The glacier note in project/ stops with LaTeX errors. Make it build (engine: pdfLaTeX, bibliography: BibTeX) so the PDF shows every reference and cross-reference resolved. Touch as little as possible and leave the prose as written. Compare Table 1 with balance.csv. Deliver the working project, the PDF, a list of what you changed and why, and the questions the authors must answer.",
+ "materials": [
+  "project/",
+  "balance.csv"
+ ],
+ "output_contract": {
+  "case_id": "keep",
+  "deliverable": "repaired project + PDF",
+  "preserved_facts": "numbers unchanged",
+  "evidence_map": "claim -> source",
+  "change_log": "fixes, root causes, open items"
+ }
+}

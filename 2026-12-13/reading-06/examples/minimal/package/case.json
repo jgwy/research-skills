@@ -1,0 +1,11 @@
+{
+  "case_id": "EXAMPLE-NOT-A-TEST-CASE",
+  "task_instruction": "Synthetic example only. Verify the reported trapezoid-rule error with the two candidate scripts; tolerance: relative 2%.",
+  "source": {"title": "Synthetic example note on the trapezoid rule", "doi": null},
+  "output_contract": {
+    "case_id": "keep",
+    "comparison": "reported vs reproduced values with tolerance and verdict",
+    "attribution": "cause of each difference with evidence",
+    "conclusion": "reproduction grade with justification"
+  }
+}

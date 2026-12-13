@@ -1,0 +1,2 @@
+{"mode": "generate", "audience": "lab meeting", "duration_minutes": 6, "total_slides": 5, "language": "en",
+ "template": "artifacts/target-template.pptx", "note": "illustrative; a real work order has its own fields"}

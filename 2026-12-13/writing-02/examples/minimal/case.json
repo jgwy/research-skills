@@ -1,0 +1,14 @@
+{
+ "case_id": "EXAMPLE-SYNTHETIC-01",
+ "task_instruction": "SYNTHETIC EXAMPLE (not a real case). Turn the seed-germination note in material.json into a short English LaTeX section that compiles, using only material.json.",
+ "output_contract": {
+  "case_id": "keep as is",
+  "deliverable": "editable LaTeX project and compiled PDF",
+  "preserved_facts": "numbers, conditions and terms unchanged",
+  "evidence_map": "claim -> source locator",
+  "change_log": "changes, reasons, human checks, open issues"
+ },
+ "organizer_workorder": {
+  "requirements": ["one section file included from main.tex", "germination fraction as display math", "seed counts kept exactly as given", "compile commands recorded"]
+ }
+}

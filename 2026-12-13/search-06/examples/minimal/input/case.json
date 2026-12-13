@@ -1,0 +1,2 @@
+{"case_id": "EXAMPLE-01", "task_instruction": "EXAMPLE ONLY (invented placeholder numbers). List the numbers printed on the supplied front page and quote claim 1.",
+ "output_contract": {"case_id": "keep", "number_table": "numbers with their page fields", "status": "open points"}}

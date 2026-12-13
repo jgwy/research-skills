@@ -1,0 +1,4 @@
+{"message": {"items": [
+ {"DOI": "10.0000/example.a", "title": ["Treatment X raises outcome Y in system Z (example study A, invented)"], "issued": {"date-parts": [[2002]]}, "type": "journal-article"},
+ {"DOI": "10.0000/example.b", "title": ["No change of outcome Y under treatment X at a second site (example study B, invented)"], "issued": {"date-parts": [[2004]]}, "type": "journal-article"},
+ {"DOI": "10.0000/example.c", "title": ["Example record C without full text (invented)"], "issued": {"date-parts": [[2005]]}, "type": "journal-article"}]}}

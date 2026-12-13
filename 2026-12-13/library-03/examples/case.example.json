@@ -1,0 +1,6 @@
+{
+ "case_id": "EXAMPLE-NOT-A-TEST-CASE",
+ "task_instruction": "Illustrative example only. Answer the question from the files under /input/files. Cite the file, version and a verbatim quote for every claim, prefer the version in force, note duplicate copies, and say what the library cannot answer. Do not move or rename the files.",
+ "questions": ["Which version of the analysis notes defines the outlier rule, and what is it?"],
+ "output_contract": {"case_id": "as given", "answers": "answer, citations (file, version, locator, quote), confidence", "sources_used": "files read with sha256 and version role", "open_problems": "what could not be answered and why", "run_status": "done|partial|not_done"}
+}

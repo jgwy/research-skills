@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {
+      "id": "A",
+      "access": "unknown",
+      "file_id": "F01"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "query": "optical calibration"
+    }
+  ]
+}

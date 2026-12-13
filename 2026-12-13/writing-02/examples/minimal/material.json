@@ -1,0 +1,14 @@
+{
+ "material_version": "synthetic-example",
+ "source": {"title": "A synthetic seed-germination note (invented for the example)", "authors": ["C. Okafor", "D. Lindqvist"]},
+ "paragraphs": [
+  {"paragraph_id": "EX-P001", "section": "Methods", "kind": "paragraph",
+   "text": "Seeds were kept either in darkness or under a light cycle [1]. The germination fraction G is the number of germinated seeds n divided by the number of seeds sown N: G = n / N."},
+  {"paragraph_id": "EX-P002", "section": "Methods", "kind": "table", "label": "Table 1",
+   "text": "Table 1 Seeds germinated per regime.\nRegime | Sown | Germinated\nDark | 50 | 18\nLight cycle | 50 | 41",
+   "rows": [["Regime", "Sown", "Germinated"], ["Dark", "50", "18"], ["Light cycle", "50", "41"]]}
+ ],
+ "references": [
+  {"ref_id": "EX-R01", "text": "1Okafor C, Lindqvist D. A synthetic reference used only to show the BibTeX conversion. J Synthetic Examples. 2019;3(2):10-14."}
+ ]
+}

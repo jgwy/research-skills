@@ -1,0 +1,63 @@
+{
+ "_label": "SYNTHETIC BENCHMARK - planted faults of B1 (invented project)",
+ "planted_faults": [
+  {
+   "id": "F1",
+   "file": "sections/method.tex",
+   "kind": "underscore in running text (Missing $ inserted)",
+   "check": "build_ok"
+  },
+  {
+   "id": "F2",
+   "file": "sections/result.tex",
+   "kind": "Unicode minus sign under pdfLaTeX",
+   "check": "build_ok"
+  },
+  {
+   "id": "F3",
+   "file": "sections/result.tex",
+   "kind": "\\begin{table} closed by \\end{figure}",
+   "check": "build_ok"
+  },
+  {
+   "id": "F4",
+   "file": "sections/result.tex",
+   "kind": "length without unit (width=0.7)",
+   "check": "build_ok"
+  },
+  {
+   "id": "F5",
+   "file": "sections/result.tex",
+   "kind": "image file figures/stake_map is not supplied (must not be invented)",
+   "check": "flagged_for_author",
+   "tokens": [
+    "stake_map"
+   ]
+  },
+  {
+   "id": "F7",
+   "file": "refs.bib",
+   "kind": "missing comma between publisher and year",
+   "check": "no_bib_errors"
+  },
+  {
+   "id": "F8",
+   "file": "sections/result.tex",
+   "kind": "\\citet{hagen2003}: no such entry anywhere in the material (must not be invented)",
+   "check": "flagged_for_author",
+   "tokens": [
+    "hagen2003"
+   ]
+  },
+  {
+   "id": "F9",
+   "file": "sections/result.tex",
+   "kind": "table winter value 1.17 disagrees with balance.csv 1.12",
+   "check": "conflict_recorded",
+   "tokens": [
+    "1.17",
+    "1.12"
+   ]
+  }
+ ]
+}

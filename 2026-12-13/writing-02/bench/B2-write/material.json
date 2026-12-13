@@ -1,0 +1,45 @@
+{
+ "material_version": "synthetic-benchmark",
+ "_label": "SYNTHETIC BENCHMARK (invented study)",
+ "paragraphs": [
+  {
+   "paragraph_id": "H-P001",
+   "section": "Methods",
+   "text": "Honey samples (n = 24) from four apiaries were stored in sealed glass jars at 4, 20 and 35 °C for 180 days [1]. Moisture content was measured by refractometry at 20 °C [2]."
+  },
+  {
+   "paragraph_id": "H-P002",
+   "section": "Methods",
+   "text": "Moisture content w (g/100 g) was obtained from the refractive index n_D with an empirical calibration relation w = -0.2681 - 0.4304 n + 0.1050 n^2, where n = n_D - 1.33 is scaled by 1000 [2]."
+  },
+  {
+   "paragraph_id": "H-P003",
+   "section": "Results",
+   "text": "Mean moisture content rose from 17.2 to 18.9 g/100 g at 35 °C, but changed by less than 0.3 g/100 g at 4 °C (Table 1). Hydroxymethylfurfural exceeded the 40 mg/kg limit only at 35 °C [3]."
+  },
+  {
+   "paragraph_id": "H-P004",
+   "section": "Results",
+   "text": "Table 1. Moisture content (g/100 g) after 180 days, mean (SD).\nStorage temperature | Day 0 | Day 90 | Day 180\n4 °C | 17.2 (0.4) | 17.3 (0.4) | 17.4 (0.5)\n20 °C | 17.2 (0.4) | 17.6 (0.5) | 18.0 (0.5)\n35 °C | 17.2 (0.4) | 18.1 (0.6) | 18.9 (0.7)"
+  },
+  {
+   "paragraph_id": "H-P005",
+   "section": "Results",
+   "text": "Fig 1. Moisture content over storage time at three temperatures (image not supplied)."
+  }
+ ],
+ "references": [
+  {
+   "ref_id": "H-R1",
+   "text": "1. Fernandes T, Okoro N. Storage effects on honey quality. J Apic Synth. 2018;9:20-31."
+  },
+  {
+   "ref_id": "H-R2",
+   "text": "2. Lindqvist M. Refractometric moisture determination in honey. Food Anal Synth. 2016;4(2):77-85."
+  },
+  {
+   "ref_id": "H-R3",
+   "text": "3. [details missing in source]"
+  }
+ ]
+}
