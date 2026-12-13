@@ -1,0 +1,79 @@
+{
+  "findings": [
+    {
+      "id": "F01", "facet": "CS", "check": "CS1", "checks": ["SR2", "EL1", "NC1"],
+      "title": "The earlier offset sign propagates into the reported height",
+      "pid": "M2", "quote": "The applied instrument offset was +0.8 mm [1].",
+      "evidence": [
+        {"pid":"M6", "quote":"Report R17, corrected issue B.", "role":"edition cited"},
+        {"pid":"D3", "quote":"Issue B supersedes issue A.", "role":"correction notice"},
+        {"pid":"D2", "quote":"The instrument offset was −0.8 mm.", "role":"issue B signed value"},
+        {"pid":"M3", "quote":"Subtracting 0.8 mm gave 102.7 mm.", "role":"affected result"}
+      ],
+      "nature":"factual_error", "severity":"major", "confidence":"high",
+      "severity_basis":"The revised sign changes the main height by 1.6 mm. The absolute offset and its acceptance decision stay the same.",
+      "reasoning":"The bibliography cites the corrected report. The calculation should be 103.5 − (−0.8) = 104.3 mm. Both editions give an absolute offset of 0.8 mm, below the 1.0 mm threshold.",
+      "revision":"Use −0.8 mm in M2 and 104.3 mm in M1 and M3. Keep the absolute-offset conclusion."
+    },
+    {
+      "id":"F02", "facet":"CS", "check":"CS2", "checks":["AC1"],
+      "title":"The seasonal claim needs a rainy-period source",
+      "pid":"M4", "quote":"The check established stability in both dry and rainy conditions at Cedar [1, 2].",
+      "evidence":[
+        {"pid":"D4", "quote":"The survey did not assess rainy conditions.", "role":"boundary of R17-B"},
+        {"pid":"M7", "quote":"Seasonal survey series. Report R18.", "role":"title available only"}
+      ],
+      "nature":"insufficient_evidence", "severity":"minor", "confidence":"high",
+      "severity_basis":"The extrapolation affects the discussion. The single dry-weather observation can be reported independently.",
+      "reasoning":"Issue B establishes a dry-weather check only. The R18 title does not establish which stations, months or observations were included.",
+      "revision":"Write that the dry-weather check at Cedar met the absolute-offset criterion [1]. Request the Cedar results in R18 before restoring the rainy-period comparison."
+    }
+  ],
+  "checks": {
+    "CS1":{"status":"issue","note":"The applied sign conflicts with R17-B D2. The R18 comparison awaits its source."},
+    "CS2":{"status":"issue","note":"M4 extends the check to rainy conditions."},
+    "CS3":{"status":"not_applicable","note":"No secondary quotation chain is given."},
+    "CM1":{"status":"pass","note":"The markers in M2 and M4 resolve to M6 and M7."},
+    "CM2":{"status":"pass","note":"M2 cites entry 1 and M4 cites entries 1 and 2."},
+    "CM3":{"status":"needs_review","note":"M6 matches issue B. Obtain R18 to check its metadata."},
+    "CM4":{"status":"pass","note":"Numeric markers in M2 and M4 correspond to the numbered list."},
+    "SR1":{"status":"not_applicable","note":"M6 and M7 list technical reports."},
+    "SR2":{"status":"issue","note":"M6 cites the correction and M2 uses the superseded sign."},
+    "SR3":{"status":"pass","note":"M2 locates the external offset and gives the one recorded observation."},
+    "EL1":{"status":"issue","note":"M1 follows the sign error in M2 and M3."},
+    "EL2":{"status":"not_applicable","note":"No figures or tables are referenced."},
+    "NC1":{"status":"issue","note":"M1 and M3 agree with each other but propagate the same offset error."},
+    "NC2":{"status":"not_applicable","note":"M2 has one height and no aggregate percentage."},
+    "NC3":{"status":"not_applicable","note":"No significance tests are claimed."},
+    "AC1":{"status":"issue","note":"M4 calls for evidence of stability in rainy conditions."},
+    "AC2":{"status":"not_applicable","note":"The note reports a correction rather than a causal effect."},
+    "AN1":{"status":"pass","note":"M5 directs readers to the observation and arithmetic in M2 and M3."},
+    "AN2":{"status":"pass","note":"M5 declares funding and competing interests. The observation concerns a survey staff."},
+    "AN3":{"status":"not_applicable","note":"No reuse or authorship dispute is asserted in the supplied note."}
+  },
+  "ledger": [
+    {
+      "id":"L01","pid":"M2","quote":"The field team checked the Cedar staff in dry weather [1].",
+      "refs":"[1]","reference_entry":"M6, R17 issue B","support":"supported",
+      "cited_passage":{"source_id":"R17-B","pid":"D1","quote":"The Cedar staff was checked in dry weather."},
+      "note":"The location and conditions match."
+    },
+    {
+      "id":"L02","pid":"M2","quote":"The applied instrument offset was +0.8 mm [1].",
+      "refs":"[1]","reference_entry":"M6, R17 issue B","support":"not_supported",
+      "cited_passage":{"source_id":"R17-B","pid":"D2","quote":"The instrument offset was −0.8 mm."},
+      "note":"The earlier issue has the same paragraph number and the opposite sign. See F01."
+    },
+    {
+      "id":"L03","pid":"M4","quote":"The check established stability in both dry and rainy conditions at Cedar [1, 2].",
+      "refs":"[1]","reference_entry":"M6, R17 issue B","support":"partially_supported",
+      "cited_passage":{"source_id":"R17-B","pid":"D4","quote":"The dry-weather check met the 1.0 mm absolute offset criterion. The survey did not assess rainy conditions."},
+      "note":"Only the dry-weather part is documented."
+    },
+    {
+      "id":"L04","pid":"M4","quote":"The check established stability in both dry and rainy conditions at Cedar [1, 2].",
+      "refs":"[2]","reference_entry":"M7, R18","support":"undeterminable",
+      "note":"Request the Cedar observations and dates from R18. Its title cannot establish seasonal coverage."
+    }
+  ]
+}

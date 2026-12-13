@@ -1,0 +1,6 @@
+{"case_id": "EX1", "paragraphs": [
+ {"paragraph_id": "EX1-P001", "section": "Title", "type": "title", "text": "Soil Moisture Retention Under Biochar Amendment"},
+ {"paragraph_id": "EX1-P002", "section": "Abstract", "type": "paragraph", "text": "Biochar amendment increased soil water holding capacity by 18.4% (n = 12) relative to unamended controls [3, 5–7]. The effect may depend on particle size. No difference was observed at application rates below 2 t/ha."},
+ {"paragraph_id": "EX1-P003", "section": "Results", "type": "paragraph", "text": "Water retention was associated with total pore volume (r = 0.71, p < 0.01), suggesting that porosity rather than surface chemistry drives the effect. Smith et al. (2019) reported a similar trend."},
+ {"paragraph_id": "EX1-P004", "section": "Results", "type": "caption", "text": "Fig 1. Water retention curves at 25 °C for amended and unamended soils."}
+]}

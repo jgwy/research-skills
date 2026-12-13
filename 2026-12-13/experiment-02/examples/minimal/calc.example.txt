@@ -1,0 +1,35 @@
+# Illustrative optical screening. Run from the skill root with the command in EXAMPLE.md.
+test_day = date('2030-01-10') @ offer.md [W]
+order_day = date('2030-01-07') @ offer.md [S]
+delivery_day = wd(order_day, 2) @ offer.md [S]
+delivery_in_time = delivery_day < test_day @ offer.md [S] delivery at 17:00, tests before 14:20
+tiles = 6 @ offer.md [G]
+budget = 350 @ offer.md [B]
+valid_stock = 2 + (3 if date('2030-01-09') >= test_day else 0) @ offer.md [S]
+packs = ceil(max(0, tiles - valid_stock) / 3) @ offer.md [S]
+strip_cost = packs * 28 @ offer.md [S]
+setup = 13 @ offer.md [T]
+per_tile = 17 @ offer.md [T]
+morning = (10 * 60 + 30) - 9 * 60 @ offer.md [W]
+afternoon = (14 * 60 + 20) - 13 * 60 @ offer.md [W]
+quantum = 30 @ offer.md [B]
+rate = 46 @ offer.md [B]
+v1_duration = setup + tiles * per_tile @ offer.md [T]
+v1_fits = v1_duration <= max(morning, afternoon) @ offer.md [W] one continuous booking
+v1_cost = strip_cost + ceil(v1_duration / quantum) * rate @ offer.md [B] hypothetical
+v2_am = setup + 3 * per_tile @ offer.md [T]
+v2_pm = setup + (tiles - 3) * per_tile @ offer.md [T]
+v2_fits = v2_am <= morning and v2_pm <= afternoon @ offer.md [W]
+v2_cost = strip_cost + (ceil(v2_am / quantum) + ceil(v2_pm / quantum)) * rate @ offer.md [B]
+v2_margin = budget - v2_cost @ offer.md [B]
+v3_am = setup + 4 * per_tile @ offer.md [T]
+v3_pm = setup + (tiles - 4) * per_tile @ offer.md [T]
+v3_fits = v3_am <= morning and v3_pm <= afternoon @ offer.md [W]
+v3_cost = strip_cost + (ceil(v3_am / quantum) + ceil(v3_pm / quantum)) * rate @ offer.md [B]
+v3_margin = budget - v3_cost @ offer.md [B]
+v3_saving = v2_cost - v3_cost @ derived from the two feasible session splits
+v3_am_buffer = morning - v3_am @ offer.md [W]
+v2_am_buffer = morning - v2_am @ offer.md [W]
+v2_pm_buffer = afternoon - v2_pm @ offer.md [W]
+v2_screen = v2_fits and v2_margin >= 0 and delivery_in_time @ derived before written confirmations
+v3_screen = v3_fits and v3_margin >= 0 and delivery_in_time @ derived before written confirmations

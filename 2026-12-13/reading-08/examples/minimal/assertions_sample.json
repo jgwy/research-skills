@@ -1,0 +1,356 @@
+[
+ {
+  "id": "A1",
+  "statement": "The trial lasted 12 weeks.",
+  "subject": "field trial",
+  "predicate": "has_value",
+  "object": "12 weeks",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P001",
+    "quote": "a 12-week field trial on 48 plots",
+    "type": "direct"
+   }
+  ],
+  "claim_type": "method",
+  "qualifiers": {
+   "measure": "duration",
+   "value": "12",
+   "unit": "weeks"
+  }
+ },
+ {
+  "id": "A2",
+  "statement": "The trial used 48 plots.",
+  "subject": "field trial",
+  "predicate": "has_value",
+  "object": "48 plots",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P001",
+    "quote": "a 12-week field trial on 48 plots",
+    "type": "direct"
+   }
+  ],
+  "claim_type": "method",
+  "qualifiers": {
+   "measure": "number of plots",
+   "value": "48"
+  }
+ },
+ {
+  "id": "A3",
+  "statement": "Straw mulch increased mean soil moisture by 4.1 percentage points compared with bare soil.",
+  "subject": "straw mulch",
+  "predicate": "increases",
+  "object": "mean soil moisture",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P001",
+    "quote": "Straw mulch increased mean soil moisture by 4.1 percentage points compared with bare soil (p = 0.003)",
+    "type": "direct"
+   },
+   {
+    "paragraph_id": "EX-P004",
+    "quote": "Mean soil moisture was 23.6% under straw mulch and 19.5% under bare soil",
+    "type": "direct"
+   }
+  ],
+  "qualifiers": {
+   "comparator": "bare soil",
+   "value": "4.1",
+   "unit": "percentage points",
+   "statistic": "p = 0.003"
+  }
+ },
+ {
+  "id": "A4",
+  "statement": "Plastic mulch did not significantly change soil moisture.",
+  "subject": "plastic mulch",
+  "predicate": "no_effect_on",
+  "object": "soil moisture",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P001",
+    "quote": "Plastic mulch did not change soil moisture significantly (p = 0.41)",
+    "type": "direct"
+   }
+  ],
+  "polarity": "negative",
+  "qualifiers": {
+   "statistic": "p = 0.41"
+  }
+ },
+ {
+  "id": "A5",
+  "statement": "Straw mulch may reduce irrigation demand in dry seasons.",
+  "subject": "straw mulch",
+  "predicate": "decreases",
+  "object": "irrigation demand",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P001",
+    "quote": "straw mulch may reduce irrigation demand in dry seasons",
+    "type": "direct"
+   }
+  ],
+  "modality": "hedged",
+  "claim_type": "interpretation",
+  "qualifiers": {
+   "condition": "dry seasons"
+  }
+ },
+ {
+  "id": "A6",
+  "statement": "Plots were randomly assigned to three treatments.",
+  "subject": "plots",
+  "predicate": "used_for",
+  "object": "random assignment to straw mulch, plastic mulch or bare soil",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P003",
+    "quote": "Plots were randomly assigned to straw mulch, plastic mulch or bare soil",
+    "type": "direct"
+   }
+  ],
+  "claim_type": "method"
+ },
+ {
+  "id": "A7",
+  "statement": "Each treatment had 16 plots.",
+  "subject": "plots per treatment",
+  "predicate": "has_value",
+  "object": "16 plots",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P003",
+    "quote": "(16 plots each)",
+    "type": "direct"
+   }
+  ],
+  "claim_type": "method",
+  "qualifiers": {
+   "value": "16"
+  }
+ },
+ {
+  "id": "A8",
+  "statement": "Soil moisture was measured weekly with capacitance probes.",
+  "subject": "capacitance probes",
+  "predicate": "used_for",
+  "object": "weekly soil moisture measurement",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P003",
+    "quote": "Soil moisture was measured weekly with capacitance probes at 10 cm depth",
+    "type": "direct"
+   }
+  ],
+  "claim_type": "method",
+  "qualifiers": {
+   "condition": "10 cm depth"
+  }
+ },
+ {
+  "id": "A9",
+  "statement": "Mean soil moisture under straw mulch was 23.6%.",
+  "subject": "mean soil moisture under straw mulch",
+  "predicate": "has_value",
+  "object": "23.6%",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P004",
+    "quote": "Mean soil moisture was 23.6% under straw mulch",
+    "type": "direct"
+   }
+  ],
+  "claim_type": "measurement",
+  "qualifiers": {
+   "value": "23.6",
+   "unit": "%"
+  }
+ },
+ {
+  "id": "A10",
+  "statement": "Mean soil moisture under bare soil was 19.5%.",
+  "subject": "mean soil moisture under bare soil",
+  "predicate": "has_value",
+  "object": "19.5%",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P004",
+    "quote": "19.5% under bare soil",
+    "type": "direct"
+   }
+  ],
+  "claim_type": "measurement",
+  "qualifiers": {
+   "value": "19.5",
+   "unit": "%"
+  }
+ },
+ {
+  "id": "A11",
+  "statement": "Mean soil moisture was higher under straw mulch than under bare soil.",
+  "subject": "straw mulch plots",
+  "predicate": "higher_than",
+  "object": "bare soil plots",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P004",
+    "quote": "Mean soil moisture was 23.6% under straw mulch and 19.5% under bare soil",
+    "type": "direct"
+   }
+  ],
+  "qualifiers": {
+   "measure": "mean soil moisture"
+  }
+ },
+ {
+  "id": "A12",
+  "statement": "Weed cover was lower under plastic mulch than under bare soil.",
+  "subject": "plastic mulch plots",
+  "predicate": "lower_than",
+  "object": "bare soil plots",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P004",
+    "quote": "Weed cover was lower under plastic mulch than under bare soil (6% vs 31%)",
+    "type": "direct"
+   }
+  ],
+  "qualifiers": {
+   "measure": "weed cover",
+   "value": "6% vs 31%"
+  }
+ },
+ {
+  "id": "A13",
+  "statement": "Soil temperature was not recorded in the trial.",
+  "subject": "soil temperature",
+  "predicate": "not_detected_in",
+  "object": "trial measurements",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P004",
+    "quote": "Soil temperature was not recorded",
+    "type": "direct"
+   }
+  ],
+  "polarity": "negative",
+  "claim_type": "limitation"
+ },
+ {
+  "id": "A14",
+  "statement": "The moisture gain under straw is consistent with reduced evaporation.",
+  "subject": "moisture gain under straw",
+  "predicate": "agrees_with",
+  "object": "reduced evaporation",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P005",
+    "quote": "The moisture gain under straw is consistent with reduced evaporation",
+    "type": "direct"
+   }
+  ],
+  "claim_type": "interpretation",
+  "modality": "hedged"
+ },
+ {
+  "id": "A15",
+  "statement": "Evaporation was not measured.",
+  "subject": "evaporation",
+  "predicate": "not_detected_in",
+  "object": "trial measurements",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P005",
+    "quote": "evaporation itself was not measured",
+    "type": "direct"
+   }
+  ],
+  "polarity": "negative",
+  "claim_type": "limitation"
+ },
+ {
+  "id": "A16",
+  "statement": "The trial covered one season at one site.",
+  "subject": "field trial",
+  "predicate": "has_property",
+  "object": "one season at one site",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P005",
+    "quote": "The trial covered one season at one site",
+    "type": "direct"
+   }
+  ],
+  "claim_type": "limitation"
+ },
+ {
+  "id": "A17",
+  "statement": "The straw mulch effect may differ at other sites.",
+  "subject": "straw mulch effect",
+  "predicate": "has_property",
+  "object": "may differ elsewhere",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P005",
+    "quote": "so the effect may differ elsewhere",
+    "type": "direct"
+   }
+  ],
+  "claim_type": "limitation",
+  "modality": "hedged"
+ },
+ {
+  "id": "A18",
+  "statement": "Mulching is used to conserve water (cited prior work).",
+  "subject": "mulching",
+  "predicate": "used_for",
+  "object": "water conservation",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P002",
+    "quote": "Mulching is widely used to conserve water [3]",
+    "type": "background_citation"
+   }
+  ],
+  "claim_type": "background"
+ },
+ {
+  "id": "A19",
+  "statement": "Earlier work reported that straw mulch lowers soil temperature.",
+  "subject": "straw mulch",
+  "predicate": "decreases",
+  "object": "soil temperature",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P002",
+    "quote": "Earlier work reported that straw mulch lowers soil temperature [4]",
+    "type": "background_citation"
+   }
+  ],
+  "claim_type": "background",
+  "modality": "hedged"
+ },
+ {
+  "id": "A20",
+  "statement": "Soil moisture was measured at 10 cm depth.",
+  "subject": "soil moisture measurement",
+  "predicate": "has_value",
+  "object": "10 cm depth",
+  "evidence": [
+   {
+    "paragraph_id": "EX-P003",
+    "quote": "at 10 cm depth",
+    "type": "direct"
+   }
+  ],
+  "claim_type": "method",
+  "qualifiers": {
+   "value": "10",
+   "unit": "cm"
+  }
+ }
+]

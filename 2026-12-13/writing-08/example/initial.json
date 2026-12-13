@@ -1,0 +1,46 @@
+{
+  "library_version": "0.1",
+  "provenance": "Constructed editorial intake for demonstrating maintenance; new accumulated entries are stored in the build output.",
+  "terms": [
+    {
+      "term_id": "T01",
+      "zh": "算术平均数",
+      "en": "arithmetic mean"
+    },
+    {
+      "term_id": "T02",
+      "zh": "中位数",
+      "en": "median"
+    },
+    {
+      "term_id": "T03",
+      "zh": "众数",
+      "en": "mode"
+    },
+    {
+      "term_id": "T04",
+      "zh": "总体方差",
+      "en": "sample variance"
+    },
+    {
+      "term_id": "T05",
+      "zh": "总体方差",
+      "en": "population variance"
+    },
+    {
+      "term_id": "T06",
+      "zh": "样本标准差",
+      "en": "sample standard deviation"
+    },
+    {
+      "term_id": "T09",
+      "zh": "中位数",
+      "en": "Median"
+    },
+    {
+      "term_id": "T10",
+      "zh": "中位数绝对偏差",
+      "en": "median absolute deviation"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "question": "One sentence: the shared research question the work order asks to compare.",
+ "fields": [
+  {"field_id": "research_object", "group": "object", "definition": "System or material studied", "rule": "Name as the paper names it; add class in brackets"},
+  {"field_id": "dataset_or_sample", "group": "data", "definition": "Dataset / sample / material batch, version, size, split", "rule": "Keep version and size with the name"},
+  {"field_id": "method", "group": "method", "definition": "Method or treatment and its baseline/control", "rule": "Method; vs baseline"},
+  {"field_id": "conditions", "group": "condition", "definition": "Conditions that change the result", "rule": "List as key=value; unit with each value"},
+  {"field_id": "metric", "group": "metric", "definition": "Metric name, definition, statistic", "rule": "Exactly as the paper defines it"},
+  {"field_id": "main_result", "group": "result", "definition": "Headline value + unit + condition + comparator", "rule": "One value per cell; context carries the condition"},
+  {"field_id": "conclusion", "group": "conclusion", "definition": "Authors' conclusion: direction and strength", "rule": "Keep hedges (may, suggests)"},
+  {"field_id": "limitations", "group": "limitation", "definition": "Limitations stated by the authors", "rule": "not_reported if none stated"}
+ ]
+}

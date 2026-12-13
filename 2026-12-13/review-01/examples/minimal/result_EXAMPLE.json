@@ -1,0 +1,592 @@
+{
+  "case_id": "cedar-staff-example",
+  "status": "completed",
+  "review_report": {
+    "task": "Citation and fact verification",
+    "scope": "Whether citations support the statements they are attached to, whether factual statements are sourced reliably, and whether every conclusion can be traced to a located piece of evidence.",
+    "summary": {
+      "findings": 2,
+      "by_severity": {
+        "critical": 0,
+        "major": 1,
+        "minor": 1,
+        "suggestion": 0
+      },
+      "by_nature": {
+        "factual_error": 1,
+        "inconsistency": 0,
+        "insufficient_evidence": 1,
+        "method_flaw": 0,
+        "reporting_gap": 0,
+        "norm_issue": 0,
+        "suggestion": 0
+      },
+      "by_facet": {
+        "CS": 2,
+        "CM": 0,
+        "SR": 0,
+        "EL": 0,
+        "NC": 0,
+        "AC": 0,
+        "AN": 0
+      },
+      "needs_review": 0,
+      "checklist": {
+        "pass": 6,
+        "issue": 6,
+        "needs_review": 1,
+        "not_applicable": 7,
+        "not_checked": 0
+      }
+    },
+    "findings": [
+      {
+        "id": "F01",
+        "facet": "CS",
+        "check": "CS1",
+        "title": "The earlier offset sign propagates into the reported height",
+        "nature": "factual_error",
+        "severity": "major",
+        "severity_basis": "The revised sign changes the main height by 1.6 mm. The absolute offset and its acceptance decision stay the same.",
+        "location": {
+          "pid": "M2",
+          "sentence": 2,
+          "page": null,
+          "section": "Methods",
+          "locator": "M2#s2 §Methods"
+        },
+        "quote": "The applied instrument offset was +0.8 mm [1].",
+        "quote_check": "verbatim",
+        "evidence": [
+          {
+            "pid": "M6",
+            "quote": "Report R17, corrected issue B.",
+            "role": "edition cited",
+            "sentence": 4,
+            "page": null,
+            "quote_check": "verbatim"
+          },
+          {
+            "pid": "D3",
+            "quote": "Issue B supersedes issue A.",
+            "role": "correction notice",
+            "sentence": 1,
+            "page": null,
+            "quote_check": "verbatim"
+          },
+          {
+            "pid": "D2",
+            "quote": "The instrument offset was −0.8 mm.",
+            "role": "issue B signed value",
+            "sentence": 1,
+            "page": null,
+            "quote_check": "verbatim"
+          },
+          {
+            "pid": "M3",
+            "quote": "Subtracting 0.8 mm gave 102.7 mm.",
+            "role": "affected result",
+            "sentence": 1,
+            "page": null,
+            "quote_check": "verbatim"
+          }
+        ],
+        "reasoning": "The bibliography cites the corrected report. The calculation should be 103.5 − (−0.8) = 104.3 mm. Both editions give an absolute offset of 0.8 mm, below the 1.0 mm threshold.",
+        "revision": "Use −0.8 mm in M2 and 104.3 mm in M1 and M3. Keep the absolute-offset conclusion.",
+        "confidence": "high",
+        "status": "confirmed"
+      },
+      {
+        "id": "F02",
+        "facet": "CS",
+        "check": "CS2",
+        "title": "The seasonal claim needs a rainy-period source",
+        "nature": "insufficient_evidence",
+        "severity": "minor",
+        "severity_basis": "The extrapolation affects the discussion. The single dry-weather observation can be reported independently.",
+        "location": {
+          "pid": "M4",
+          "sentence": 1,
+          "page": null,
+          "section": "Discussion",
+          "locator": "M4#s1 §Discussion"
+        },
+        "quote": "The check established stability in both dry and rainy conditions at Cedar [1, 2].",
+        "quote_check": "verbatim",
+        "evidence": [
+          {
+            "pid": "D4",
+            "quote": "The survey did not assess rainy conditions.",
+            "role": "boundary of R17-B",
+            "sentence": 2,
+            "page": null,
+            "quote_check": "verbatim"
+          },
+          {
+            "pid": "M7",
+            "quote": "Seasonal survey series. Report R18.",
+            "role": "title available only",
+            "sentence": 3,
+            "page": null,
+            "quote_check": "verbatim"
+          }
+        ],
+        "reasoning": "Issue B establishes a dry-weather check only. The R18 title does not establish which stations, months or observations were included.",
+        "revision": "Write that the dry-weather check at Cedar met the absolute-offset criterion [1]. Request the Cedar results in R18 before restoring the rainy-period comparison.",
+        "confidence": "high",
+        "status": "confirmed"
+      }
+    ],
+    "severity_scale": {
+      "critical": "invalidates or reverses a main conclusion, or is a serious integrity/ethics breach; cannot be fixed by rewording",
+      "major": "weakens a main conclusion, its reproducibility or its compliance; fixable with added analysis, data, statements or substantially narrowed claims",
+      "minor": "local reporting, consistency or clarity problem that does not change a conclusion; fixable by editing",
+      "suggestion": "optional improvement; nothing is wrong as written"
+    },
+    "nature_scale": {
+      "factual_error": "a statement contradicted by the manuscript's own data/tables or by the cited/supplied source",
+      "inconsistency": "two places in the material disagree (abstract vs results, text vs table, terms, n)",
+      "insufficient_evidence": "a claim stronger than the evidence shown (overreach, causal from association, uncited or mis-cited support)",
+      "method_flaw": "the design/analysis itself cannot answer the question as done",
+      "reporting_gap": "the method may be fine but a required item is not reported",
+      "norm_issue": "academic-norm / compliance problem (declarations, ethics, consent, licensing, citation format, privacy)",
+      "suggestion": "advisory improvement, not a defect"
+    }
+  },
+  "evidence_and_boundaries": {
+    "manuscript_version": [
+      {
+        "source_id": "R17-A",
+        "role": "cited_source",
+        "file": "cited-first.json",
+        "title": "Example source. Cedar staff calibration",
+        "version": "A",
+        "n_paragraphs": 2,
+        "sha256_16": "df2e66502feeb57b"
+      },
+      {
+        "source_id": "R17-B",
+        "role": "cited_source",
+        "file": "cited-revised.json",
+        "title": "Example source. Cedar staff calibration",
+        "version": "B",
+        "n_paragraphs": 4,
+        "sha256_16": "52222930b1be538e"
+      },
+      {
+        "source_id": "CEDAR",
+        "role": "manuscript",
+        "file": "material.json",
+        "title": "Example manuscript. Corrected staff height at Cedar",
+        "n_paragraphs": 7,
+        "sha256_16": "c6c3c76df165bc6c"
+      }
+    ],
+    "distinction": {
+      "errors_and_inconsistencies": [
+        "F01"
+      ],
+      "insufficient_evidence": [
+        "F02"
+      ],
+      "method_and_reporting": [],
+      "norm_issues": [],
+      "suggestions": []
+    },
+    "evidence_index": [
+      {
+        "finding": "F01",
+        "locator": "M2#s2 §Methods",
+        "quote": "The applied instrument offset was +0.8 mm [1].",
+        "quote_check": "verbatim"
+      },
+      {
+        "finding": "F02",
+        "locator": "M4#s1 §Discussion",
+        "quote": "The check established stability in both dry and rainy conditions at Cedar [1, 2].",
+        "quote_check": "verbatim"
+      }
+    ],
+    "pending_review": [
+      {
+        "kind": "check",
+        "id": "CM3",
+        "title": "Entry metadata complete and consistent (authors, year, title, journal, volume/pages, DOI)",
+        "why": "M6 matches issue B. Obtain R18 to check its metadata."
+      }
+    ],
+    "material_limits": [],
+    "citation_ledger": [
+      {
+        "id": "L01",
+        "pid": "M2",
+        "quote": "The field team checked the Cedar staff in dry weather [1].",
+        "refs": "[1]",
+        "reference_entry": "M6, R17 issue B",
+        "support": "supported",
+        "cited_passage": {
+          "source_id": "R17-B",
+          "pid": "D1",
+          "quote": "The Cedar staff was checked in dry weather.",
+          "quote_check": "matched",
+          "file": "cited-revised.json",
+          "version": "B",
+          "page": null,
+          "sentence": 1
+        },
+        "note": "The location and conditions match.",
+        "sentence": 1,
+        "page": null,
+        "quote_check": "verbatim"
+      },
+      {
+        "id": "L02",
+        "pid": "M2",
+        "quote": "The applied instrument offset was +0.8 mm [1].",
+        "refs": "[1]",
+        "reference_entry": "M6, R17 issue B",
+        "support": "not_supported",
+        "cited_passage": {
+          "source_id": "R17-B",
+          "pid": "D2",
+          "quote": "The instrument offset was −0.8 mm.",
+          "quote_check": "matched",
+          "file": "cited-revised.json",
+          "version": "B",
+          "page": null,
+          "sentence": 1
+        },
+        "note": "The earlier issue has the same paragraph number and the opposite sign. See F01.",
+        "sentence": 2,
+        "page": null,
+        "quote_check": "verbatim"
+      },
+      {
+        "id": "L03",
+        "pid": "M4",
+        "quote": "The check established stability in both dry and rainy conditions at Cedar [1, 2].",
+        "refs": "[1]",
+        "reference_entry": "M6, R17 issue B",
+        "support": "partially_supported",
+        "cited_passage": {
+          "source_id": "R17-B",
+          "pid": "D4",
+          "quote": "The dry-weather check met the 1.0 mm absolute offset criterion. The survey did not assess rainy conditions.",
+          "quote_check": "matched",
+          "file": "cited-revised.json",
+          "version": "B",
+          "page": null,
+          "sentence": 1
+        },
+        "note": "Only the dry-weather part is documented.",
+        "sentence": 1,
+        "page": null,
+        "quote_check": "verbatim"
+      },
+      {
+        "id": "L04",
+        "pid": "M4",
+        "quote": "The check established stability in both dry and rainy conditions at Cedar [1, 2].",
+        "refs": "[2]",
+        "reference_entry": "M7, R18",
+        "support": "undeterminable",
+        "note": "Request the Cedar observations and dates from R18. Its title cannot establish seasonal coverage.",
+        "sentence": 1,
+        "page": null,
+        "quote_check": "verbatim"
+      }
+    ]
+  },
+  "result_status": {
+    "overall": "completed",
+    "reason": "every checklist item has a status; every quote located verbatim",
+    "pass": [
+      "CM1",
+      "CM2",
+      "CM4",
+      "SR3",
+      "AN1",
+      "AN2"
+    ],
+    "issue": [
+      "CS1",
+      "CS2",
+      "SR2",
+      "EL1",
+      "NC1",
+      "AC1"
+    ],
+    "needs_review": [
+      "CM3"
+    ],
+    "not_applicable": [
+      "CS3",
+      "SR1",
+      "EL2",
+      "NC2",
+      "NC3",
+      "AC2",
+      "AN3"
+    ],
+    "not_checked": [],
+    "checklist": [
+      {
+        "check_id": "CS1",
+        "facet": "CS",
+        "facet_name": "Citation support",
+        "item": "Key citing sentences judged: supported / partially_supported / not_supported / undeterminable",
+        "status": "issue",
+        "findings": [
+          "F01"
+        ],
+        "note": "The applied sign conflicts with R17-B D2. The R18 comparison awaits its source.",
+        "loc": ""
+      },
+      {
+        "check_id": "CS2",
+        "facet": "CS",
+        "facet_name": "Citation support",
+        "item": "Statements that overreach the cited scope (population, design, magnitude, certainty)",
+        "status": "issue",
+        "findings": [
+          "F02"
+        ],
+        "note": "M4 extends the check to rainy conditions.",
+        "loc": ""
+      },
+      {
+        "check_id": "CS3",
+        "facet": "CS",
+        "facet_name": "Citation support",
+        "item": "Secondary citations, or own-result statements resting on someone else's citation",
+        "status": "not_applicable",
+        "findings": [],
+        "note": "No secondary quotation chain is given.",
+        "loc": ""
+      },
+      {
+        "check_id": "CM1",
+        "facet": "CM",
+        "facet_name": "Citation mapping and metadata",
+        "item": "Every in-text marker resolves to a reference entry",
+        "status": "pass",
+        "findings": [],
+        "note": "The markers in M2 and M4 resolve to M6 and M7.",
+        "loc": ""
+      },
+      {
+        "check_id": "CM2",
+        "facet": "CM",
+        "facet_name": "Citation mapping and metadata",
+        "item": "Reference entries that are never cited",
+        "status": "pass",
+        "findings": [],
+        "note": "M2 cites entry 1 and M4 cites entries 1 and 2.",
+        "loc": ""
+      },
+      {
+        "check_id": "CM3",
+        "facet": "CM",
+        "facet_name": "Citation mapping and metadata",
+        "item": "Entry metadata complete and consistent (authors, year, title, journal, volume/pages, DOI)",
+        "status": "needs_review",
+        "findings": [],
+        "note": "M6 matches issue B. Obtain R18 to check its metadata.",
+        "loc": ""
+      },
+      {
+        "check_id": "CM4",
+        "facet": "CM",
+        "facet_name": "Citation mapping and metadata",
+        "item": "One consistent citation style in text and list",
+        "status": "pass",
+        "findings": [],
+        "note": "Numeric markers in M2 and M4 correspond to the numbered list.",
+        "loc": ""
+      },
+      {
+        "check_id": "SR1",
+        "facet": "SR",
+        "facet_name": "Source reliability and version",
+        "item": "Preprints, in-press, unpublished data or personal communications used as support",
+        "status": "not_applicable",
+        "findings": [],
+        "note": "M6 and M7 list technical reports.",
+        "loc": ""
+      },
+      {
+        "check_id": "SR2",
+        "facet": "SR",
+        "facet_name": "Source reliability and version",
+        "item": "Retraction / correction / version notes visible in the material",
+        "status": "issue",
+        "findings": [
+          "F01"
+        ],
+        "note": "M6 cites the correction and M2 uses the superseded sign.",
+        "loc": ""
+      },
+      {
+        "check_id": "SR3",
+        "facet": "SR",
+        "facet_name": "Source reliability and version",
+        "item": "Factual statements with no source at all ('it is well known...')",
+        "status": "pass",
+        "findings": [],
+        "note": "M2 locates the external offset and gives the one recorded observation.",
+        "loc": ""
+      },
+      {
+        "check_id": "EL1",
+        "facet": "EL",
+        "facet_name": "Evidence location",
+        "item": "Each abstract/conclusion fact traceable to a result, table or figure location",
+        "status": "issue",
+        "findings": [
+          "F01"
+        ],
+        "note": "M1 follows the sign error in M2 and M3.",
+        "loc": ""
+      },
+      {
+        "check_id": "EL2",
+        "facet": "EL",
+        "facet_name": "Evidence location",
+        "item": "Figures/tables referred to in the text exist and say what the text says",
+        "status": "not_applicable",
+        "findings": [],
+        "note": "No figures or tables are referenced.",
+        "loc": ""
+      },
+      {
+        "check_id": "NC1",
+        "facet": "NC",
+        "facet_name": "Numeric and statistical consistency",
+        "item": "Numbers agree across abstract, text, tables and captions",
+        "status": "issue",
+        "findings": [
+          "F01"
+        ],
+        "note": "M1 and M3 agree with each other but propagate the same offset error.",
+        "loc": ""
+      },
+      {
+        "check_id": "NC2",
+        "facet": "NC",
+        "facet_name": "Numeric and statistical consistency",
+        "item": "Sample sizes and percentages arithmetically consistent",
+        "status": "not_applicable",
+        "findings": [],
+        "note": "M2 has one height and no aggregate percentage.",
+        "loc": ""
+      },
+      {
+        "check_id": "NC3",
+        "facet": "NC",
+        "facet_name": "Numeric and statistical consistency",
+        "item": "Significance wording matches the reported p values / CIs",
+        "status": "not_applicable",
+        "findings": [],
+        "note": "No significance tests are claimed.",
+        "loc": ""
+      },
+      {
+        "check_id": "AC1",
+        "facet": "AC",
+        "facet_name": "Argument chain",
+        "item": "Conclusion jumps or generalisation beyond the evidence",
+        "status": "issue",
+        "findings": [
+          "F02"
+        ],
+        "note": "M4 calls for evidence of stability in rainy conditions.",
+        "loc": ""
+      },
+      {
+        "check_id": "AC2",
+        "facet": "AC",
+        "facet_name": "Argument chain",
+        "item": "Causal claims built on associational evidence or missing controls",
+        "status": "not_applicable",
+        "findings": [],
+        "note": "The note reports a correction rather than a causal effect.",
+        "loc": ""
+      },
+      {
+        "check_id": "AN1",
+        "facet": "AN",
+        "facet_name": "Academic norms",
+        "item": "Data/code availability statement",
+        "status": "pass",
+        "findings": [],
+        "note": "M5 directs readers to the observation and arithmetic in M2 and M3.",
+        "loc": ""
+      },
+      {
+        "check_id": "AN2",
+        "facet": "AN",
+        "facet_name": "Academic norms",
+        "item": "Ethics, competing interests and funding statements",
+        "status": "pass",
+        "findings": [],
+        "note": "M5 declares funding and competing interests. The observation concerns a survey staff.",
+        "loc": ""
+      },
+      {
+        "check_id": "AN3",
+        "facet": "AN",
+        "facet_name": "Academic norms",
+        "item": "Authorship / duplicate-publication signals visible in the material",
+        "status": "not_applicable",
+        "findings": [],
+        "note": "No reuse or authorship dispute is asserted in the supplied note.",
+        "loc": ""
+      }
+    ]
+  },
+  "status_reason": "every checklist item has a status; every quote located verbatim",
+  "uncertainties": [
+    {
+      "type": "needs_review",
+      "kind": "check",
+      "id": "CM3",
+      "title": "Entry metadata complete and consistent (authors, year, title, journal, volume/pages, DOI)",
+      "why": "M6 matches issue B. Obtain R18 to check its metadata."
+    },
+    {
+      "type": "scope",
+      "detail": "Judged only from the supplied material; cited papers that were not supplied are not read, so citation-support judgements about them rely on the reference entry and the citing sentence and are marked needs_review."
+    },
+    {
+      "type": "scope",
+      "detail": "Figures are images the model cannot view; figure content is judged from captions and text only."
+    },
+    {
+      "type": "scope",
+      "detail": "Retraction/correction status and journal policies are not looked up online; only what the material states is used."
+    },
+    {
+      "type": "scope",
+      "detail": "Out of scope: language polishing, translation, plagiarism/similarity checking, typesetting, re-analysis of raw data."
+    }
+  ],
+  "run_record": {
+    "kit": "review-kit 1.1.0",
+    "profile": "review-01",
+    "finalized_at": "2026-12-13T05:56:49Z",
+    "seconds_since_ingest": 59,
+    "validation": {
+      "errors": [],
+      "warnings": [],
+      "auto_corrections": []
+    },
+    "method": "ingest.py (located paragraphs) -> scan.py (deterministic candidates) -> agent reads the manuscript and records findings/checks -> finalize.py (verbatim quote location, absence grep, enum normalisation, checklist completion, contract mapping)"
+  },
+  "deliverables": {
+    "report_markdown": "/app/output/review_report.md",
+    "findings_csv": "/app/output/findings.csv",
+    "checklist_csv": "/app/output/checklist.csv",
+    "validation": "/app/output/review_checks.json",
+    "citation_ledger_csv": "/app/output/citation_ledger.csv"
+  }
+}

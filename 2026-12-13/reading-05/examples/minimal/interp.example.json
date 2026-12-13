@@ -1,0 +1,8 @@
+{"summary": "SYNTHETIC EXAMPLE. Eq (1) is the small-deflection cantilever formula; all five symbols are defined in EX01-P001; re-computation with the stated values gives 2.60 mm, consistent with the reported 2.6 mm.",
+ "formulas": [{"fid": "F01", "meaning": "Tip deflection of a cantilever under a tip load.",
+   "variables": [{"symbol": "\\delta", "definition": "tip deflection of the cantilever", "unit": "not stated (mm in EX01-P002)", "value_or_range": "2.6 mm measured at P = 100 N", "source_id": "EX01-P001", "quote": "the tip deflection of the cantilever is δ", "basis": "original_definition"}],
+   "derivation": [{"step": 1, "statement": "Euler-Bernoulli beam with a point load at the free end; integrating the curvature EI w'' = P(L - x) twice with w(0) = w'(0) = 0 gives w(L) = PL^3/(3EI).", "justification": "standard beam theory, not shown in the source", "assumptions": "linear elasticity, small deflections", "depends_on": ["F01"], "source_id": "EX01-P001", "quote": "Assuming linear elasticity and small deflections", "basis": "common_knowledge"}],
+   "assumptions_and_limits": ["linear elasticity and small deflections (EX01-P001)", "clamped root, point load at the tip (implied by 'tip load')"],
+   "numeric_check_ids": ["N1", "U1"]}],
+ "claims": [{"kind": "numeric_check", "statement": "The stated values reproduce the measured deflection of 2.6 mm (computed 2.60 mm).", "evidence": "the measured deflection was 2.6 mm", "source_id": "EX01-P002", "location": "Results", "basis": "original_definition"}],
+ "uncertainties": [{"item": "boundary condition", "type": "not_reported", "detail": "the clamping condition is implied, not stated", "source_id": "EX01-P001"}]}

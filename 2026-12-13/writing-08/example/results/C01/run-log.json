@@ -1,0 +1,32 @@
+{
+  "case_id": "C01",
+  "mode": "audit",
+  "input": "example/C01/input.json",
+  "material_version": "1.0",
+  "model": "none (re-compilation of an archived worksheet)",
+  "tools": [
+    "shell",
+    "python3 scripts/scan.py",
+    "python3 scripts/build.py"
+  ],
+  "network_used": false,
+  "network_policy": "offline_materials_only",
+  "started_at": "2026-12-04T12:28:27+00:00",
+  "finished_at": "2026-12-04T12:28:27+00:00",
+  "human_revisions": [],
+  "actor": "skill (automatic)",
+  "counts": {
+    "collected": 6,
+    "pending": 1,
+    "evidence": 13,
+    "changes": 8,
+    "independent_works": 2,
+    "target_term_count": 6
+  },
+  "checks_open": [],
+  "known_limitations": [
+    "Coverage is restricted to supplied excerpts for Descriptive statistics for scientific reports. Language editions of one work supply parallel usage.",
+    "Re-compiled offline with scripts/build.py from the archived decision worksheet of the previous release (no model call in this compilation)."
+  ],
+  "unfinished": []
+}

@@ -1,0 +1,4 @@
+slide,role,title,claim,sources,figures_tables,unverified_numbers,layout
+1,title,<paper title as printed>,<paper title as printed>,p.1,,,Title Slide
+2,motivation,<problem stated as a claim>,<one-sentence claim>,Sec. 1 (p.1) | Abstract (p.1),,,Title and Content
+3,result,<finding with its number>,<finding with number and condition>,Fig. N (p.P) | Sec. S (p.P),Fig. N,,Two Content

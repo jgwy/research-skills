@@ -1,0 +1,20 @@
+{
+ "source_id": "SYN-A",
+ "paragraphs": [
+  {
+   "paragraph_id": "A-P001",
+   "section": "Abstract",
+   "text": "We tested coating W1 on 12 steel plates using the salt spray test (SST). Coating W1 reduced the corrosion rate from 0.42 to 0.18 mm/year (p = 0.01)."
+  },
+  {
+   "paragraph_id": "A-P002",
+   "section": "Methods",
+   "text": "The corrosion rate (CR) was measured by mass loss after 500 h of salt spray exposure at 35 °C."
+  },
+  {
+   "paragraph_id": "A-P003",
+   "section": "Discussion",
+   "text": "Previous work reported that thicker coatings may delay pitting [4]. Our plates were not tested beyond 500 h."
+  }
+ ]
+}

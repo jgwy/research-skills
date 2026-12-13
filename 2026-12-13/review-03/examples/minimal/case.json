@@ -1,0 +1,19 @@
+{
+ "case_id": "EXAMPLE-01",
+ "topic_title": "EXAMPLE ONLY - invented manuscript for demonstrating the interface",
+ "task_instruction": "Review the supplied manuscript and return located findings with severity and revision. Use only the supplied material.",
+ "output_contract": {
+  "case_id": "keep as given",
+  "status": "completed|partial|input_error",
+  "review_report": "itemised findings: location, severity, revision",
+  "evidence_and_boundaries": "manuscript quotes, evidence and pending-review items",
+  "result_status": "pass / issue / needs_review / not_checked items"
+ },
+ "supplied_files": [
+  "material.json"
+ ],
+ "source": {
+  "paper_id": "EX",
+  "title": "EXAMPLE: Fast charging and capacity fade of pouch cells in a bench test (invented)"
+ }
+}

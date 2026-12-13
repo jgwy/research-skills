@@ -1,0 +1,32 @@
+{
+  "library_version": "editorial-intake-1",
+  "terms": [
+    {
+      "term_id": "S-01",
+      "zh": "众数",
+      "en": "mode",
+      "subfield": "Descriptive statistics",
+      "definition": "Most frequent observation.",
+      "usage_boundary": "An unqualified draft says ties raise an error.",
+      "aliases": [],
+      "status": "collected",
+      "evidence_ids": [
+        "Q1"
+      ]
+    },
+    {
+      "term_id": "F-01",
+      "zh": "文件打开模式",
+      "en": "mode",
+      "subfield": "File I/O",
+      "definition": "An argument describing how a file is opened.",
+      "usage_boundary": "Only the open function.",
+      "aliases": [],
+      "status": "collected",
+      "evidence_ids": [
+        "Q2"
+      ]
+    }
+  ],
+  "provenance": "Constructed intake of two ambiguous terms for reassessment in the Python 3.13 edition."
+}

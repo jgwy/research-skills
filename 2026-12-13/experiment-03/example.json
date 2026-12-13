@@ -1,0 +1,18 @@
+{
+  "available_minutes": 30,
+  "maximum_standard_uncertainty": 0.6,
+  "shared_standard_uncertainty": 0.3,
+  "settings": [
+    {
+      "id": "normal",
+      "repeatability_sd": 1,
+      "setup_minutes": 2,
+      "minutes_per_independent_unit": 5,
+      "independent_counts": [
+        1,
+        4
+      ],
+      "source": "illustrative calibration record"
+    }
+  ]
+}

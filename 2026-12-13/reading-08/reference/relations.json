@@ -1,0 +1,348 @@
+{
+ "vocabulary": "npkit relation vocabulary",
+ "version": "1.4.0",
+ "namespace": "http://purl.org/nanopub/temp/npkit/rel/",
+ "note": "Local, controlled predicate list for assertion graphs. 'close_match' entries are informative pointers to public ontology terms with the same meaning (documentation only; the exports use the local rel: namespace). has_value objects are exported as literals. Direction is always subject -> object as written in the definition.",
+ "groups": {
+  "effect": "the subject is manipulated (treatment, dose, process step) and the object is the measured outcome",
+  "causal": "explicit causal claim; requires a design that supports causation (controlled experiment, randomisation) or an explicit author causal statement marked as interpretation",
+  "association": "observational co-variation without manipulation (cross-sectional, cohort, correlation)",
+  "comparison": "two groups/conditions/materials compared on one measure (put the measure in qualifiers.measure)",
+  "measurement": "a quantity of an entity takes a value (put value and unit in qualifiers)",
+  "model": "a model, theory or method output related to data",
+  "structure": "composition, membership, location, classification",
+  "method": "purpose, capability or requirement of a method, instrument or material",
+  "detection": "presence or absence of an entity in a sample or condition"
+ },
+ "relations": [
+  {
+   "id": "increases",
+   "group": "effect",
+   "causal": true,
+   "definition": "manipulating the subject raises the object (outcome) relative to a control or lower level",
+   "inverse": "decreases"
+  },
+  {
+   "id": "decreases",
+   "group": "effect",
+   "causal": true,
+   "definition": "manipulating the subject lowers the object (outcome) relative to a control or lower level",
+   "inverse": "increases"
+  },
+  {
+   "id": "no_effect_on",
+   "group": "effect",
+   "causal": true,
+   "definition": "manipulating the subject produced no detectable change in the object under the stated conditions (state the test and power limits in qualifiers)"
+  },
+  {
+   "id": "causes",
+   "group": "causal",
+   "causal": true,
+   "definition": "the subject brings about the object; use only when the source states causation with supporting design"
+  },
+  {
+   "id": "prevents",
+   "group": "causal",
+   "causal": true,
+   "definition": "the subject stops or reduces the occurrence of the object; same evidential bar as causes"
+  },
+  {
+   "id": "mediates",
+   "group": "causal",
+   "causal": true,
+   "definition": "the subject is the mechanism or intermediate through which an effect on the object occurs"
+  },
+  {
+   "id": "positively_associated_with",
+   "group": "association",
+   "causal": false,
+   "definition": "higher subject goes with higher object in observational data"
+  },
+  {
+   "id": "negatively_associated_with",
+   "group": "association",
+   "causal": false,
+   "definition": "higher subject goes with lower object in observational data"
+  },
+  {
+   "id": "associated_with",
+   "group": "association",
+   "causal": false,
+   "definition": "statistical association without a reported direction"
+  },
+  {
+   "id": "not_associated_with",
+   "group": "association",
+   "causal": false,
+   "definition": "no statistically significant association was found under the stated analysis (absence of evidence, not evidence of absence)"
+  },
+  {
+   "id": "higher_than",
+   "group": "comparison",
+   "causal": false,
+   "definition": "the subject (group/condition/material) has a higher value than the object on qualifiers.measure"
+  },
+  {
+   "id": "lower_than",
+   "group": "comparison",
+   "causal": false,
+   "definition": "the subject has a lower value than the object on qualifiers.measure"
+  },
+  {
+   "id": "similar_to",
+   "group": "comparison",
+   "causal": false,
+   "definition": "no meaningful or significant difference between subject and object on qualifiers.measure"
+  },
+  {
+   "id": "has_value",
+   "group": "measurement",
+   "causal": false,
+   "definition": "the subject (a quantity of an entity) takes the value in the object; repeat value and unit in qualifiers",
+   "close_match": "http://semanticscience.org/resource/SIO_000300"
+  },
+  {
+   "id": "predicts",
+   "group": "model",
+   "causal": false,
+   "definition": "the subject (model/theory/score) predicts or estimates the object"
+  },
+  {
+   "id": "agrees_with",
+   "group": "model",
+   "causal": false,
+   "definition": "the subject (prediction, model, measurement) is consistent with the object (data, other measurement) within stated tolerance"
+  },
+  {
+   "id": "disagrees_with",
+   "group": "model",
+   "causal": false,
+   "definition": "the subject is inconsistent with the object (state the size of the discrepancy)"
+  },
+  {
+   "id": "contains",
+   "group": "structure",
+   "causal": false,
+   "definition": "the subject (sample, material, fraction) contains the object (component)"
+  },
+  {
+   "id": "part_of",
+   "group": "structure",
+   "causal": false,
+   "definition": "the subject is a part of the object",
+   "close_match": "http://purl.obolibrary.org/obo/BFO_0000050"
+  },
+  {
+   "id": "has_part",
+   "group": "structure",
+   "causal": false,
+   "definition": "the object is a part of the subject",
+   "close_match": "http://purl.obolibrary.org/obo/BFO_0000051"
+  },
+  {
+   "id": "is_a",
+   "group": "structure",
+   "causal": false,
+   "definition": "the subject is an instance or subtype of the object class"
+  },
+  {
+   "id": "detected_in",
+   "group": "detection",
+   "causal": false,
+   "definition": "the subject (signal, species, compound) was observed in the object (sample/condition)"
+  },
+  {
+   "id": "not_detected_in",
+   "group": "detection",
+   "causal": false,
+   "definition": "the subject was not observed in the object (state the detection limit if reported)"
+  },
+  {
+   "id": "used_for",
+   "group": "method",
+   "causal": false,
+   "definition": "the subject (method, instrument, reagent) is used to do or measure the object"
+  },
+  {
+   "id": "enables",
+   "group": "method",
+   "causal": false,
+   "definition": "the subject (method, design) makes the object (capability, measurement) possible"
+  },
+  {
+   "id": "improves",
+   "group": "method",
+   "causal": true,
+   "definition": "the subject (method, change) improves the object (performance metric) relative to a stated baseline"
+  },
+  {
+   "id": "uses",
+   "group": "method",
+   "causal": false,
+   "definition": "the subject (method, model, study, analysis) uses or is built from the object (data, input, component, material); implies no necessity"
+  },
+  {
+   "id": "requires",
+   "group": "method",
+   "causal": false,
+   "definition": "the source states that the subject needs the object (need/require/must/necessary/only if); a reported use of data, inputs or components is `uses`, not `requires`"
+  },
+  {
+   "id": "has_limitation",
+   "group": "structure",
+   "causal": false,
+   "definition": "the subject (study, method, result) has the limitation or open question in the object, as stated by the authors"
+  },
+  {
+   "id": "has_property",
+   "group": "structure",
+   "causal": false,
+   "definition": "the subject has the qualitative property in the object (use has_value for numbers)"
+  },
+  {
+   "id": "no_significant_difference",
+   "group": "comparison",
+   "causal": false,
+   "definition": "the reported statistical comparison did not detect a difference; qualifiers retain tested measure, comparator, estimate and uncertainty; this makes no equivalence claim"
+  },
+  {
+   "id": "no_detected_association",
+   "group": "association",
+   "causal": false,
+   "definition": "the reported analysis did not detect an association under its stated conditions; qualifiers retain the estimate, interval and test"
+  },
+  {
+   "id": "compared_with",
+   "group": "comparison",
+   "causal": false,
+   "definition": "the source explicitly compares the subject and object; direction or agreement is not asserted unless separately stated; qualifiers identify measure and setting"
+  },
+  {
+   "id": "provides_basis_for",
+   "group": "method",
+   "causal": false,
+   "definition": "the subject supplies a basis or groundwork for the object; this does not claim the intended capability has already been demonstrated"
+  },
+  {
+   "id": "sufficient_for",
+   "group": "method",
+   "causal": false,
+   "definition": "the subject is enough for the object under the stated conditions; this does not claim necessity or a unique minimum"
+  },
+  {
+   "id": "consistent_with",
+   "group": "comparison",
+   "causal": false,
+   "definition": "the subject's measured or predicted value is statistically consistent with the object (e.g. consistent with zero within uncertainty); weaker than an established absence or equality"
+  }
+ ],
+ "cue_words": {
+  "association_en": [
+   "associat",
+   "correlat",
+   "linked",
+   "relationship",
+   "cross-sectional",
+   "odds ratio",
+   "related to"
+  ],
+  "association_zh": [
+   "相关",
+   "关联",
+   "联系"
+  ],
+  "causal_en": [
+   "cause",
+   "caused",
+   "causes",
+   "leads to",
+   "led to",
+   "results in",
+   "resulted in",
+   "due to",
+   "induce",
+   "drives",
+   "effect of",
+   "because"
+  ],
+  "causal_zh": [
+   "导致",
+   "引起",
+   "造成",
+   "致使",
+   "因果"
+  ],
+  "hedge_en": [
+   "may",
+   "might",
+   "could",
+   "suggest",
+   "possibly",
+   "possible",
+   "likely",
+   "appear",
+   "seems",
+   "presumably",
+   "potential",
+   "putative",
+   "hypothes",
+   "speculat",
+   "indicate"
+  ],
+  "hedge_zh": [
+   "可能",
+   "或许",
+   "推测",
+   "提示",
+   "似乎",
+   "也许",
+   "假设"
+  ],
+  "negation_en": [
+   "not",
+   "no ",
+   "none",
+   "neither",
+   "nor",
+   "without",
+   "absence",
+   "lack",
+   "failed to",
+   "unable",
+   "insignificant",
+   "non-significant",
+   "nonsignificant"
+  ],
+  "negation_zh": [
+   "不",
+   "未",
+   "无",
+   "没有",
+   "非"
+  ],
+  "necessity_en": [
+   "require",
+   "requires",
+   "required",
+   "need",
+   "needs",
+   "needed",
+   "must",
+   "necessary",
+   "necessarily",
+   "essential",
+   "only if",
+   "depends on",
+   "depend on",
+   "prerequisite"
+  ],
+  "necessity_zh": [
+   "需要",
+   "必须",
+   "必要",
+   "依赖",
+   "前提"
+  ]
+ }
+}

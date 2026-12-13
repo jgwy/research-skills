@@ -1,0 +1,204 @@
+{
+ "_comment": "EXAMPLE SHAPE ONLY: every value below is an invented placeholder. Replace all of it with the case's own content and locators.",
+ "summary": "One-paragraph answer: final plan in one line, ledger cost and makespan, what was wrong with each candidate version, top risk, what must be confirmed.",
+ "status": {
+  "state": "complete",
+  "reason": "all contract fields answered from inputs; 2 confirmation items open"
+ },
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "Treatment A raises response R by >= 20 % vs control",
+   "null": "no difference",
+   "test": "two-sided Welch t-test, alpha 0.05, n = 3 independent batches",
+   "source": "source.pdf p<n>",
+   "quote": "<5-25 words copied exactly>"
+  }
+ ],
+ "variables": [
+  {
+   "name": "temp_C",
+   "role": "independent",
+   "operational_definition": "set point of instrument Z",
+   "measurement": "built-in sensor",
+   "unit": "C",
+   "levels_or_range": [
+    40,
+    50,
+    60
+   ],
+   "source": "ranges.json:$.temp_C"
+  },
+  {
+   "name": "R",
+   "role": "dependent",
+   "operational_definition": "...",
+   "measurement": "...",
+   "unit": "...",
+   "levels_or_range": "...",
+   "source": "..."
+  },
+  {
+   "name": "batch",
+   "role": "confounder",
+   "operational_definition": "material lot",
+   "measurement": "lot id",
+   "unit": "-",
+   "levels_or_range": "3 lots",
+   "source": "..."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "type": "negative",
+   "what_it_rules_out": "signal without treatment",
+   "implementation": "...",
+   "source": "..."
+  }
+ ],
+ "steps": [
+  {
+   "id": "S1",
+   "action": "...",
+   "equipment_or_material": "instrument id from contract",
+   "parameters": "temp_C 50 C, 4 h",
+   "duration": "4 h",
+   "depends_on": [],
+   "parallel_with": [],
+   "source": "terms.json:$.equipment[<i>]"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "temp_C",
+   "value": 50,
+   "unit": "C",
+   "allowed_domain": "[40, 50, 60]",
+   "basis": "contract",
+   "out_of_range_action": "abort run, re-calibrate",
+   "source": "ranges.json:$.temp_C"
+  }
+ ],
+ "resources": [
+  {
+   "item": "instrument Z",
+   "spec": "range from contract",
+   "qty": "6 h",
+   "status": "bookable",
+   "substitutable": "no",
+   "source": "terms.json:$.equipment[<i>]"
+  }
+ ],
+ "readouts": [
+  {
+   "readout": "R",
+   "method": "...",
+   "acceptance_criterion": "CV of replicates <= 10 %",
+   "decision": "repeat condition if CV > 10 %",
+   "source": "source.pdf p<n>"
+  }
+ ],
+ "schedule": [
+  {
+   "day": "1 (Mon)",
+   "actions": "order reagent pack; prepare batch 1",
+   "instrument_hours": {
+    "INSTR-1": 0
+   },
+   "labor_h": 3,
+   "waiting_for": "reagent pack (lead 3 d, usable day 4)",
+   "source": "plan_ledger.md"
+  },
+  {
+   "day": "4 (Thu)",
+   "actions": "runs 1-3 (batch 1-3, treatment A) on instrument Z",
+   "instrument_hours": {
+    "INSTR-1": 6
+   },
+   "labor_h": 6,
+   "waiting_for": "",
+   "source": "plan_ledger.md"
+  }
+ ],
+ "time_cost": {
+  "final_plan_id": "FINAL",
+  "total_cost": "<from ledger>",
+  "makespan": "<from ledger>",
+  "ledger": "plan_ledger.md",
+  "note": "parallel steps and booking windows as computed"
+ },
+ "revision": [
+  {
+   "version": "v1",
+   "issue": "parameter outside finite domain",
+   "evidence": "draft_A.md L<n> vs ranges.json",
+   "fix_in_final": "nearest allowed value",
+   "source": "plan_ledger.md"
+  }
+ ],
+ "basis": [
+  {
+   "design_choice": "...",
+   "basis": "source",
+   "source": "source.pdf p<n>"
+  }
+ ],
+ "risks": [
+  {
+   "failure_mode": "no signal above blank",
+   "detection_criterion": "readout < 3x blank SD in the first run",
+   "consequence": "day 1-2 lost",
+   "mitigation": "include positive control in run 1",
+   "stop_loss": "stop after 2 failed runs",
+   "fallback": "switch to the alternative readout named in the source",
+   "source": "source.pdf p<n>"
+  }
+ ],
+ "confirmations": [
+  {
+   "item": "hazard assessment of reagent X",
+   "type": "safety",
+   "why": "inputs give no SDS",
+   "owner_role": "lab safety officer",
+   "blocking": true,
+   "source": "stores.csv L<n>"
+  }
+ ],
+ "assumptions": [
+  {
+   "assumption": "contract prices are planning values, not quotes",
+   "impact": "totals change if real quotes differ",
+   "source": "case.json:$.notes"
+  }
+ ],
+ "uncertainty": [
+  {
+   "item": "response at untested settings",
+   "why": "only nearest measured point available",
+   "effect": "+/- one domain step"
+  }
+ ],
+ "missing_information": [
+  {
+   "item": "price of item Y",
+   "needed_for": "total cost",
+   "how_to_obtain": "ask facility manager",
+   "source": "rates.csv (absent)"
+  }
+ ],
+ "change_log": [
+  {
+   "version": "answer-1",
+   "change": "first complete answer",
+   "reason": "ledger computed"
+  }
+ ],
+ "contract": {
+  "<output_contract field>": [
+   "<section>",
+   "<section>"
+  ],
+  "<another field>": "<section>"
+ }
+}

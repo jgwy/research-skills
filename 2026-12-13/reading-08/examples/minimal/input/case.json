@@ -1,0 +1,23 @@
+{
+ "case_id": "EXAMPLE-NOT-A-TEST-CASE",
+ "topic_title": "Nanopublication (synthetic example)",
+ "source": {
+  "paper_id": "EX-PAPER",
+  "title": "A fictional field trial of mulch type and soil moisture (SYNTHETIC EXAMPLE)",
+  "doi": null
+ },
+ "task_instruction": "Synthetic example only. Split the key conclusions into atomic assertions, bind each to minimal verbatim evidence with paragraph ids, record provenance and export a machine-readable structure.",
+ "output_contract": {
+  "case_id": "keep",
+  "status": "answered|partial|insufficient_evidence|input_error",
+  "result": "main result",
+  "claims": "each key conclusion with kind, evidence, source_id, location",
+  "uncertainties": "not reported, undeterminable, conflicts, human review"
+ },
+ "organizer_supplied_scope": {
+  "required_paragraph_ids": [
+   "EX-P001",
+   "EX-P004"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "mode-maintenance",
+  "title": "Disambiguate mode in a cross-disciplinary lab manual",
+  "domain": "Scientific computing",
+  "subfield": "Quantitative methods and file handling",
+  "mode": "maintain",
+  "material_version": "Python 3.13.18",
+  "network_policy": "offline_materials_only",
+  "scope": [
+    "statistics.mode",
+    "builtins.open(mode)"
+  ],
+  "source_index": "sources.json",
+  "existing_library": "intake.json",
+  "evidence_file": "old-evidence.json",
+  "output_directory": "outputs/mode-maintenance",
+  "change_requests": [
+    "Update the legacy tie rule.",
+    "Decide whether both English labels should share a single stable ID.",
+    "Determine whether the available text establishes the behavior of a distinct streaming-mode estimator."
+  ]
+}

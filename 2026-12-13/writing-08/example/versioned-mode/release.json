@@ -1,0 +1,469 @@
+{
+  "terms": {
+    "library_version": "maintenance-2",
+    "case_id": "mode-maintenance",
+    "subfield": "Quantitative methods and file handling",
+    "status_note": "collected = accepted by the compiler of this table; review_status is separate.",
+    "terms": [
+      {
+        "term_id": "S-01",
+        "zh": "众数",
+        "en": "mode",
+        "subfield": "Descriptive statistics",
+        "definition": "数据集中出现次数最多的值。",
+        "usage_boundary": "Python 3.13 的 statistics.mode 对并列最高频值返回最先遇到的值。旧版 3.7 的异常规则仅属于历史记录。",
+        "aliases": [],
+        "evidence_ids": [
+          "EV-S-01-02",
+          "EV-S-01-03",
+          "EV-S-01-04",
+          "EV-S-01-05"
+        ],
+        "status": "collected",
+        "status_reason": "The source edition changed; the statistical sense is independent of the I/O parameter.",
+        "review_status": "not_reviewed",
+        "rejected_evidence_ids": [
+          "Q1"
+        ]
+      },
+      {
+        "term_id": "F-01",
+        "zh": "文件打开模式",
+        "en": "mode",
+        "subfield": "File I/O",
+        "definition": "指定文件以何种方式打开的字符串参数。",
+        "usage_boundary": "仅用于 open 的接口。它不表达出现频率。",
+        "aliases": [],
+        "evidence_ids": [
+          "Q2",
+          "EV-F-01-02"
+        ],
+        "status": "collected",
+        "status_reason": "The shared form names an argument of a different function.",
+        "review_status": "not_reviewed"
+      }
+    ]
+  },
+  "pending": {
+    "library_version": "maintenance-2",
+    "terms": [
+      {
+        "term_id": "S-02",
+        "zh": "流式众数估计",
+        "en": "streaming mode estimator",
+        "subfield": "Quantitative methods and file handling",
+        "definition": "",
+        "usage_boundary": "",
+        "aliases": [],
+        "evidence_ids": [],
+        "status": "pending",
+        "status_reason": "The supplied sections discuss a batch statistic and file access. An algorithmic paper with a streaming definition and verified Chinese usage is still needed.",
+        "review_status": "not_reviewed"
+      }
+    ]
+  },
+  "evidence": {
+    "evidence": [
+      {
+        "evidence_id": "Q1",
+        "source_id": "OLD",
+        "excerpt_id": "old-tie",
+        "term_id": "S-01",
+        "quote": "if there is not exactly one most common value, StatisticsError is raised.",
+        "locator": "3.7 / statistics.mode",
+        "support_type": "usage_boundary",
+        "verification": "superseded_source",
+        "work_id": "stat-ref",
+        "concept_note": ""
+      },
+      {
+        "evidence_id": "EV-S-01-02",
+        "term_id": "S-01",
+        "source_id": "STAT-EN",
+        "work_id": "stat-ref",
+        "excerpt_id": "definition",
+        "quote": "the single most common data point from discrete or nominal data",
+        "locator": "statistics.mode / definition / https://docs.python.org/3.13/library/statistics.html#statistics.mode",
+        "original_excerpt_id": null,
+        "source_version": "3.13.18",
+        "superseded_by": null,
+        "support_type": "definition",
+        "concept_note": "Use the named function and edition to identify the sense.",
+        "verification": "verbatim"
+      },
+      {
+        "evidence_id": "EV-S-01-03",
+        "term_id": "S-01",
+        "source_id": "STAT-EN",
+        "work_id": "stat-ref",
+        "excerpt_id": "tie",
+        "quote": "returns the first one encountered in the data",
+        "locator": "statistics.mode / tie / https://docs.python.org/3.13/library/statistics.html#statistics.mode",
+        "original_excerpt_id": null,
+        "source_version": "3.13.18",
+        "superseded_by": null,
+        "support_type": "usage_boundary",
+        "concept_note": "Use the named function and edition to identify the sense.",
+        "verification": "verbatim"
+      },
+      {
+        "evidence_id": "EV-S-01-04",
+        "term_id": "S-01",
+        "source_id": "STAT-ZH",
+        "work_id": "stat-ref",
+        "excerpt_id": "definition",
+        "quote": "从离散或标称的 data 返回单个出现最多的数据点。",
+        "locator": "statistics.mode / definition / https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.mode",
+        "original_excerpt_id": null,
+        "source_version": "3.13.18",
+        "superseded_by": null,
+        "support_type": "definition",
+        "concept_note": "Use the named function and edition to identify the sense.",
+        "verification": "verbatim"
+      },
+      {
+        "evidence_id": "EV-S-01-05",
+        "term_id": "S-01",
+        "source_id": "STAT-ZH",
+        "work_id": "stat-ref",
+        "excerpt_id": "tie",
+        "quote": "如果存在具有相同频率的多个众数，则返回在 data 中遇到的第一个。",
+        "locator": "statistics.mode / tie / https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.mode",
+        "original_excerpt_id": null,
+        "source_version": "3.13.18",
+        "superseded_by": null,
+        "support_type": "usage_boundary",
+        "concept_note": "Use the named function and edition to identify the sense.",
+        "verification": "verbatim"
+      },
+      {
+        "evidence_id": "Q2",
+        "source_id": "FILE-EN",
+        "excerpt_id": "parameter",
+        "quote": "mode is an optional string that specifies the mode in which the file is opened.",
+        "term_id": "F-01",
+        "locator": "open / parameter / https://docs.python.org/3.13/library/functions.html#open",
+        "support_type": "definition",
+        "previous_excerpt_id": "prior-parameter-id",
+        "previous_locator": "legacy source-card loc. 1",
+        "verification": "relocated_in_source",
+        "work_id": "io-ref",
+        "concept_note": ""
+      },
+      {
+        "evidence_id": "EV-F-01-02",
+        "term_id": "F-01",
+        "source_id": "FILE-ZH",
+        "work_id": "io-ref",
+        "excerpt_id": "parameter",
+        "quote": "mode 是一个指明文件打开模式的可选字符串。",
+        "locator": "open / parameter / https://docs.python.org/zh-cn/3.13/library/functions.html#open",
+        "original_excerpt_id": null,
+        "source_version": "3.13.18",
+        "superseded_by": null,
+        "support_type": "definition",
+        "concept_note": "Use the named function and edition to identify the sense.",
+        "verification": "verbatim"
+      }
+    ]
+  },
+  "sources": {
+    "sources": [
+      {
+        "source_id": "OLD",
+        "work_id": "stat-ref",
+        "title": "statistics — Mathematical statistics functions — Python 3.7.17 documentation",
+        "language": "en",
+        "version": "3.7.17",
+        "url": "https://docs.python.org/3.7/library/statistics.html#statistics.mode",
+        "author": "Python Software Foundation and contributors",
+        "reading_scope": "Selected paragraphs in the named function entry; accessed on 2026-12-12.",
+        "excerpts": [
+          {
+            "excerpt_id": "old-tie",
+            "locator": "statistics.mode / old-tie / https://docs.python.org/3.7/library/statistics.html#statistics.mode",
+            "quote": "if there is not exactly one most common value, StatisticsError is raised."
+          }
+        ],
+        "cited_excerpt_ids": [
+          "old-tie"
+        ]
+      },
+      {
+        "source_id": "STAT-EN",
+        "work_id": "stat-ref",
+        "title": "statistics — Mathematical statistics functions — Python 3.13.18 documentation",
+        "language": "en",
+        "version": "3.13.18",
+        "url": "https://docs.python.org/3.13/library/statistics.html#statistics.mode",
+        "author": "Python Software Foundation and contributors",
+        "reading_scope": "Selected paragraphs in the named function entry; accessed on 2026-12-12.",
+        "excerpts": [
+          {
+            "excerpt_id": "tie",
+            "locator": "statistics.mode / tie / https://docs.python.org/3.13/library/statistics.html#statistics.mode",
+            "quote": "returns the first one encountered in the data"
+          },
+          {
+            "excerpt_id": "definition",
+            "locator": "statistics.mode / definition / https://docs.python.org/3.13/library/statistics.html#statistics.mode",
+            "quote": "the single most common data point from discrete or nominal data"
+          }
+        ],
+        "supersedes": [
+          "OLD"
+        ],
+        "cited_excerpt_ids": [
+          "definition",
+          "tie"
+        ]
+      },
+      {
+        "source_id": "STAT-ZH",
+        "work_id": "stat-ref",
+        "title": "statistics --- 数学统计函数 — Python 3.13.18 文档",
+        "language": "zh",
+        "version": "3.13.18",
+        "url": "https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.mode",
+        "author": "Python Software Foundation and contributors",
+        "reading_scope": "Selected paragraphs in the named function entry; accessed on 2026-12-12.",
+        "excerpts": [
+          {
+            "excerpt_id": "tie",
+            "locator": "statistics.mode / tie / https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.mode",
+            "quote": "如果存在具有相同频率的多个众数，则返回在 data 中遇到的第一个。"
+          },
+          {
+            "excerpt_id": "definition",
+            "locator": "statistics.mode / definition / https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.mode",
+            "quote": "从离散或标称的 data 返回单个出现最多的数据点。"
+          }
+        ],
+        "cited_excerpt_ids": [
+          "definition",
+          "tie"
+        ]
+      },
+      {
+        "source_id": "FILE-EN",
+        "work_id": "io-ref",
+        "title": "Built-in Functions — Python 3.13.18 documentation",
+        "language": "en",
+        "version": "3.13.18",
+        "url": "https://docs.python.org/3.13/library/functions.html#open",
+        "author": "Python Software Foundation and contributors",
+        "reading_scope": "Selected paragraphs in the named function entry; accessed on 2026-12-12.",
+        "excerpts": [
+          {
+            "excerpt_id": "parameter",
+            "locator": "open / parameter / https://docs.python.org/3.13/library/functions.html#open",
+            "quote": "mode is an optional string that specifies the mode in which the file is opened."
+          }
+        ],
+        "cited_excerpt_ids": [
+          "parameter"
+        ]
+      },
+      {
+        "source_id": "FILE-ZH",
+        "work_id": "io-ref",
+        "title": "内置函数 — Python 3.13.18 文档",
+        "language": "zh",
+        "version": "3.13.18",
+        "url": "https://docs.python.org/zh-cn/3.13/library/functions.html#open",
+        "author": "Python Software Foundation and contributors",
+        "reading_scope": "Selected paragraphs in the named function entry; accessed on 2026-12-12.",
+        "excerpts": [
+          {
+            "excerpt_id": "parameter",
+            "locator": "open / parameter / https://docs.python.org/zh-cn/3.13/library/functions.html#open",
+            "quote": "mode 是一个指明文件打开模式的可选字符串。"
+          }
+        ],
+        "cited_excerpt_ids": [
+          "parameter"
+        ]
+      }
+    ],
+    "works": [
+      {
+        "work_id": "stat-ref",
+        "source_ids": [
+          "OLD",
+          "STAT-EN",
+          "STAT-ZH"
+        ]
+      },
+      {
+        "work_id": "io-ref",
+        "source_ids": [
+          "FILE-EN",
+          "FILE-ZH"
+        ]
+      }
+    ],
+    "independent_work_count": 2,
+    "independent_works_cited": 2
+  },
+  "changes": {
+    "from_version": "editorial-intake-1",
+    "to_version": "maintenance-2",
+    "changes": [
+      {
+        "change_id": "CH-01",
+        "action": "revise",
+        "term_id": "S-01",
+        "before": {
+          "definition": "Most frequent observation.",
+          "usage_boundary": "An unqualified draft says ties raise an error.",
+          "evidence_ids": [
+            "Q1"
+          ],
+          "status_reason": null
+        },
+        "after": {
+          "definition": "数据集中出现次数最多的值。",
+          "usage_boundary": "Python 3.13 的 statistics.mode 对并列最高频值返回最先遇到的值。旧版 3.7 的异常规则仅属于历史记录。",
+          "evidence_ids": [
+            "EV-S-01-02",
+            "EV-S-01-03",
+            "EV-S-01-04",
+            "EV-S-01-05"
+          ],
+          "status_reason": "The source edition changed; the statistical sense is independent of the I/O parameter."
+        },
+        "reason": "The source edition changed; the statistical sense is independent of the I/O parameter.",
+        "issues_found": [],
+        "request_ids": [
+          "CR-01",
+          "CR-02"
+        ],
+        "evidence_ids": [
+          "EV-S-01-02",
+          "EV-S-01-03",
+          "EV-S-01-04",
+          "EV-S-01-05"
+        ],
+        "actor": "skill"
+      },
+      {
+        "change_id": "CH-02",
+        "action": "revise",
+        "term_id": "F-01",
+        "before": {
+          "definition": "An argument describing how a file is opened.",
+          "usage_boundary": "Only the open function.",
+          "evidence_ids": [
+            "Q2"
+          ],
+          "status_reason": null
+        },
+        "after": {
+          "definition": "指定文件以何种方式打开的字符串参数。",
+          "usage_boundary": "仅用于 open 的接口。它不表达出现频率。",
+          "evidence_ids": [
+            "Q2",
+            "EV-F-01-02"
+          ],
+          "status_reason": "The shared form names an argument of a different function."
+        },
+        "reason": "The shared form names an argument of a different function.",
+        "issues_found": [],
+        "request_ids": [
+          "CR-02"
+        ],
+        "evidence_ids": [
+          "Q2",
+          "EV-F-01-02"
+        ],
+        "actor": "skill"
+      },
+      {
+        "change_id": "CH-03",
+        "action": "add_pending",
+        "term_id": "S-02",
+        "before": null,
+        "after": {
+          "term_id": "S-02",
+          "zh": "流式众数估计",
+          "en": "streaming mode estimator",
+          "subfield": "Quantitative methods and file handling",
+          "definition": "",
+          "usage_boundary": "",
+          "aliases": [],
+          "evidence_ids": [],
+          "status": "pending",
+          "status_reason": "The supplied sections discuss a batch statistic and file access. An algorithmic paper with a streaming definition and verified Chinese usage is still needed."
+        },
+        "reason": "The supplied sections discuss a batch statistic and file access. An algorithmic paper with a streaming definition and verified Chinese usage is still needed.",
+        "request_ids": [
+          "CR-03"
+        ],
+        "evidence_ids": [],
+        "actor": "skill"
+      }
+    ],
+    "retired_old_evidence": [],
+    "request_answers": [
+      {
+        "request_id": "CR-01",
+        "outcome": "done",
+        "answer": "Updated to the 3.13 tie policy; retain the 3.7 quote for history.",
+        "term_ids": [
+          "S-01"
+        ]
+      },
+      {
+        "request_id": "CR-02",
+        "outcome": "done",
+        "answer": "Keep separate IDs for the statistical object and I/O parameter.",
+        "term_ids": [
+          "S-01",
+          "F-01"
+        ]
+      },
+      {
+        "request_id": "CR-03",
+        "outcome": "partial",
+        "answer": "Created a pending record and identified the missing source.",
+        "term_ids": [
+          "S-02"
+        ]
+      }
+    ]
+  },
+  "run-log": {
+    "case_id": "mode-maintenance",
+    "mode": "maintain",
+    "input": "example/versioned-mode/input.json",
+    "material_version": "Python 3.13.18",
+    "model": "offline-editorial-worksheet",
+    "tools": [
+      "shell",
+      "python3 scripts/scan.py",
+      "python3 scripts/build.py"
+    ],
+    "network_used": false,
+    "network_policy": "offline_materials_only",
+    "started_at": "2026-12-12T15:58:37+00:00",
+    "finished_at": "2026-12-12T15:58:37+00:00",
+    "human_revisions": [],
+    "actor": "skill (automatic)",
+    "counts": {
+      "collected": 2,
+      "pending": 1,
+      "evidence": 7,
+      "changes": 3,
+      "independent_works": 2,
+      "inventory_works": 2,
+      "target_term_count": null
+    },
+    "checks_open": [],
+    "known_limitations": [
+      "Offline excerpt scope; independent human review has not been performed."
+    ],
+    "unfinished": [
+      "CR-03"
+    ]
+  }
+}

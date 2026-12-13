@@ -1,0 +1,9 @@
+batch,channel,unit,reference_id,time_min,role,reading,nominal,u_independent,u_certificate
+morning,bridge-A,ohm,R100,0,reference,100.10,100,0.02,0.04
+morning,bridge-A,ohm,R100,4,sample,101.13,,0.03,
+morning,bridge-A,ohm,R100,10,reference,100.18,100,0.02,0.04
+morning,bridge-A,ohm,R100,12,sample,101.45,,0.03,
+morning,bridge-A,ohm,R100,15,reference,100.66,100,0.02,0.04
+morning,bridge-A,ohm,R100,25,sample,101.84,,0.03,
+morning,bridge-A,ohm,R100,40,reference,100.68,100,0.02,0.04
+morning,bridge-A,ohm,R100,45,sample,102.25,,0.03,

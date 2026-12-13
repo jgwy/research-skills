@@ -1,0 +1,103 @@
+{
+  "sources": [
+    {
+      "source_id": "OLD",
+      "work_id": "stat-ref",
+      "title": "statistics — Mathematical statistics functions — Python 3.7.17 documentation",
+      "language": "en",
+      "version": "3.7.17",
+      "url": "https://docs.python.org/3.7/library/statistics.html#statistics.mode",
+      "author": "Python Software Foundation and contributors",
+      "reading_scope": "Selected paragraphs in the named function entry; accessed on 2026-12-12.",
+      "excerpts": [
+        {
+          "excerpt_id": "old-tie",
+          "locator": "statistics.mode / old-tie / https://docs.python.org/3.7/library/statistics.html#statistics.mode",
+          "quote": "if there is not exactly one most common value, StatisticsError is raised."
+        }
+      ]
+    },
+    {
+      "source_id": "STAT-EN",
+      "work_id": "stat-ref",
+      "title": "statistics — Mathematical statistics functions — Python 3.13.18 documentation",
+      "language": "en",
+      "version": "3.13.18",
+      "url": "https://docs.python.org/3.13/library/statistics.html#statistics.mode",
+      "author": "Python Software Foundation and contributors",
+      "reading_scope": "Selected paragraphs in the named function entry; accessed on 2026-12-12.",
+      "excerpts": [
+        {
+          "excerpt_id": "tie",
+          "locator": "statistics.mode / tie / https://docs.python.org/3.13/library/statistics.html#statistics.mode",
+          "quote": "returns the first one encountered in the data"
+        },
+        {
+          "excerpt_id": "definition",
+          "locator": "statistics.mode / definition / https://docs.python.org/3.13/library/statistics.html#statistics.mode",
+          "quote": "the single most common data point from discrete or nominal data"
+        }
+      ],
+      "supersedes": [
+        "OLD"
+      ]
+    },
+    {
+      "source_id": "STAT-ZH",
+      "work_id": "stat-ref",
+      "title": "statistics --- 数学统计函数 — Python 3.13.18 文档",
+      "language": "zh",
+      "version": "3.13.18",
+      "url": "https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.mode",
+      "author": "Python Software Foundation and contributors",
+      "reading_scope": "Selected paragraphs in the named function entry; accessed on 2026-12-12.",
+      "excerpts": [
+        {
+          "excerpt_id": "tie",
+          "locator": "statistics.mode / tie / https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.mode",
+          "quote": "如果存在具有相同频率的多个众数，则返回在 data 中遇到的第一个。"
+        },
+        {
+          "excerpt_id": "definition",
+          "locator": "statistics.mode / definition / https://docs.python.org/zh-cn/3.13/library/statistics.html#statistics.mode",
+          "quote": "从离散或标称的 data 返回单个出现最多的数据点。"
+        }
+      ]
+    },
+    {
+      "source_id": "FILE-EN",
+      "work_id": "io-ref",
+      "title": "Built-in Functions — Python 3.13.18 documentation",
+      "language": "en",
+      "version": "3.13.18",
+      "url": "https://docs.python.org/3.13/library/functions.html#open",
+      "author": "Python Software Foundation and contributors",
+      "reading_scope": "Selected paragraphs in the named function entry; accessed on 2026-12-12.",
+      "excerpts": [
+        {
+          "excerpt_id": "parameter",
+          "locator": "open / parameter / https://docs.python.org/3.13/library/functions.html#open",
+          "quote": "mode is an optional string that specifies the mode in which the file is opened."
+        }
+      ]
+    },
+    {
+      "source_id": "FILE-ZH",
+      "work_id": "io-ref",
+      "title": "内置函数 — Python 3.13.18 文档",
+      "language": "zh",
+      "version": "3.13.18",
+      "url": "https://docs.python.org/zh-cn/3.13/library/functions.html#open",
+      "author": "Python Software Foundation and contributors",
+      "reading_scope": "Selected paragraphs in the named function entry; accessed on 2026-12-12.",
+      "excerpts": [
+        {
+          "excerpt_id": "parameter",
+          "locator": "open / parameter / https://docs.python.org/zh-cn/3.13/library/functions.html#open",
+          "quote": "mode 是一个指明文件打开模式的可选字符串。"
+        }
+      ]
+    }
+  ],
+  "reuse": "Short attributed excerpts from the versioned Python documentation; https://docs.python.org/3/license.html"
+}

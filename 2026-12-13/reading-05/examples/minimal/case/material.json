@@ -1,0 +1,8 @@
+{
+ "case_id": "EX01",
+ "note": "Synthetic text written for this example; not taken from any paper.",
+ "paragraphs": [
+  {"paragraph_id": "EX01-P001", "section": "Model", "text": "Assuming linear elasticity and small deflections, the tip deflection of the cantilever is δ=PL33EI (1) where P is the tip load (N), L is the beam length (0.50 m), E is the Young's modulus of the steel (200 GPa) and I is the second moment of area (8.0×10^-9 m^4)."},
+  {"paragraph_id": "EX01-P002", "section": "Results", "text": "For a tip load of 100 N the measured deflection was 2.6 mm."}
+ ]
+}

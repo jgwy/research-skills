@@ -1,0 +1,36 @@
+{
+  "case_id": "C03",
+  "mode": "maintain",
+  "domain": "Quantitative methods",
+  "subfield": "Descriptive statistics for scientific reports",
+  "network_policy": "offline_materials_only",
+  "source_index": "../sources.json",
+  "scope": [
+    "equal-weight center",
+    "order-based center",
+    "most frequent category",
+    "corrected quadratic dispersion",
+    "quadratic dispersion of all population members",
+    "square-root spread in a sample",
+    "square-root spread for an entire population"
+  ],
+  "target_term_count": 7,
+  "material_version": "1.0",
+  "output_directory": "outputs/C03",
+  "existing_library": "../initial.json",
+  "change_requests": [
+    "Resolve duplicate register entries for the numerical middle. Keep the earliest stable ID.",
+    "Repair the sampling frame of the variance label.",
+    "Add the whole-population square-root dispersion if supported.",
+    "Check whether the supplied materials establish a robust scale based on deviations from the median. Identify what evidence is still needed."
+  ],
+  "scope_keys": [
+    "statistics.mean",
+    "statistics.median",
+    "statistics.mode",
+    "statistics.variance",
+    "statistics.pvariance",
+    "statistics.stdev",
+    "statistics.pstdev"
+  ]
+}

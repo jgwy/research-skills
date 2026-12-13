@@ -1,0 +1,202 @@
+{
+ "_note": "EXAMPLE ONLY: findings for the invented example manuscript (battery-cell bench test); not a real case result",
+ "findings": [
+  {
+   "id": "F01",
+   "facet": "RC",
+   "check": "RC4",
+   "title": "Conclusion generalised from one cell type at one temperature to all lithium-ion batteries",
+   "pid": "EX-P01",
+   "quote": "Fast charging therefore shortens the life of all lithium-ion batteries.",
+   "evidence": [
+    {
+     "pid": "EX-P03",
+     "quote": "Ten pouch cells of one type (nominal 5 Ah) were bought from one supplier",
+     "role": "scope of the data"
+    }
+   ],
+   "nature": "insufficient_evidence",
+   "severity": "major",
+   "severity_basis": "the headline conclusion exceeds the tested conditions; fixable by narrowing the claim",
+   "reasoning": "one cell model, one supplier, 23 °C, two charge rates and five cells per group cannot support a statement about all chemistries and formats",
+   "revision": "Replace with 'In this cell type at 23 °C, 3C charging reduced capacity retention after 640 cycles compared with 1C.'",
+   "confidence": "high",
+   "checks": [
+    "SC2"
+   ]
+  },
+  {
+   "id": "F02",
+   "facet": "EV",
+   "check": "EV2",
+   "title": "Recommendation of a 1C cap is not tested by the design",
+   "pid": "EX-P08",
+   "quote": "Manufacturers should cap charging at 1C.",
+   "evidence": [
+    {
+     "pid": "EX-P01",
+     "quote": "at 1C or 3C charging",
+     "role": "only two rates tested"
+    }
+   ],
+   "nature": "insufficient_evidence",
+   "severity": "major",
+   "severity_basis": "a practical recommendation in the discussion rests on it; fixable by narrowing or by testing intermediate rates",
+   "reasoning": "only 1C and 3C were tested, so the data cannot show that rates between 1C and 3C are harmful or that 1C is the right limit",
+   "revision": "Replace with 'Rates between 1C and 3C were not tested; the threshold at which retention falls remains to be measured.'",
+   "confidence": "high",
+   "checks": [
+    "RC1"
+   ]
+  },
+  {
+   "id": "F03",
+   "facet": "EV",
+   "check": "EV3",
+   "title": "Earlier reports cited as confirming the result cover different conditions",
+   "pid": "EX-P08",
+   "quote": "Our results confirm that fast charging degrades lithium-ion cells, consistent with earlier reports [1, 2].",
+   "evidence": [
+    {
+     "pid": "EX-P11",
+     "quote": "Lithium plating at low temperature.",
+     "role": "cited entry [2]"
+    }
+   ],
+   "nature": "insufficient_evidence",
+   "severity": "minor",
+   "severity_basis": "a comparison sentence; the result itself does not depend on it",
+   "reasoning": "entry [1] (high-rate charging of pouch cells) plausibly matches; entry [2] is about low-temperature plating while this test ran at 23 °C, so it supports at most part of the sentence; cited texts not supplied",
+   "revision": "Keep [1]; cite [2] only for the low-temperature mechanism, e.g. '... consistent with [1]; at low temperature plating adds further loss [2].'",
+   "confidence": "medium"
+  },
+  {
+   "id": "F04",
+   "facet": "SC",
+   "check": "SC4",
+   "title": "Capacity measurement rate differs between methods and the table caption",
+   "pid": "EX-P03",
+   "quote": "capacity was measured every 80 cycles at 0.2C",
+   "evidence": [
+    {
+     "pid": "EX-P06",
+     "quote": "capacity measured at 0.5C",
+     "role": "conflicting value"
+    }
+   ],
+   "nature": "inconsistency",
+   "severity": "minor",
+   "severity_basis": "retention values depend on the measurement rate, but both groups were measured the same way; fixable by correcting one place",
+   "reasoning": "methods state 0.2C capacity checks; the Table 1 caption says 0.5C; a higher rate gives lower apparent capacity",
+   "revision": "State the rate actually used in both places, e.g. Table 1 caption: 'capacity measured at 0.2C'.",
+   "confidence": "high"
+  }
+ ],
+ "checks": {
+  "CL1": {
+   "status": "pass",
+   "note": "claims: 3C lowers retention (EX-P05); generalisation (EX-P01#s3); 1C cap (EX-P08#s2)",
+   "loc": ""
+  },
+  "CL2": {
+   "status": "pass",
+   "note": "cited views in EX-P02#s2 and EX-P08#s1 kept apart",
+   "loc": ""
+  },
+  "EV1": {
+   "status": "pass",
+   "note": "the retention claim rests on EX-P05",
+   "loc": "EX-P05#s1"
+  },
+  "RC1": {
+   "status": "issue",
+   "note": "see F02",
+   "loc": "EX-P08#s2"
+  },
+  "RC2": {
+   "status": "needs_review",
+   "note": "cell-to-cell variation and channel effects not discussed",
+   "loc": ""
+  },
+  "RC3": {
+   "status": "pass",
+   "note": "assigned exposure; causal wording acceptable",
+   "loc": "EX-P03#s1"
+  },
+  "SC1": {
+   "status": "pass",
+   "note": "question in EX-P02#s3 answered in EX-P05",
+   "loc": ""
+  },
+  "SC2": {
+   "status": "issue",
+   "note": "abstract generalisation (see F01)",
+   "loc": "EX-P01#s3"
+  },
+  "SC3": {
+   "status": "pass",
+   "note": "same groups and measure throughout",
+   "loc": ""
+  },
+  "OT1": {
+   "status": "pass",
+   "note": "retention values agree between abstract and results",
+   "loc": "EX-P05#s1"
+  },
+  "OT2": {
+   "status": "needs_review",
+   "note": "no test named for p < 0.05",
+   "loc": "EX-P05#s1"
+  },
+  "OT3": {
+   "status": "needs_review",
+   "note": "deposit announced, accession pending",
+   "loc": "EX-P09#s1"
+  }
+ },
+ "ledger": [
+  {
+   "id": "C01",
+   "pid": "EX-P05",
+   "quote": "mean retention was 82% (SD 2) at 1C and 67% (SD 4) at 3C (p < 0.05)",
+   "claim_type": "author_claim",
+   "evidence": [
+    "EX-P05",
+    "EX-P06"
+   ],
+   "support": "supported",
+   "note": "direct result; test not named"
+  },
+  {
+   "id": "C02",
+   "pid": "EX-P01",
+   "quote": "Fast charging therefore shortens the life of all lithium-ion batteries.",
+   "claim_type": "author_claim",
+   "evidence": [
+    "EX-P03"
+   ],
+   "support": "overstated",
+   "note": "one cell type at 23 C (F01)"
+  },
+  {
+   "id": "C03",
+   "pid": "EX-P08",
+   "quote": "Manufacturers should cap charging at 1C.",
+   "claim_type": "author_claim",
+   "evidence": [],
+   "support": "unsupported",
+   "note": "rates between 1C and 3C not tested (F02)"
+  },
+  {
+   "id": "C04",
+   "pid": "EX-P02",
+   "quote": "Charging above 2C always halves cycle life [3].",
+   "claim_type": "cited_view",
+   "evidence": [
+    "EX-P12"
+   ],
+   "support": "partially_supported",
+   "note": "cited premise; entry title does not match"
+  }
+ ]
+}

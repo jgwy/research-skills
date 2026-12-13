@@ -1,0 +1,17 @@
+{
+  "case_id": "cedar-staff-example",
+  "topic_title": "Illustrative review of a simulated geodetic calibration note",
+  "task_instruction": "Check each reference used in the manuscript against the supplied editions. Trace any correction through the numerical result and distinguish findings from outstanding requests for source material.",
+  "output_contract": {
+    "case_id": "Original identifier",
+    "status": "completed|partial|input_error",
+    "review_report": "Located findings and corrections",
+    "evidence_and_boundaries": "Quoted passages and pending requests",
+    "result_status": "pass / issue / needs_review / not_checked"
+  },
+  "sources": [
+    {"paper_id": "CEDAR", "file": "material.json", "role": "manuscript"},
+    {"paper_id": "R17-A", "file": "cited-first.json", "role": "cited_source"},
+    {"paper_id": "R17-B", "file": "cited-revised.json", "role": "cited_source"}
+  ]
+}

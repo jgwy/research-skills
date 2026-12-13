@@ -1,0 +1,10 @@
+{
+  "case_id": "optical-tile-booking-example",
+  "task_instruction": "Illustrative planning exercise. Rank the three permitted schedules by cost among those that fit the instrument windows. Preserve six individually reported tile readings, the reference checks and the order deadline. Identify the cheapest repair and the circumstances that would change that choice.",
+  "materials": ["offer.md"],
+  "output_contract": {
+    "plan": "Selected version, alternative, measurements and release criteria",
+    "basis_and_risks": "Source-linked calendar, quantities, costs, blockers and fallbacks",
+    "confirmations": "Outstanding commitments with owner, evidence and deadline"
+  }
+}

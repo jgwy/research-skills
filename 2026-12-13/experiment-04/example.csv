@@ -1,0 +1,4 @@
+batch,channel,unit,time,role,reading,reference_value
+A,C,mm,0,reference,10,10
+A,C,mm,5,sample,12,
+A,C,mm,10,reference,10.4,10

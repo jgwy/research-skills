@@ -1,0 +1,326 @@
+[
+ {
+  "name": "paraphrased quote",
+  "expect": "E-QUOTE",
+  "assertion": {
+   "id": "F",
+   "statement": "Straw mulch raised soil moisture.",
+   "subject": "straw mulch",
+   "predicate": "increases",
+   "object": "soil moisture",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P001",
+     "quote": "Straw mulch raised the soil moisture a lot",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "quote cited to the wrong paragraph",
+  "expect": "E-QUOTE",
+  "assertion": {
+   "id": "F",
+   "statement": "Plastic mulch did not significantly change soil moisture.",
+   "subject": "plastic mulch",
+   "predicate": "no_effect_on",
+   "object": "soil moisture",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P004",
+     "quote": "Plastic mulch did not change soil moisture significantly",
+     "type": "direct"
+    }
+   ],
+   "polarity": "negative"
+  }
+ },
+ {
+  "name": "unknown paragraph id",
+  "expect": "E-PARA",
+  "assertion": {
+   "id": "F",
+   "statement": "Weed cover was lower under plastic mulch.",
+   "subject": "plastic mulch plots",
+   "predicate": "lower_than",
+   "object": "bare soil plots",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P009",
+     "quote": "Weed cover was lower under plastic mulch than under bare soil",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "predicate outside the vocabulary",
+  "expect": "E-PREDICATE",
+  "assertion": {
+   "id": "F",
+   "statement": "Straw mulch boosts soil moisture.",
+   "subject": "straw mulch",
+   "predicate": "boosts",
+   "object": "soil moisture",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P001",
+     "quote": "Straw mulch increased mean soil moisture by 4.1 percentage points",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "number not in the source",
+  "expect": "E-NUM",
+  "assertion": {
+   "id": "F",
+   "statement": "Straw mulch increased soil moisture by 5.2 percentage points.",
+   "subject": "straw mulch",
+   "predicate": "increases",
+   "object": "soil moisture",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P001",
+     "quote": "Straw mulch increased mean soil moisture",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "number outside the quote",
+  "expect": "W-NUM-QUOTE",
+  "assertion": {
+   "id": "F",
+   "statement": "Mean soil moisture under straw was 23.6%.",
+   "subject": "straw mulch plots",
+   "predicate": "has_value",
+   "object": "23.6%",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P004",
+     "quote": "Mean soil moisture was",
+     "type": "direct"
+    }
+   ],
+   "qualifiers": {
+    "value": "23.6"
+   }
+  }
+ },
+ {
+  "name": "missing object",
+  "expect": "E-FIELD",
+  "assertion": {
+   "id": "F",
+   "statement": "Straw mulch increased soil moisture.",
+   "subject": "straw mulch",
+   "predicate": "increases",
+   "object": "",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P001",
+     "quote": "Straw mulch increased mean soil moisture",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "no evidence",
+  "expect": "E-NO-EVIDENCE",
+  "assertion": {
+   "id": "F",
+   "statement": "Straw mulch increased yield.",
+   "subject": "straw mulch",
+   "predicate": "increases",
+   "object": "yield",
+   "evidence": []
+  }
+ },
+ {
+  "name": "compound statement",
+  "expect": "W-COMPOUND",
+  "assertion": {
+   "id": "F",
+   "statement": "Straw mulch increased soil moisture; plastic mulch did not change it.",
+   "subject": "mulch",
+   "predicate": "increases",
+   "object": "soil moisture",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P001",
+     "quote": "Straw mulch increased mean soil moisture by 4.1 percentage points",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "hedge dropped",
+  "expect": "W-HEDGE",
+  "assertion": {
+   "id": "F",
+   "statement": "Straw mulch reduces irrigation demand in dry seasons.",
+   "subject": "straw mulch",
+   "predicate": "decreases",
+   "object": "irrigation demand",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P001",
+     "quote": "straw mulch may reduce irrigation demand in dry seasons",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "negation turned positive",
+  "expect": "W-NEGATION",
+  "assertion": {
+   "id": "F",
+   "statement": "Plastic mulch changed soil moisture.",
+   "subject": "plastic mulch",
+   "predicate": "increases",
+   "object": "soil moisture",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P001",
+     "quote": "Plastic mulch did not change soil moisture significantly",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "cited work presented as own finding",
+  "expect": "W-SECONDARY",
+  "assertion": {
+   "id": "F",
+   "statement": "Straw mulch lowers soil temperature.",
+   "subject": "straw mulch",
+   "predicate": "decreases",
+   "object": "soil temperature",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P002",
+     "quote": "straw mulch lowers soil temperature [4]",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "subject confusion",
+  "expect": "W-SUBJECT",
+  "assertion": {
+   "id": "F",
+   "statement": "Irrigation scheduling changed weed cover.",
+   "subject": "irrigation scheduling",
+   "predicate": "decreases",
+   "object": "weed cover",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P004",
+     "quote": "Weed cover was lower under plastic mulch than under bare soil",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "evidence does not support the statement",
+  "expect": "W-SUPPORT",
+  "assertion": {
+   "id": "F",
+   "statement": "Fertiliser dose increased nitrogen uptake in maize.",
+   "subject": "fertiliser dose",
+   "predicate": "increases",
+   "object": "nitrogen uptake",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P004",
+     "quote": "Soil temperature was not recorded",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "evidence not minimal",
+  "expect": "W-EVIDENCE-LONG",
+  "assertion": {
+   "id": "F",
+   "statement": "Straw mulch increased mean soil moisture.",
+   "subject": "straw mulch",
+   "predicate": "increases",
+   "object": "mean soil moisture",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P001",
+     "quote": "This synthetic example describes a 12-week field trial on 48 plots. Straw mulch increased mean soil moisture by 4.1 percentage points compared with bare soil (p = 0.003). Plastic mulch did not change soil moisture significantly (p = 0.41). These results suggest that straw mulch may reduce irrigation demand in dry seasons.",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "causal wording on an association predicate",
+  "expect": "W-CAUSAL",
+  "assertion": {
+   "id": "F",
+   "statement": "Straw mulch causes higher soil moisture.",
+   "subject": "straw mulch",
+   "predicate": "positively_associated_with",
+   "object": "soil moisture",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P004",
+     "quote": "Mean soil moisture was 23.6% under straw mulch and 19.5% under bare soil",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "quote cut inside a number",
+  "expect": "E-QUOTE",
+  "assertion": {
+   "id": "F",
+   "statement": "Mean soil moisture under straw mulch was 23%.",
+   "subject": "straw mulch plots",
+   "predicate": "has_value",
+   "object": "23%",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P004",
+     "quote": "Mean soil moisture was 23",
+     "type": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "name": "hedged label on an outright statement",
+  "expect": "W-OVERHEDGE",
+  "assertion": {
+   "id": "F18",
+   "statement": "Weed cover was lower under plastic mulch than under bare soil.",
+   "subject": "weed cover under plastic mulch",
+   "predicate": "lower_than",
+   "object": "weed cover under bare soil",
+   "evidence": [
+    {
+     "paragraph_id": "EX-P004",
+     "quote": "Weed cover was lower under plastic mulch than under bare soil (6% vs 31%)",
+     "type": "direct"
+    }
+   ],
+   "modality": "hedged",
+   "claim_type": "finding"
+  }
+ }
+]

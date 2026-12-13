@@ -1,0 +1,22 @@
+{
+  "evidence": [
+    {
+      "evidence_id": "Q1",
+      "source_id": "OLD",
+      "excerpt_id": "old-tie",
+      "term_id": "S-01",
+      "quote": "if there is not exactly one most common value, StatisticsError is raised.",
+      "locator": "3.7 / statistics.mode",
+      "support_type": "usage_boundary"
+    },
+    {
+      "evidence_id": "Q2",
+      "source_id": "FILE-EN",
+      "excerpt_id": "prior-parameter-id",
+      "quote": "mode is an optional string that specifies the mode in which the file is opened.",
+      "term_id": "F-01",
+      "locator": "legacy source-card loc. 1",
+      "support_type": "definition"
+    }
+  ]
+}

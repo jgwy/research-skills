@@ -1,0 +1,4 @@
+# SYNTHETIC DEMO INPUT (format illustration only): one correction with its reason, as the model would send it.
+@@ EX1-P002#2
+该效应可能取决于颗粒大小。
+%% reason: hedge 'may' was dropped in the first draft, turning a possibility into a finding

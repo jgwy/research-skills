@@ -1,0 +1,127 @@
+{
+  "library_version": "maintenance-2",
+  "rows": [
+    {
+      "term_id": "S-01",
+      "zh": "众数",
+      "en": "mode",
+      "subfield": "Descriptive statistics",
+      "definition": "数据集中出现次数最多的值。",
+      "usage_boundary": "Python 3.13 的 statistics.mode 对并列最高频值返回最先遇到的值。旧版 3.7 的异常规则仅属于历史记录。",
+      "aliases": [],
+      "status": "collected",
+      "evidence_ids": [
+        "Q1"
+      ],
+      "action": "revise",
+      "status_reason": "The source edition changed; the statistical sense is independent of the I/O parameter.",
+      "request_ids": [
+        "CR-01",
+        "CR-02"
+      ],
+      "supports": [
+        {
+          "old_evidence_id": "Q1"
+        },
+        {
+          "source_id": "STAT-EN",
+          "excerpt_id": "definition",
+          "support_type": "definition",
+          "concept_note": "Use the named function and edition to identify the sense."
+        },
+        {
+          "source_id": "STAT-EN",
+          "excerpt_id": "tie",
+          "support_type": "usage_boundary",
+          "concept_note": "Use the named function and edition to identify the sense."
+        },
+        {
+          "source_id": "STAT-ZH",
+          "excerpt_id": "definition",
+          "support_type": "definition",
+          "concept_note": "Use the named function and edition to identify the sense."
+        },
+        {
+          "source_id": "STAT-ZH",
+          "excerpt_id": "tie",
+          "support_type": "usage_boundary",
+          "concept_note": "Use the named function and edition to identify the sense."
+        }
+      ]
+    },
+    {
+      "term_id": "F-01",
+      "zh": "文件打开模式",
+      "en": "mode",
+      "subfield": "File I/O",
+      "definition": "指定文件以何种方式打开的字符串参数。",
+      "usage_boundary": "仅用于 open 的接口。它不表达出现频率。",
+      "aliases": [],
+      "status": "collected",
+      "evidence_ids": [
+        "Q2"
+      ],
+      "action": "keep",
+      "status_reason": "The shared form names an argument of a different function.",
+      "request_ids": [
+        "CR-02"
+      ],
+      "supports": [
+        {
+          "old_evidence_id": "Q2"
+        },
+        {
+          "source_id": "FILE-ZH",
+          "excerpt_id": "parameter",
+          "support_type": "definition",
+          "concept_note": "Use the named function and edition to identify the sense."
+        }
+      ]
+    },
+    {
+      "term_id": "S-02",
+      "action": "add",
+      "zh": "流式众数估计",
+      "en": "streaming mode estimator",
+      "definition": "",
+      "usage_boundary": "",
+      "aliases": [],
+      "status": "pending",
+      "status_reason": "The supplied sections discuss a batch statistic and file access. An algorithmic paper with a streaming definition and verified Chinese usage is still needed.",
+      "request_ids": [
+        "CR-03"
+      ],
+      "supports": []
+    }
+  ],
+  "request_answers": [
+    {
+      "request_id": "CR-01",
+      "outcome": "done",
+      "answer": "Updated to the 3.13 tie policy; retain the 3.7 quote for history.",
+      "term_ids": [
+        "S-01"
+      ]
+    },
+    {
+      "request_id": "CR-02",
+      "outcome": "done",
+      "answer": "Keep separate IDs for the statistical object and I/O parameter.",
+      "term_ids": [
+        "S-01",
+        "F-01"
+      ]
+    },
+    {
+      "request_id": "CR-03",
+      "outcome": "partial",
+      "answer": "Created a pending record and identified the missing source.",
+      "term_ids": [
+        "S-02"
+      ]
+    }
+  ],
+  "limitations": [
+    "Offline excerpt scope; independent human review has not been performed."
+  ]
+}

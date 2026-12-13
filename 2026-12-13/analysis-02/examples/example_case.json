@@ -1,0 +1,10 @@
+{
+ "case_id": "EXAMPLE-ONLY",
+ "task_instruction": "Example only: compare the measured value between two invented groups and report the result with its evidence.",
+ "output_contract": {
+  "case_id": "keep unchanged",
+  "analysis_result": "main results",
+  "quality_evidence": "snapshot, rules, logs, code, versions",
+  "exception_notes": "missing, anomalies, failures, human confirmation"
+ }
+}

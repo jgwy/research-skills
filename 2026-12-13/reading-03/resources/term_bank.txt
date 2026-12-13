@@ -1,0 +1,165 @@
+# term_bank.txt: suggestions only, never locked automatically. Columns: english<TAB>chinese<TAB>domain<TAB>note
+# A word listed with several domains is reported as DOMAIN-AMBIGUOUS when it occurs in the source: pick the sense
+# of THIS paper and lock it with `bt.py glossary`. Conventions follow common usage in Chinese journals (CNKI style,
+# GB/T 3100-3102 for quantities); the case's own glossary or instruction always wins.
+# ---- research design and statistics
+randomized controlled trial	随机对照试验	clinical
+cohort study	队列研究	epidemiology
+cross-sectional study	横断面研究	epidemiology
+case-control study	病例对照研究	epidemiology
+meta-analysis	荟萃分析|Meta分析	methods
+systematic review	系统评价|系统综述	methods
+confidence interval	置信区间	statistics
+standard deviation	标准差	statistics
+standard error	标准误	statistics
+odds ratio	比值比	statistics
+hazard ratio	风险比	statistics
+relative risk	相对危险度	statistics
+regression	回归	statistics
+logistic regression	逻辑斯谛回归|Logistic回归	statistics
+linear regression	线性回归	statistics
+null hypothesis	原假设|零假设	statistics
+statistically significant	具有统计学意义|统计学显著	statistics	keep 'significant' only for statistical significance
+sample size	样本量	statistics
+effect size	效应量	statistics
+outlier	离群值|异常值	statistics
+covariate	协变量	statistics
+confounder	混杂因素	epidemiology
+interquartile range	四分位距	statistics
+analysis of variance	方差分析	statistics
+ANOVA	方差分析|ANOVA	statistics
+coefficient of variation	变异系数	statistics
+correlation coefficient	相关系数	statistics
+cross-validation	交叉验证	machine learning
+ground truth	真实值|真值标签	machine learning
+baseline	基线	methods
+ablation study	消融实验	machine learning
+state of the art	最先进水平|当前最优	general
+power	功率	physics
+power	检验效能|统计功效	statistics
+bias	偏倚	epidemiology
+bias	偏置	electronics
+bias	偏差	statistics
+control	对照	experimental design
+control	控制	engineering
+treatment	处理	experimental design
+treatment	治疗	clinical
+subject	受试者	clinical
+subject	主题|学科	general
+trial	试验	clinical
+exposure	暴露	epidemiology
+exposure	曝光	optics
+# ---- materials and mechanics
+yield	屈服	materials
+yield	产率	chemistry
+yield	产量	agronomy
+strain	应变	mechanics
+strain	菌株	microbiology
+stress	应力	mechanics
+stress	应激	biology
+modulus	模量	mechanics
+Young's modulus	杨氏模量|弹性模量	mechanics
+tensile strength	拉伸强度|抗拉强度	mechanics
+ultimate tensile strength	极限拉伸强度|抗拉强度	mechanics
+compressive strength	抗压强度	mechanics
+fatigue	疲劳	mechanics
+creep	蠕变	mechanics
+toughness	韧性	mechanics
+fracture toughness	断裂韧性	mechanics
+stiffness	刚度	mechanics
+anisotropic	各向异性(的)	materials
+isotropic	各向同性(的)	materials
+specimen	试样	materials
+specimen	标本	biology
+matrix	基体	materials
+matrix	矩阵	mathematics
+matrix	基质	biology
+phase	相	materials
+phase	相位	physics
+phase	阶段|期	clinical
+domain	结构域	biology
+domain	畴	physics
+domain	领域|域	general
+thermoplastic	热塑性塑料	materials
+thermoset	热固性塑料	materials
+resin	树脂	materials
+composite	复合材料	materials
+annealing	退火	materials
+sintering	烧结	materials
+grain boundary	晶界	materials
+lattice	晶格	materials
+lattice	点阵|格子	mathematics
+dislocation	位错	materials
+porosity	孔隙率	materials
+# ---- chemistry and physics
+solution	溶液	chemistry
+solution	解|解决方案	mathematics
+compound	化合物	chemistry
+reagent	试剂	chemistry
+agent	试剂|药剂	chemistry
+agent	智能体	computer science
+catalyst	催化剂	chemistry
+yield strength	屈服强度	materials
+resolution	分辨率	imaging
+resolution	拆分	chemistry
+carrier	载流子	physics
+carrier	载体	biology
+medium	培养基	biology
+medium	介质	physics
+cell	细胞	biology
+cell	电池	electrochemistry
+cell	单元|晶胞	materials
+capacity	容量	electrochemistry
+capacity	能力|产能	general
+conductivity	电导率	physics
+band gap	带隙	physics
+density functional theory	密度泛函理论	physics
+molecular dynamics	分子动力学	physics
+first-principles	第一性原理	physics
+spectroscopy	光谱学|波谱	chemistry
+loading	载药量	pharmacology
+loading	加载|载荷	mechanics
+# ---- biology and medicine
+expression	表达	biology
+expression	表达式	mathematics
+culture	培养(物)	biology
+culture	文化	general
+model	模型	general
+model	型号	engineering
+in vitro	体外	biology	keep italics in Latin if the target style allows
+in vivo	体内	biology
+knockout	敲除	biology
+knockdown	敲低	biology
+pathway	通路	biology
+receptor	受体	biology
+biomarker	生物标志物	clinical
+prevalence	患病率	epidemiology
+incidence	发病率	epidemiology
+mortality	死亡率	epidemiology
+adverse event	不良事件	clinical
+placebo	安慰剂	clinical
+depressive symptoms	抑郁症状	clinical
+# ---- computing
+kernel	核函数	machine learning
+kernel	籽粒	agronomy
+kernel	内核	computer science
+deep learning	深度学习	machine learning
+neural network	神经网络	machine learning
+training set	训练集	machine learning
+test set	测试集	machine learning
+overfitting	过拟合	machine learning
+robustness	鲁棒性|稳健性	general
+benchmark	基准	general
+throughput	通量|吞吐量	general
+# ---- academic writing words with a fixed rendering
+abstract	摘要	general
+introduction	引言	general
+methods	方法	general
+materials and methods	材料与方法	general
+results	结果	general
+discussion	讨论	general
+conclusions	结论	general
+acknowledgments	致谢	general
+references	参考文献	general
+supporting information	支持信息	general
+et al.	等	general	in author-year citations keep the Latin name: 'Olsen 等 (2019)' or 'Olsen et al. (2019)'

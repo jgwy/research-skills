@@ -1,0 +1,5 @@
+id,manuscript_pid,claim,marker,reference_entry,support,source_id,file,version,cited_pid,cited_quote,passage_check,note
+L01,M2,The field team checked the Cedar staff in dry weather [1].,[1],"M6, R17 issue B",supported,R17-B,cited-revised.json,B,D1,The Cedar staff was checked in dry weather.,matched,The location and conditions match.
+L02,M2,The applied instrument offset was +0.8 mm [1].,[1],"M6, R17 issue B",not_supported,R17-B,cited-revised.json,B,D2,The instrument offset was −0.8 mm.,matched,The earlier issue has the same paragraph number and the opposite sign. See F01.
+L03,M4,"The check established stability in both dry and rainy conditions at Cedar [1, 2].",[1],"M6, R17 issue B",partially_supported,R17-B,cited-revised.json,B,D4,The dry-weather check met the 1.0 mm absolute offset criterion. The survey did not assess rainy conditions.,matched,Only the dry-weather part is documented.
+L04,M4,"The check established stability in both dry and rainy conditions at Cedar [1, 2].",[2],"M7, R18",undeterminable,,,,,,no_excerpt,Request the Cedar observations and dates from R18. Its title cannot establish seasonal coverage.

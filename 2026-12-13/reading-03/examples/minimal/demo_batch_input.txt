@@ -1,0 +1,16 @@
+# SYNTHETIC DEMO INPUT (format illustration only; invented text, not a real case or a prepared answer).
+# A deliberately flawed first version: unit EX1-P002#2 drops the hedge "may". Lines before the first @@ are ignored.
+@@ EX1-P001
+生物炭改良下的土壤水分保持
+@@ EX1-P002#1
+与未改良的对照相比，施用生物炭使土壤持水能力提高了18.4%（n = 12）[3, 5–7]。
+@@ EX1-P002#2
+该效应取决于颗粒大小。
+@@ EX1-P002#3
+施用量低于2 t/ha时未观察到差异。
+@@ EX1-P003#1
+水分保持与总孔隙体积相关（r = 0.71，p < 0.01），提示驱动该效应的是孔隙率而非表面化学性质。
+@@ EX1-P003#2
+Smith等（2019）报道了类似趋势。
+@@ EX1-P004
+图1. 改良与未改良土壤在25 °C下的持水曲线。

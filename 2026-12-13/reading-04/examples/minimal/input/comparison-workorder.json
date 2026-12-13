@@ -1,0 +1,9 @@
+{
+ "research_question": "Does coating W reduce the corrosion rate of mild steel in salt spray? (invented)",
+ "documents": [
+  {"source_document_id": "S-A", "file": "corpus/paper_a.md", "title": "Invented paper A"},
+  {"source_document_id": "S-B", "file": "corpus/paper_b.md", "title": "Invented paper B"}
+ ],
+ "comparison_fields": ["coating", "substrate", "exposure", "corrosion_rate", "conclusion", "limitations"],
+ "comparability_checks": ["material", "metric", "units", "conditions"]
+}

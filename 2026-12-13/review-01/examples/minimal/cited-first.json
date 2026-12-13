@@ -1,0 +1,9 @@
+{
+  "paper_id": "R17-A",
+  "title": "Example source. Cedar staff calibration",
+  "version": "A",
+  "paragraphs": [
+    {"paragraph_id": "D1", "section": "Scope", "text": "The Cedar staff was checked in dry weather."},
+    {"paragraph_id": "D2", "section": "Calibration", "text": "The instrument offset was +0.8 mm. Subtract the signed offset from the indicated height."}
+  ]
+}

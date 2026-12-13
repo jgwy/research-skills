@@ -1,0 +1,11 @@
+{
+  "paper_id": "R17-B",
+  "title": "Example source. Cedar staff calibration",
+  "version": "B",
+  "paragraphs": [
+    {"paragraph_id": "D1", "section": "Scope", "text": "The Cedar staff was checked in dry weather."},
+    {"paragraph_id": "D2", "section": "Calibration", "text": "The instrument offset was −0.8 mm. Subtract the signed offset from the indicated height."},
+    {"paragraph_id": "D3", "section": "Correction", "text": "Issue B supersedes issue A. The sign of the offset in the previous calibration paragraph was reversed during transcription."},
+    {"paragraph_id": "D4", "section": "Limits", "text": "The dry-weather check met the 1.0 mm absolute offset criterion. The survey did not assess rainy conditions."}
+  ]
+}

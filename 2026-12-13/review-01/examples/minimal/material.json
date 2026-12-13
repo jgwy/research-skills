@@ -1,0 +1,13 @@
+{
+  "paper_id": "CEDAR",
+  "title": "Example manuscript. Corrected staff height at Cedar",
+  "paragraphs": [
+    {"paragraph_id": "M1", "section": "Abstract", "text": "At Cedar, the corrected staff height was 102.7 mm."},
+    {"paragraph_id": "M2", "section": "Methods", "text": "The field team checked the Cedar staff in dry weather [1]. The applied instrument offset was +0.8 mm [1]. We subtracted this offset from the recorded height of 103.5 mm."},
+    {"paragraph_id": "M3", "section": "Results", "text": "Subtracting 0.8 mm gave 102.7 mm. The absolute offset was below the acceptance threshold of 1.0 mm."},
+    {"paragraph_id": "M4", "section": "Discussion", "text": "The check established stability in both dry and rainy conditions at Cedar [1, 2]."},
+    {"paragraph_id": "M5", "section": "Declarations", "text": "The single height observation and calculation are given in this note. No external funding or competing interests were declared."},
+    {"paragraph_id": "M6", "section": "References", "kind": "reference", "text": "1. Survey Office. Cedar staff calibration. Report R17, corrected issue B. 2031."},
+    {"paragraph_id": "M7", "section": "References", "kind": "reference", "text": "2. Field Group. Seasonal survey series. Report R18. 2031."}
+  ]
+}
