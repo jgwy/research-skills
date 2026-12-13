@@ -1,0 +1,2 @@
+{"case_id": "EXAMPLE-01", "task_instruction": "EXAMPLE ONLY (invented study). Fill the checklist table for the moth study and check the reader comment.",
+ "output_contract": {"case_id": "keep", "checklist_table": "item rows with located quotes", "status": "open points"}}

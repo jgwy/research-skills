@@ -1,0 +1,6 @@
+{
+ "case_id": "EXAMPLE-NOT-A-TEST-CASE",
+ "task_instruction": "Illustrative example only. Organize the files under /input/files by project and year, keep a single current copy of each document, flag earlier revisions, and answer: which version of the analysis notes defines the outlier rule?",
+ "questions": ["Which version of the analysis notes defines the outlier rule, and what is it?"],
+ "output_contract": {"case_id": "as given", "holdings": "documents, folders, versions", "process_record": "checksums and operations", "open_problems": "what was not done and why", "run_status": "done|partial|not_done"}
+}

@@ -1,0 +1,1723 @@
+{
+ "version": "checklists 1.2",
+ "grading": {
+  "item_judgements": {
+   "low": "evidence shows the safeguard is in place",
+   "some_concerns": "partially in place, unclear, or minor problem stated",
+   "high": "evidence shows the safeguard is missing or a problem that can change the result",
+   "not_reported": "searched, nothing reported (counts as some_concerns for bias items)",
+   "not_applicable": "item does not apply to this study (say why)"
+  },
+  "bias_presence": {
+   "present": "a quoted sentence shows the problem",
+   "possible": "indirect sign or partial reporting",
+   "no_signal": "the safeguard is described",
+   "insufficient_evidence": "not reported / text unavailable"
+  },
+  "overall_rule": "overall = high if any bias item is high, or >= 3 bias items are some_concerns/not_reported; some_concerns if any bias item is some_concerns or not_reported; low if all bias items are low; a document supplied only as an abstract is graded insufficient_evidence (not assessable), with the provisional rule result shown",
+  "abstain_rule": "use not_reported (with the terms you searched) instead of guessing; never fill a missing safeguard with a plausible assumption"
+ },
+ "checklists": {
+  "rct": {
+   "name": "Randomised trial checklist (RoB 2 domains, condensed)",
+   "applies_to": "randomised controlled / cluster trials",
+   "items": [
+    {
+     "id": "D1",
+     "category": "design",
+     "question": "Does the design support the type of conclusion drawn (causal vs associative, generalisation beyond the sample)?",
+     "evidence_needed": "the design sentence + the conclusion sentence",
+     "keywords": [
+      "conclu",
+      "suggest",
+      "cause",
+      "causal",
+      "effect of",
+      "associated",
+      "prevent",
+      "demonstrat",
+      "generali"
+     ]
+    },
+    {
+     "id": "B1",
+     "category": "bias",
+     "question": "Randomisation: sequence generation and allocation concealment described; baseline balance?",
+     "evidence_needed": "method of randomisation, concealment, baseline table",
+     "keywords": [
+      "random",
+      "allocation",
+      "conceal",
+      "sealed",
+      "block",
+      "stratif",
+      "baseline"
+     ]
+    },
+    {
+     "id": "B2",
+     "category": "bias",
+     "question": "Deviations from intended interventions: blinding of participants/personnel; analysis by intention to treat?",
+     "evidence_needed": "blinding statement, ITT/per-protocol",
+     "keywords": [
+      "blind",
+      "mask",
+      "placebo",
+      "intention[- ]to[- ]treat",
+      "per[- ]protocol",
+      "open[- ]label"
+     ]
+    },
+    {
+     "id": "B3",
+     "category": "bias",
+     "question": "Missing outcome data: attrition reported, balanced, handled?",
+     "evidence_needed": "flow numbers, dropouts, imputation",
+     "keywords": [
+      "lost to follow",
+      "drop",
+      "withdr",
+      "attrition",
+      "missing",
+      "imput",
+      "completed"
+     ]
+    },
+    {
+     "id": "B4",
+     "category": "bias",
+     "question": "Outcome measurement: valid instrument; assessors blinded?",
+     "evidence_needed": "outcome instrument and assessor blinding",
+     "keywords": [
+      "assessor",
+      "outcome",
+      "measured",
+      "scale",
+      "questionnaire",
+      "validated",
+      "blind"
+     ]
+    },
+    {
+     "id": "B5",
+     "category": "bias",
+     "question": "Selective reporting: registered protocol/pre-specified outcomes match the reported ones?",
+     "evidence_needed": "registration id or protocol",
+     "keywords": [
+      "regist",
+      "NCT",
+      "ISRCTN",
+      "ChiCTR",
+      "protocol",
+      "pre-?specified",
+      "primary outcome"
+     ]
+    },
+    {
+     "id": "S1",
+     "category": "evidence",
+     "question": "Is the sample size stated and justified (power calculation or rationale)?",
+     "evidence_needed": "n, power or sample-size sentence",
+     "keywords": [
+      "sample size",
+      "power",
+      "participants",
+      "patients",
+      "\\bn ?= ?\\d",
+      "enrolled",
+      "were included",
+      "specimens",
+      "samples"
+     ]
+    },
+    {
+     "id": "S2",
+     "category": "evidence",
+     "question": "Are the statistical methods appropriate and described (tests, models, effect sizes with uncertainty)?",
+     "evidence_needed": "statistics paragraph and an effect estimate with CI/SD/p",
+     "keywords": [
+      "statistical",
+      "regression",
+      "anova",
+      "t-test",
+      "chi",
+      "confidence interval",
+      "95% ?CI",
+      "p ?[<=]",
+      "standard deviation",
+      "mean"
+     ]
+    },
+    {
+     "id": "S4",
+     "category": "evidence",
+     "question": "Are the numbers analysed in each group given, and are harms / adverse events reported?",
+     "evidence_needed": "group sizes in the analysis; adverse events sentence",
+     "keywords": [
+      "analysed",
+      "analyzed",
+      "adverse",
+      "harm",
+      "side effect",
+      "safety"
+     ]
+    },
+    {
+     "id": "S3",
+     "category": "evidence",
+     "question": "Do the reported results support the stated conclusion (direction, size, precision)?",
+     "evidence_needed": "the main result sentence + the conclusion sentence",
+     "keywords": [
+      "conclude",
+      "in conclusion",
+      "suggest",
+      "demonstrate",
+      "significant",
+      "associated with",
+      "improved",
+      "reduced",
+      "increased"
+     ]
+    },
+    {
+     "id": "D2",
+     "category": "design",
+     "question": "Is the study design stated explicitly?",
+     "evidence_needed": "a sentence naming the design",
+     "keywords": [
+      "design",
+      "randomi[sz]ed",
+      "cohort",
+      "cross-sectional",
+      "case-control",
+      "we conducted",
+      "we performed",
+      "study was"
+     ]
+    },
+    {
+     "id": "R2",
+     "category": "reporting",
+     "question": "Are limitations acknowledged by the authors?",
+     "evidence_needed": "limitations sentence/section",
+     "keywords": [
+      "limitation",
+      "limited by",
+      "caveat",
+      "should be interpreted with caution",
+      "weakness"
+     ]
+    },
+    {
+     "id": "R3",
+     "category": "reporting",
+     "question": "Are funding and competing interests declared?",
+     "evidence_needed": "funding / conflict of interest statement",
+     "keywords": [
+      "funding",
+      "funded by",
+      "grant",
+      "competing interest",
+      "conflict of interest",
+      "declare"
+     ]
+    },
+    {
+     "id": "R4",
+     "category": "reporting",
+     "question": "Is ethics approval / consent reported (where humans or animals are involved)?",
+     "evidence_needed": "ethics statement",
+     "keywords": [
+      "ethic",
+      "approved by",
+      "informed consent",
+      "institutional review board",
+      "IRB",
+      "animal care"
+     ]
+    },
+    {
+     "id": "R5",
+     "category": "reporting",
+     "question": "Are data / code availability stated?",
+     "evidence_needed": "availability statement",
+     "keywords": [
+      "data availability",
+      "available from",
+      "available at",
+      "github",
+      "repository",
+      "supplementary",
+      "upon request",
+      "data sharing",
+      "data are (available|deposited|accessible)"
+     ]
+    }
+   ]
+  },
+  "observational": {
+   "name": "Observational study checklist (ROBINS-I / NOS domains, condensed)",
+   "applies_to": "cohort, case-control, cross-sectional",
+   "items": [
+    {
+     "id": "D1",
+     "category": "design",
+     "question": "Does the design support the type of conclusion drawn (causal vs associative, generalisation beyond the sample)?",
+     "evidence_needed": "the design sentence + the conclusion sentence",
+     "keywords": [
+      "conclu",
+      "suggest",
+      "cause",
+      "causal",
+      "effect of",
+      "associated",
+      "prevent",
+      "demonstrat",
+      "generali"
+     ]
+    },
+    {
+     "id": "B1",
+     "category": "bias",
+     "question": "Confounding: key confounders identified and adjusted?",
+     "evidence_needed": "adjustment set / multivariable model",
+     "keywords": [
+      "confound",
+      "adjust",
+      "covariat",
+      "multivariable",
+      "propensity",
+      "matched"
+     ]
+    },
+    {
+     "id": "B2",
+     "category": "bias",
+     "question": "Selection of participants: source population, eligibility, response rate?",
+     "evidence_needed": "recruitment and eligibility sentences",
+     "keywords": [
+      "recruit",
+      "eligib",
+      "inclusion criteria",
+      "exclusion criteria",
+      "response rate",
+      "registry",
+      "enrolled"
+     ]
+    },
+    {
+     "id": "B3",
+     "category": "bias",
+     "question": "Measurement of exposure and outcome: valid, same for all groups, blinded?",
+     "evidence_needed": "measurement description",
+     "keywords": [
+      "measured",
+      "assessed",
+      "questionnaire",
+      "self-report",
+      "validated",
+      "record",
+      "diagnos"
+     ]
+    },
+    {
+     "id": "B4",
+     "category": "bias",
+     "question": "Missing data and follow-up: completeness reported and handled?",
+     "evidence_needed": "follow-up / missing data sentences",
+     "keywords": [
+      "follow-up",
+      "lost to",
+      "missing",
+      "imput",
+      "complete case"
+     ]
+    },
+    {
+     "id": "B5",
+     "category": "bias",
+     "question": "Selective reporting / multiple analyses: pre-specified analysis, multiplicity?",
+     "evidence_needed": "analysis plan or registration",
+     "keywords": [
+      "pre-?specified",
+      "protocol",
+      "regist",
+      "multiple comparison",
+      "bonferroni",
+      "exploratory"
+     ]
+    },
+    {
+     "id": "S1",
+     "category": "evidence",
+     "question": "Is the sample size stated and justified (power calculation or rationale)?",
+     "evidence_needed": "n, power or sample-size sentence",
+     "keywords": [
+      "sample size",
+      "power",
+      "participants",
+      "patients",
+      "\\bn ?= ?\\d",
+      "enrolled",
+      "were included",
+      "specimens",
+      "samples"
+     ]
+    },
+    {
+     "id": "S2",
+     "category": "evidence",
+     "question": "Are the statistical methods appropriate and described (tests, models, effect sizes with uncertainty)?",
+     "evidence_needed": "statistics paragraph and an effect estimate with CI/SD/p",
+     "keywords": [
+      "statistical",
+      "regression",
+      "anova",
+      "t-test",
+      "chi",
+      "confidence interval",
+      "95% ?CI",
+      "p ?[<=]",
+      "standard deviation",
+      "mean"
+     ]
+    },
+    {
+     "id": "S3",
+     "category": "evidence",
+     "question": "Do the reported results support the stated conclusion (direction, size, precision)?",
+     "evidence_needed": "the main result sentence + the conclusion sentence",
+     "keywords": [
+      "conclude",
+      "in conclusion",
+      "suggest",
+      "demonstrate",
+      "significant",
+      "associated with",
+      "improved",
+      "reduced",
+      "increased"
+     ]
+    },
+    {
+     "id": "D2",
+     "category": "design",
+     "question": "Is the study design stated explicitly?",
+     "evidence_needed": "a sentence naming the design",
+     "keywords": [
+      "design",
+      "randomi[sz]ed",
+      "cohort",
+      "cross-sectional",
+      "case-control",
+      "we conducted",
+      "we performed",
+      "study was"
+     ]
+    },
+    {
+     "id": "R2",
+     "category": "reporting",
+     "question": "Are limitations acknowledged by the authors?",
+     "evidence_needed": "limitations sentence/section",
+     "keywords": [
+      "limitation",
+      "limited by",
+      "caveat",
+      "should be interpreted with caution",
+      "weakness"
+     ]
+    },
+    {
+     "id": "R3",
+     "category": "reporting",
+     "question": "Are funding and competing interests declared?",
+     "evidence_needed": "funding / conflict of interest statement",
+     "keywords": [
+      "funding",
+      "funded by",
+      "grant",
+      "competing interest",
+      "conflict of interest",
+      "declare"
+     ]
+    },
+    {
+     "id": "R4",
+     "category": "reporting",
+     "question": "Is ethics approval / consent reported (where humans or animals are involved)?",
+     "evidence_needed": "ethics statement",
+     "keywords": [
+      "ethic",
+      "approved by",
+      "informed consent",
+      "institutional review board",
+      "IRB",
+      "animal care"
+     ]
+    },
+    {
+     "id": "R5",
+     "category": "reporting",
+     "question": "Are data / code availability stated?",
+     "evidence_needed": "availability statement",
+     "keywords": [
+      "data availability",
+      "available from",
+      "available at",
+      "github",
+      "repository",
+      "supplementary",
+      "upon request",
+      "data sharing",
+      "data are (available|deposited|accessible)"
+     ]
+    }
+   ]
+  },
+  "systematic_review": {
+   "name": "Systematic review checklist (AMSTAR 2 domains, condensed)",
+   "applies_to": "systematic reviews / meta-analyses",
+   "items": [
+    {
+     "id": "D1",
+     "category": "design",
+     "question": "Does the design support the type of conclusion drawn (causal vs associative, generalisation beyond the sample)?",
+     "evidence_needed": "the design sentence + the conclusion sentence",
+     "keywords": [
+      "conclu",
+      "suggest",
+      "cause",
+      "causal",
+      "effect of",
+      "associated",
+      "prevent",
+      "demonstrat",
+      "generali"
+     ]
+    },
+    {
+     "id": "B1",
+     "category": "bias",
+     "question": "Protocol registered before the review (e.g. PROSPERO)?",
+     "evidence_needed": "registration",
+     "keywords": [
+      "PROSPERO",
+      "regist",
+      "protocol"
+     ]
+    },
+    {
+     "id": "B2",
+     "category": "bias",
+     "question": "Comprehensive search (databases, dates, grey literature, no undue limits)?",
+     "evidence_needed": "search description",
+     "keywords": [
+      "searched",
+      "database",
+      "MEDLINE",
+      "Embase",
+      "Web of Science",
+      "grey",
+      "search strategy"
+     ]
+    },
+    {
+     "id": "B3",
+     "category": "bias",
+     "question": "Duplicate study selection and data extraction?",
+     "evidence_needed": "two reviewers",
+     "keywords": [
+      "two reviewers",
+      "independently",
+      "in duplicate",
+      "disagreement",
+      "consensus"
+     ]
+    },
+    {
+     "id": "B4",
+     "category": "bias",
+     "question": "Risk of bias of included studies assessed and used in interpretation?",
+     "evidence_needed": "RoB tool",
+     "keywords": [
+      "risk of bias",
+      "quality assessment",
+      "Cochrane",
+      "Newcastle",
+      "GRADE",
+      "RoB"
+     ]
+    },
+    {
+     "id": "B5",
+     "category": "bias",
+     "question": "Appropriate synthesis, heterogeneity and publication bias assessed?",
+     "evidence_needed": "meta-analysis model, I2, funnel",
+     "keywords": [
+      "random[- ]effects",
+      "fixed[- ]effect",
+      "heterogeneity",
+      "I2|I\\^2|I²",
+      "funnel",
+      "Egger",
+      "publication bias"
+     ]
+    },
+    {
+     "id": "S1",
+     "category": "evidence",
+     "question": "Is the sample size stated and justified (power calculation or rationale)?",
+     "evidence_needed": "n, power or sample-size sentence",
+     "keywords": [
+      "sample size",
+      "power",
+      "participants",
+      "patients",
+      "\\bn ?= ?\\d",
+      "enrolled",
+      "were included",
+      "specimens",
+      "samples"
+     ]
+    },
+    {
+     "id": "S2",
+     "category": "evidence",
+     "question": "Are the statistical methods appropriate and described (tests, models, effect sizes with uncertainty)?",
+     "evidence_needed": "statistics paragraph and an effect estimate with CI/SD/p",
+     "keywords": [
+      "statistical",
+      "regression",
+      "anova",
+      "t-test",
+      "chi",
+      "confidence interval",
+      "95% ?CI",
+      "p ?[<=]",
+      "standard deviation",
+      "mean"
+     ]
+    },
+    {
+     "id": "S3",
+     "category": "evidence",
+     "question": "Do the reported results support the stated conclusion (direction, size, precision)?",
+     "evidence_needed": "the main result sentence + the conclusion sentence",
+     "keywords": [
+      "conclude",
+      "in conclusion",
+      "suggest",
+      "demonstrate",
+      "significant",
+      "associated with",
+      "improved",
+      "reduced",
+      "increased"
+     ]
+    },
+    {
+     "id": "D2",
+     "category": "design",
+     "question": "Is the study design stated explicitly?",
+     "evidence_needed": "a sentence naming the design",
+     "keywords": [
+      "design",
+      "randomi[sz]ed",
+      "cohort",
+      "cross-sectional",
+      "case-control",
+      "we conducted",
+      "we performed",
+      "study was"
+     ]
+    },
+    {
+     "id": "R2",
+     "category": "reporting",
+     "question": "Are limitations acknowledged by the authors?",
+     "evidence_needed": "limitations sentence/section",
+     "keywords": [
+      "limitation",
+      "limited by",
+      "caveat",
+      "should be interpreted with caution",
+      "weakness"
+     ]
+    },
+    {
+     "id": "R3",
+     "category": "reporting",
+     "question": "Are funding and competing interests declared?",
+     "evidence_needed": "funding / conflict of interest statement",
+     "keywords": [
+      "funding",
+      "funded by",
+      "grant",
+      "competing interest",
+      "conflict of interest",
+      "declare"
+     ]
+    },
+    {
+     "id": "R4",
+     "category": "reporting",
+     "question": "Is ethics approval / consent reported (where humans or animals are involved)?",
+     "evidence_needed": "ethics statement",
+     "keywords": [
+      "ethic",
+      "approved by",
+      "informed consent",
+      "institutional review board",
+      "IRB",
+      "animal care"
+     ]
+    },
+    {
+     "id": "R5",
+     "category": "reporting",
+     "question": "Are data / code availability stated?",
+     "evidence_needed": "availability statement",
+     "keywords": [
+      "data availability",
+      "available from",
+      "available at",
+      "github",
+      "repository",
+      "supplementary",
+      "upon request",
+      "data sharing",
+      "data are (available|deposited|accessible)"
+     ]
+    }
+   ]
+  },
+  "diagnostic": {
+   "name": "Diagnostic accuracy checklist (QUADAS-2 domains, condensed)",
+   "applies_to": "diagnostic / prognostic accuracy studies",
+   "items": [
+    {
+     "id": "D1",
+     "category": "design",
+     "question": "Does the design support the type of conclusion drawn (causal vs associative, generalisation beyond the sample)?",
+     "evidence_needed": "the design sentence + the conclusion sentence",
+     "keywords": [
+      "conclu",
+      "suggest",
+      "cause",
+      "causal",
+      "effect of",
+      "associated",
+      "prevent",
+      "demonstrat",
+      "generali"
+     ]
+    },
+    {
+     "id": "B1",
+     "category": "bias",
+     "question": "Patient selection: consecutive/random sample, case-control design avoided?",
+     "evidence_needed": "recruitment",
+     "keywords": [
+      "consecutive",
+      "random sample",
+      "case-control",
+      "enrolled",
+      "recruit"
+     ]
+    },
+    {
+     "id": "B2",
+     "category": "bias",
+     "question": "Index test: interpreted without knowledge of reference; threshold pre-specified?",
+     "evidence_needed": "blinding, threshold",
+     "keywords": [
+      "blind",
+      "threshold",
+      "cut-?off",
+      "pre-?specified",
+      "index test"
+     ]
+    },
+    {
+     "id": "B3",
+     "category": "bias",
+     "question": "Reference standard: likely to classify correctly; blinded to index test?",
+     "evidence_needed": "reference standard",
+     "keywords": [
+      "reference standard",
+      "gold standard",
+      "confirmed by",
+      "histolog",
+      "blind"
+     ]
+    },
+    {
+     "id": "B4",
+     "category": "bias",
+     "question": "Flow and timing: all patients received the same reference standard; interval appropriate; all analysed?",
+     "evidence_needed": "flow numbers",
+     "keywords": [
+      "excluded",
+      "interval",
+      "all patients",
+      "flow",
+      "indeterminate",
+      "missing"
+     ]
+    },
+    {
+     "id": "S1",
+     "category": "evidence",
+     "question": "Is the sample size stated and justified (power calculation or rationale)?",
+     "evidence_needed": "n, power or sample-size sentence",
+     "keywords": [
+      "sample size",
+      "power",
+      "participants",
+      "patients",
+      "\\bn ?= ?\\d",
+      "enrolled",
+      "were included",
+      "specimens",
+      "samples"
+     ]
+    },
+    {
+     "id": "S2",
+     "category": "evidence",
+     "question": "Are the statistical methods appropriate and described (tests, models, effect sizes with uncertainty)?",
+     "evidence_needed": "statistics paragraph and an effect estimate with CI/SD/p",
+     "keywords": [
+      "statistical",
+      "regression",
+      "anova",
+      "t-test",
+      "chi",
+      "confidence interval",
+      "95% ?CI",
+      "p ?[<=]",
+      "standard deviation",
+      "mean"
+     ]
+    },
+    {
+     "id": "S3",
+     "category": "evidence",
+     "question": "Do the reported results support the stated conclusion (direction, size, precision)?",
+     "evidence_needed": "the main result sentence + the conclusion sentence",
+     "keywords": [
+      "conclude",
+      "in conclusion",
+      "suggest",
+      "demonstrate",
+      "significant",
+      "associated with",
+      "improved",
+      "reduced",
+      "increased"
+     ]
+    },
+    {
+     "id": "D2",
+     "category": "design",
+     "question": "Is the study design stated explicitly?",
+     "evidence_needed": "a sentence naming the design",
+     "keywords": [
+      "design",
+      "randomi[sz]ed",
+      "cohort",
+      "cross-sectional",
+      "case-control",
+      "we conducted",
+      "we performed",
+      "study was"
+     ]
+    },
+    {
+     "id": "R2",
+     "category": "reporting",
+     "question": "Are limitations acknowledged by the authors?",
+     "evidence_needed": "limitations sentence/section",
+     "keywords": [
+      "limitation",
+      "limited by",
+      "caveat",
+      "should be interpreted with caution",
+      "weakness"
+     ]
+    },
+    {
+     "id": "R3",
+     "category": "reporting",
+     "question": "Are funding and competing interests declared?",
+     "evidence_needed": "funding / conflict of interest statement",
+     "keywords": [
+      "funding",
+      "funded by",
+      "grant",
+      "competing interest",
+      "conflict of interest",
+      "declare"
+     ]
+    },
+    {
+     "id": "R4",
+     "category": "reporting",
+     "question": "Is ethics approval / consent reported (where humans or animals are involved)?",
+     "evidence_needed": "ethics statement",
+     "keywords": [
+      "ethic",
+      "approved by",
+      "informed consent",
+      "institutional review board",
+      "IRB",
+      "animal care"
+     ]
+    },
+    {
+     "id": "R5",
+     "category": "reporting",
+     "question": "Are data / code availability stated?",
+     "evidence_needed": "availability statement",
+     "keywords": [
+      "data availability",
+      "available from",
+      "available at",
+      "github",
+      "repository",
+      "supplementary",
+      "upon request",
+      "data sharing",
+      "data are (available|deposited|accessible)"
+     ]
+    }
+   ]
+  },
+  "experimental_lab": {
+   "name": "Laboratory / animal experiment checklist (ARRIVE / SYRCLE-inspired, condensed)",
+   "applies_to": "in vitro, animal, materials or physical experiments",
+   "items": [
+    {
+     "id": "D1",
+     "category": "design",
+     "question": "Does the design support the type of conclusion drawn (causal vs associative, generalisation beyond the sample)?",
+     "evidence_needed": "the design sentence + the conclusion sentence",
+     "keywords": [
+      "conclu",
+      "suggest",
+      "cause",
+      "causal",
+      "effect of",
+      "associated",
+      "prevent",
+      "demonstrat",
+      "generali"
+     ]
+    },
+    {
+     "id": "B1",
+     "category": "bias",
+     "question": "Controls and comparators appropriate (negative/positive/vehicle controls)?",
+     "evidence_needed": "control description",
+     "keywords": [
+      "control",
+      "vehicle",
+      "sham",
+      "baseline",
+      "reference sample",
+      "untreated"
+     ]
+    },
+    {
+     "id": "B2",
+     "category": "bias",
+     "question": "Randomisation / blinding of samples or animals to conditions and assessment?",
+     "evidence_needed": "randomisation or blinding statement",
+     "keywords": [
+      "random",
+      "blind",
+      "mask",
+      "allocated"
+     ]
+    },
+    {
+     "id": "B3",
+     "category": "bias",
+     "question": "Replication: independent replicates (biological vs technical) and n per group stated?",
+     "evidence_needed": "replicate counts",
+     "keywords": [
+      "replicate",
+      "triplicate",
+      "independent experiments",
+      "n ?= ?\\d",
+      "repeated",
+      "per group"
+     ]
+    },
+    {
+     "id": "B4",
+     "category": "bias",
+     "question": "Measurement validity: instruments, calibration, units, detection limits?",
+     "evidence_needed": "methods sentences",
+     "keywords": [
+      "calibrat",
+      "instrument",
+      "measured",
+      "detection limit",
+      "accuracy",
+      "precision",
+      "uncertainty"
+     ]
+    },
+    {
+     "id": "B5",
+     "category": "bias",
+     "question": "Selective reporting / data exclusion: all experiments and exclusions reported?",
+     "evidence_needed": "exclusion statements",
+     "keywords": [
+      "excluded",
+      "outlier",
+      "not shown",
+      "representative",
+      "all data"
+     ]
+    },
+    {
+     "id": "S1",
+     "category": "evidence",
+     "question": "Is the sample size stated and justified (power calculation or rationale)?",
+     "evidence_needed": "n, power or sample-size sentence",
+     "keywords": [
+      "sample size",
+      "power",
+      "participants",
+      "patients",
+      "\\bn ?= ?\\d",
+      "enrolled",
+      "were included",
+      "specimens",
+      "samples"
+     ]
+    },
+    {
+     "id": "S2",
+     "category": "evidence",
+     "question": "Are the statistical methods appropriate and described (tests, models, effect sizes with uncertainty)?",
+     "evidence_needed": "statistics paragraph and an effect estimate with CI/SD/p",
+     "keywords": [
+      "statistical",
+      "regression",
+      "anova",
+      "t-test",
+      "chi",
+      "confidence interval",
+      "95% ?CI",
+      "p ?[<=]",
+      "standard deviation",
+      "mean"
+     ]
+    },
+    {
+     "id": "S3",
+     "category": "evidence",
+     "question": "Do the reported results support the stated conclusion (direction, size, precision)?",
+     "evidence_needed": "the main result sentence + the conclusion sentence",
+     "keywords": [
+      "conclude",
+      "in conclusion",
+      "suggest",
+      "demonstrate",
+      "significant",
+      "associated with",
+      "improved",
+      "reduced",
+      "increased"
+     ]
+    },
+    {
+     "id": "D2",
+     "category": "design",
+     "question": "Is the study design stated explicitly?",
+     "evidence_needed": "a sentence naming the design",
+     "keywords": [
+      "design",
+      "randomi[sz]ed",
+      "cohort",
+      "cross-sectional",
+      "case-control",
+      "we conducted",
+      "we performed",
+      "study was"
+     ]
+    },
+    {
+     "id": "R2",
+     "category": "reporting",
+     "question": "Are limitations acknowledged by the authors?",
+     "evidence_needed": "limitations sentence/section",
+     "keywords": [
+      "limitation",
+      "limited by",
+      "caveat",
+      "should be interpreted with caution",
+      "weakness"
+     ]
+    },
+    {
+     "id": "R3",
+     "category": "reporting",
+     "question": "Are funding and competing interests declared?",
+     "evidence_needed": "funding / conflict of interest statement",
+     "keywords": [
+      "funding",
+      "funded by",
+      "grant",
+      "competing interest",
+      "conflict of interest",
+      "declare"
+     ]
+    },
+    {
+     "id": "R4",
+     "category": "reporting",
+     "question": "Is ethics approval / consent reported (where humans or animals are involved)?",
+     "evidence_needed": "ethics statement",
+     "keywords": [
+      "ethic",
+      "approved by",
+      "informed consent",
+      "institutional review board",
+      "IRB",
+      "animal care"
+     ]
+    },
+    {
+     "id": "R5",
+     "category": "reporting",
+     "question": "Are data / code availability stated?",
+     "evidence_needed": "availability statement",
+     "keywords": [
+      "data availability",
+      "available from",
+      "available at",
+      "github",
+      "repository",
+      "supplementary",
+      "upon request",
+      "data sharing",
+      "data are (available|deposited|accessible)"
+     ]
+    }
+   ]
+  },
+  "computational": {
+   "name": "Computational / modelling study checklist (condensed)",
+   "applies_to": "simulation, machine learning, modelling, theory",
+   "items": [
+    {
+     "id": "D1",
+     "category": "design",
+     "question": "Does the design support the type of conclusion drawn (causal vs associative, generalisation beyond the sample)?",
+     "evidence_needed": "the design sentence + the conclusion sentence",
+     "keywords": [
+      "conclu",
+      "suggest",
+      "cause",
+      "causal",
+      "effect of",
+      "associated",
+      "prevent",
+      "demonstrat",
+      "generali"
+     ]
+    },
+    {
+     "id": "B1",
+     "category": "bias",
+     "question": "Data and benchmark: source, size, splits and leakage control described?",
+     "evidence_needed": "dataset description",
+     "keywords": [
+      "dataset",
+      "training",
+      "test set",
+      "validation",
+      "split",
+      "cross-validation",
+      "benchmark"
+     ]
+    },
+    {
+     "id": "B2",
+     "category": "bias",
+     "question": "Baselines / comparators fair and tuned equally?",
+     "evidence_needed": "baseline description",
+     "keywords": [
+      "baseline",
+      "compared with",
+      "state[- ]of[- ]the[- ]art",
+      "outperform",
+      "ablation"
+     ]
+    },
+    {
+     "id": "B3",
+     "category": "bias",
+     "question": "Model assumptions, parameters and validation against experiment / ground truth?",
+     "evidence_needed": "validation statement",
+     "keywords": [
+      "assum",
+      "parameter",
+      "validated",
+      "experimental data",
+      "ground truth",
+      "convergence",
+      "sensitivity analysis"
+     ]
+    },
+    {
+     "id": "B4",
+     "category": "bias",
+     "question": "Uncertainty / variability reported (seeds, error bars, repeats)?",
+     "evidence_needed": "variance reporting",
+     "keywords": [
+      "standard deviation",
+      "error bar",
+      "seed",
+      "repeated",
+      "confidence interval",
+      "uncertainty",
+      "variance"
+     ]
+    },
+    {
+     "id": "B5",
+     "category": "bias",
+     "question": "Reproducibility: code, data, hyper-parameters available?",
+     "evidence_needed": "availability",
+     "keywords": [
+      "code",
+      "github",
+      "available",
+      "hyper-?parameter",
+      "software",
+      "version"
+     ]
+    },
+    {
+     "id": "S1",
+     "category": "evidence",
+     "question": "Is the sample size stated and justified (power calculation or rationale)?",
+     "evidence_needed": "n, power or sample-size sentence",
+     "keywords": [
+      "sample size",
+      "power",
+      "participants",
+      "patients",
+      "\\bn ?= ?\\d",
+      "enrolled",
+      "were included",
+      "specimens",
+      "samples"
+     ]
+    },
+    {
+     "id": "S2",
+     "category": "evidence",
+     "question": "Are the statistical methods appropriate and described (tests, models, effect sizes with uncertainty)?",
+     "evidence_needed": "statistics paragraph and an effect estimate with CI/SD/p",
+     "keywords": [
+      "statistical",
+      "regression",
+      "anova",
+      "t-test",
+      "chi",
+      "confidence interval",
+      "95% ?CI",
+      "p ?[<=]",
+      "standard deviation",
+      "mean"
+     ]
+    },
+    {
+     "id": "S3",
+     "category": "evidence",
+     "question": "Do the reported results support the stated conclusion (direction, size, precision)?",
+     "evidence_needed": "the main result sentence + the conclusion sentence",
+     "keywords": [
+      "conclude",
+      "in conclusion",
+      "suggest",
+      "demonstrate",
+      "significant",
+      "associated with",
+      "improved",
+      "reduced",
+      "increased"
+     ]
+    },
+    {
+     "id": "D2",
+     "category": "design",
+     "question": "Is the study design stated explicitly?",
+     "evidence_needed": "a sentence naming the design",
+     "keywords": [
+      "design",
+      "randomi[sz]ed",
+      "cohort",
+      "cross-sectional",
+      "case-control",
+      "we conducted",
+      "we performed",
+      "study was"
+     ]
+    },
+    {
+     "id": "R2",
+     "category": "reporting",
+     "question": "Are limitations acknowledged by the authors?",
+     "evidence_needed": "limitations sentence/section",
+     "keywords": [
+      "limitation",
+      "limited by",
+      "caveat",
+      "should be interpreted with caution",
+      "weakness"
+     ]
+    },
+    {
+     "id": "R3",
+     "category": "reporting",
+     "question": "Are funding and competing interests declared?",
+     "evidence_needed": "funding / conflict of interest statement",
+     "keywords": [
+      "funding",
+      "funded by",
+      "grant",
+      "competing interest",
+      "conflict of interest",
+      "declare"
+     ]
+    },
+    {
+     "id": "R4",
+     "category": "reporting",
+     "question": "Is ethics approval / consent reported (where humans or animals are involved)?",
+     "evidence_needed": "ethics statement",
+     "keywords": [
+      "ethic",
+      "approved by",
+      "informed consent",
+      "institutional review board",
+      "IRB",
+      "animal care"
+     ]
+    },
+    {
+     "id": "R5",
+     "category": "reporting",
+     "question": "Are data / code availability stated?",
+     "evidence_needed": "availability statement",
+     "keywords": [
+      "data availability",
+      "available from",
+      "available at",
+      "github",
+      "repository",
+      "supplementary",
+      "upon request",
+      "data sharing",
+      "data are (available|deposited|accessible)"
+     ]
+    }
+   ]
+  },
+  "qualitative": {
+   "name": "Qualitative study checklist (CASP/COREQ-inspired, condensed)",
+   "applies_to": "interviews, focus groups, ethnography",
+   "items": [
+    {
+     "id": "D1",
+     "category": "design",
+     "question": "Does the design support the type of conclusion drawn (causal vs associative, generalisation beyond the sample)?",
+     "evidence_needed": "the design sentence + the conclusion sentence",
+     "keywords": [
+      "conclu",
+      "suggest",
+      "cause",
+      "causal",
+      "effect of",
+      "associated",
+      "prevent",
+      "demonstrat",
+      "generali"
+     ]
+    },
+    {
+     "id": "B1",
+     "category": "bias",
+     "question": "Sampling and recruitment appropriate to the aim; saturation discussed?",
+     "evidence_needed": "sampling statement",
+     "keywords": [
+      "purposive",
+      "sampling",
+      "recruit",
+      "saturation",
+      "participants"
+     ]
+    },
+    {
+     "id": "B2",
+     "category": "bias",
+     "question": "Data collection described (guide, setting, recording)?",
+     "evidence_needed": "data collection",
+     "keywords": [
+      "interview",
+      "focus group",
+      "guide",
+      "recorded",
+      "transcribed"
+     ]
+    },
+    {
+     "id": "B3",
+     "category": "bias",
+     "question": "Analysis rigorous (method, coders, reflexivity)?",
+     "evidence_needed": "analysis method",
+     "keywords": [
+      "thematic",
+      "coding",
+      "coded",
+      "framework",
+      "reflexiv",
+      "two researchers"
+     ]
+    },
+    {
+     "id": "B4",
+     "category": "bias",
+     "question": "Findings supported by data (quotes) and credibility checks?",
+     "evidence_needed": "quotes / member checking",
+     "keywords": [
+      "quote",
+      "member check",
+      "triangulat",
+      "credib"
+     ]
+    },
+    {
+     "id": "S1",
+     "category": "evidence",
+     "question": "Is the sample size stated and justified (power calculation or rationale)?",
+     "evidence_needed": "n, power or sample-size sentence",
+     "keywords": [
+      "sample size",
+      "power",
+      "participants",
+      "patients",
+      "\\bn ?= ?\\d",
+      "enrolled",
+      "were included",
+      "specimens",
+      "samples"
+     ]
+    },
+    {
+     "id": "S2",
+     "category": "evidence",
+     "question": "Are the statistical methods appropriate and described (tests, models, effect sizes with uncertainty)?",
+     "evidence_needed": "statistics paragraph and an effect estimate with CI/SD/p",
+     "keywords": [
+      "statistical",
+      "regression",
+      "anova",
+      "t-test",
+      "chi",
+      "confidence interval",
+      "95% ?CI",
+      "p ?[<=]",
+      "standard deviation",
+      "mean"
+     ]
+    },
+    {
+     "id": "S3",
+     "category": "evidence",
+     "question": "Do the reported results support the stated conclusion (direction, size, precision)?",
+     "evidence_needed": "the main result sentence + the conclusion sentence",
+     "keywords": [
+      "conclude",
+      "in conclusion",
+      "suggest",
+      "demonstrate",
+      "significant",
+      "associated with",
+      "improved",
+      "reduced",
+      "increased"
+     ]
+    },
+    {
+     "id": "D2",
+     "category": "design",
+     "question": "Is the study design stated explicitly?",
+     "evidence_needed": "a sentence naming the design",
+     "keywords": [
+      "design",
+      "randomi[sz]ed",
+      "cohort",
+      "cross-sectional",
+      "case-control",
+      "we conducted",
+      "we performed",
+      "study was"
+     ]
+    },
+    {
+     "id": "R2",
+     "category": "reporting",
+     "question": "Are limitations acknowledged by the authors?",
+     "evidence_needed": "limitations sentence/section",
+     "keywords": [
+      "limitation",
+      "limited by",
+      "caveat",
+      "should be interpreted with caution",
+      "weakness"
+     ]
+    },
+    {
+     "id": "R3",
+     "category": "reporting",
+     "question": "Are funding and competing interests declared?",
+     "evidence_needed": "funding / conflict of interest statement",
+     "keywords": [
+      "funding",
+      "funded by",
+      "grant",
+      "competing interest",
+      "conflict of interest",
+      "declare"
+     ]
+    },
+    {
+     "id": "R4",
+     "category": "reporting",
+     "question": "Is ethics approval / consent reported (where humans or animals are involved)?",
+     "evidence_needed": "ethics statement",
+     "keywords": [
+      "ethic",
+      "approved by",
+      "informed consent",
+      "institutional review board",
+      "IRB",
+      "animal care"
+     ]
+    },
+    {
+     "id": "R5",
+     "category": "reporting",
+     "question": "Are data / code availability stated?",
+     "evidence_needed": "availability statement",
+     "keywords": [
+      "data availability",
+      "available from",
+      "available at",
+      "github",
+      "repository",
+      "supplementary",
+      "upon request",
+      "data sharing",
+      "data are (available|deposited|accessible)"
+     ]
+    }
+   ]
+  },
+  "case_report": {
+   "name": "Case report / series checklist (JBI-inspired, condensed)",
+   "applies_to": "single cases, case series",
+   "items": [
+    {
+     "id": "D1",
+     "category": "design",
+     "question": "Does the design support the type of conclusion drawn (causal vs associative, generalisation beyond the sample)?",
+     "evidence_needed": "the design sentence + the conclusion sentence",
+     "keywords": [
+      "conclu",
+      "suggest",
+      "cause",
+      "causal",
+      "effect of",
+      "associated",
+      "prevent",
+      "demonstrat",
+      "generali"
+     ]
+    },
+    {
+     "id": "B1",
+     "category": "bias",
+     "question": "Patient/case characteristics and timeline clearly described?",
+     "evidence_needed": "case description",
+     "keywords": [
+      "presented",
+      "year-old",
+      "history",
+      "timeline",
+      "case"
+     ]
+    },
+    {
+     "id": "B2",
+     "category": "bias",
+     "question": "Diagnostic assessment and intervention described?",
+     "evidence_needed": "diagnosis / treatment",
+     "keywords": [
+      "diagnos",
+      "treated",
+      "intervention",
+      "therapy"
+     ]
+    },
+    {
+     "id": "B3",
+     "category": "bias",
+     "question": "Outcome and follow-up reported; adverse events?",
+     "evidence_needed": "follow-up",
+     "keywords": [
+      "follow-up",
+      "outcome",
+      "adverse",
+      "recovered"
+     ]
+    },
+    {
+     "id": "S1",
+     "category": "evidence",
+     "question": "Is the sample size stated and justified (power calculation or rationale)?",
+     "evidence_needed": "n, power or sample-size sentence",
+     "keywords": [
+      "sample size",
+      "power",
+      "participants",
+      "patients",
+      "\\bn ?= ?\\d",
+      "enrolled",
+      "were included",
+      "specimens",
+      "samples"
+     ]
+    },
+    {
+     "id": "S2",
+     "category": "evidence",
+     "question": "Are the statistical methods appropriate and described (tests, models, effect sizes with uncertainty)?",
+     "evidence_needed": "statistics paragraph and an effect estimate with CI/SD/p",
+     "keywords": [
+      "statistical",
+      "regression",
+      "anova",
+      "t-test",
+      "chi",
+      "confidence interval",
+      "95% ?CI",
+      "p ?[<=]",
+      "standard deviation",
+      "mean"
+     ]
+    },
+    {
+     "id": "S3",
+     "category": "evidence",
+     "question": "Do the reported results support the stated conclusion (direction, size, precision)?",
+     "evidence_needed": "the main result sentence + the conclusion sentence",
+     "keywords": [
+      "conclude",
+      "in conclusion",
+      "suggest",
+      "demonstrate",
+      "significant",
+      "associated with",
+      "improved",
+      "reduced",
+      "increased"
+     ]
+    },
+    {
+     "id": "D2",
+     "category": "design",
+     "question": "Is the study design stated explicitly?",
+     "evidence_needed": "a sentence naming the design",
+     "keywords": [
+      "design",
+      "randomi[sz]ed",
+      "cohort",
+      "cross-sectional",
+      "case-control",
+      "we conducted",
+      "we performed",
+      "study was"
+     ]
+    },
+    {
+     "id": "R2",
+     "category": "reporting",
+     "question": "Are limitations acknowledged by the authors?",
+     "evidence_needed": "limitations sentence/section",
+     "keywords": [
+      "limitation",
+      "limited by",
+      "caveat",
+      "should be interpreted with caution",
+      "weakness"
+     ]
+    },
+    {
+     "id": "R3",
+     "category": "reporting",
+     "question": "Are funding and competing interests declared?",
+     "evidence_needed": "funding / conflict of interest statement",
+     "keywords": [
+      "funding",
+      "funded by",
+      "grant",
+      "competing interest",
+      "conflict of interest",
+      "declare"
+     ]
+    },
+    {
+     "id": "R4",
+     "category": "reporting",
+     "question": "Is ethics approval / consent reported (where humans or animals are involved)?",
+     "evidence_needed": "ethics statement",
+     "keywords": [
+      "ethic",
+      "approved by",
+      "informed consent",
+      "institutional review board",
+      "IRB",
+      "animal care"
+     ]
+    },
+    {
+     "id": "R5",
+     "category": "reporting",
+     "question": "Are data / code availability stated?",
+     "evidence_needed": "availability statement",
+     "keywords": [
+      "data availability",
+      "available from",
+      "available at",
+      "github",
+      "repository",
+      "supplementary",
+      "upon request",
+      "data sharing",
+      "data are (available|deposited|accessible)"
+     ]
+    }
+   ]
+  }
+ }
+}

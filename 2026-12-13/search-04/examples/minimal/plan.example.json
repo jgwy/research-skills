@@ -1,0 +1,6 @@
+{"research_question": "EXAMPLE: which studies quantify dust soiling losses of PV panels?",
+ "scope": {"sources": ["europepmc"], "date_window": "from 2016", "languages": "any"},
+ "reference_set": {"selectors": ["refgraph:R001"], "provenance": "references deposited for the review in input/review.json", "exclusions": []},
+ "runs": [{"run_id": "S1", "file": "searches/s1_europepmc.json", "source": "europepmc", "query": "TITLE_ABS:(soiling AND photovoltaic) AND PUB_YEAR:[2016 TO 2030]", "fields": "", "logic": "boolean", "supplementary": false},
+          {"run_id": "S2", "mode": "local_snapshot", "source": "local", "query": "(soiling OR dust) AND (photovoltaic OR PV OR solar)", "fields": "title,abstract", "logic": "boolean", "supplementary": true, "basis": "vocabulary_gap"}],
+ "adjudications": [], "spot_checks": [{"item": "K03/S1 hit via exact_id", "agree": true, "note": "same DOI"}]}
