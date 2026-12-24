@@ -1,0 +1,54 @@
+{
+  "_comment": "EXAMPLE ONLY (synthetic optical-coating case, not a real lab or formal submission output).",
+  "summary": "FINAL revises V1 by clamping light_h from 20 to 16 h/day, restoring omitted LABOR lines (7 h = 280 CNY), adding a blank and reference coupon control run, and scheduling CHAMBER + LABOR inside exclusive windows for 1310 CNY and 102 h.",
+  "status": {"state": "complete", "reason": "illustrative example only"},
+  "hypotheses": [
+    {"id": "H1", "statement": "Coating A retains >= 95% transmittance after 94 h at 16 h/day light vs uncoated glass", "null": "no transmittance retention difference", "test": "paired t-test across 3 independent coating batches, alpha=0.05", "source": "example_contract.json:$.goal", "quote": "silent"}
+  ],
+  "variables": [
+    {"name": "light_h", "role": "independent", "operational_definition": "chamber photoperiod setpoint", "measurement": "controller log", "unit": "h/day", "levels_or_range": [8, 12, 16], "source": "example_domains.json:$.light_h"},
+    {"name": "transmittance_pct", "role": "dependent", "operational_definition": "550 nm transmittance relative to blank", "measurement": "spectrophotometer", "unit": "%", "levels_or_range": "0-100", "source": "example_contract.json:$.readout"},
+    {"name": "batch", "role": "confounder", "operational_definition": "separate deposition batch", "measurement": "lot ID", "unit": "-", "levels_or_range": "3 lots", "source": "example_contract.json:$.controls"}
+  ],
+  "controls": [
+    {"id": "C1", "type": "blank", "what_it_rules_out": "lamp drift and cuvette/air baseline", "implementation": "air/uncoated reference at step S3", "source": "example_contract.json:$.controls"},
+    {"id": "C2", "type": "positive", "what_it_rules_out": "spectrophotometer miscalibration", "implementation": "certified reference coupon at step S3", "source": "example_contract.json:$.controls"}
+  ],
+  "statistics_power": {"design": "paired 3 batches", "test": "paired t-test alpha=0.05", "n_per_arm": 3, "power_or_mde": "MDE computed via plan_stats.py", "source": "plan_stats.py"},
+  "steps": [
+    {"id": "S1", "action": "mount 3 coating batches + blank + reference", "equipment_or_material": "FILMS, LABOR", "parameters": "light_h=16", "duration": "3 h", "depends_on": [], "source": "plan_ledger.md"},
+    {"id": "S2", "action": "expose coupons in chamber", "equipment_or_material": "CHAMBER", "parameters": "94 h continuous", "duration": "94 h", "depends_on": ["S1"], "source": "plan_ledger.md"},
+    {"id": "S3", "action": "measure transmittance (blinded order)", "equipment_or_material": "LABOR", "parameters": "550 nm", "duration": "4 h", "depends_on": ["S2"], "source": "plan_ledger.md"}
+  ],
+  "parameters": [
+    {"name": "light_h", "value": 16, "unit": "h/day", "allowed_domain": "[8, 12, 16]", "basis": "contract", "out_of_range_action": "clamp to 16 or halt exposure", "source": "example_domains.json:$.light_h"}
+  ],
+  "resources": [
+    {"item": "CHAMBER", "spec": "exclusive single unit", "qty": "94 h", "status": "bookable", "substitutable": "no", "source": "example_contract.json:$.chamber"},
+    {"item": "FILMS", "spec": "coating coupon pack", "qty": "3 pack", "status": "available", "substitutable": "no", "source": "example_contract.json:$.films"},
+    {"item": "LABOR", "spec": "technician", "qty": "7 h", "status": "available", "substitutable": "yes (certified backup tech)", "source": "example_contract.json:$.labor"}
+  ],
+  "readouts": [
+    {"readout": "transmittance_pct", "method": "spectrophotometer 550 nm", "acceptance_criterion": "ref drift <= 1%; CV <= 3%", "decision": "re-read session if ref drift > 1%", "source": "example_contract.json:$.readout"}
+  ],
+  "schedule": [
+    {"day": "1", "actions": "S1 mount (0-3 h); S2 start (3-24 h)", "instrument_hours": {"CHAMBER": 21}, "labor_h": 3, "waiting_for": "", "source": "plan_ledger.md"},
+    {"day": "5", "actions": "S2 end (97 h); S3 readout (98-102 h)", "instrument_hours": {"CHAMBER": 1}, "labor_h": 4, "waiting_for": "", "source": "plan_ledger.md"}
+  ],
+  "time_cost": {"final_plan_id": "FINAL", "total_cost": "1310.0 CNY", "makespan": "102.0 h", "ledger": "plan_ledger.md"},
+  "revision": [
+    {"version": "v1", "issue": "light_h=20 outside domain [8,12,16]; missing positive control; omitted LABOR", "quote": "silent", "evidence": "model.example.json", "fix_in_final": "light_h=16, added reference coupon and 7 h LABOR", "source": "plan_ledger.md"}
+  ],
+  "basis": [{"design_choice": "light_h=16", "basis": "contract", "source": "example_domains.json:$.light_h"}],
+  "risks": [
+    {"failure_mode": "lamp drift during 94 h run", "detection_criterion": "ref coupon shifts > 1%", "consequence": "bias across batches", "mitigation": "include ref coupon every session", "stop_loss": "halt after 1 invalid session", "fallback": "recalibrate lamp and rerun", "source": "example_contract.json:$.risks"}
+  ],
+  "confirmations": [
+    {"item": "confirm CHAMBER booking slot 0-120 h", "type": "booking", "why": "planning contract is not a live reservation", "owner_role": "facility manager", "blocking": true, "source": "example_contract.json:$.chamber"}
+  ],
+  "assumptions": [{"assumption": "synthetic example only", "impact": "none on formal cases", "source": "case.example.json"}],
+  "uncertainty": [{"item": "small n=3", "why": "budget/time limit", "effect": "large MDE"}],
+  "missing_information": [{"item": "chamber lamp calibration date", "needed_for": "baseline validity", "how_to_obtain": "facility log", "source": "example_contract.json (absent)"}],
+  "change_log": [{"version": "example-1", "change": "initial minimal example", "reason": "interface demonstration"}],
+  "contract": {"plan": ["hypotheses", "variables", "controls", "statistics_power", "steps", "parameters", "resources", "readouts", "schedule", "time_cost"], "basis_and_risks": ["revision", "basis", "risks", "assumptions", "uncertainty", "missing_information"], "confirmations": ["confirmations"]}
+}

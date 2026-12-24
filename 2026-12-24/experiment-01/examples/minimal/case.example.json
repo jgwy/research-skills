@@ -1,0 +1,9 @@
+{
+  "case_id": "EXAMPLE-SYNTH-001",
+  "task_instruction": "EXAMPLE ONLY (invented): generate and revise an optical-coating transmittance test plan comparing candidate v1 against contract domains, exclusive chamber/operator windows, 1900 CNY budget, and 120 h deadline.",
+  "output_contract": {
+    "plan": "hypotheses, variables, controls, steps, parameters, resources, readouts, schedule, time_cost",
+    "basis_and_risks": "revision, basis, risks, assumptions, uncertainty, missing_information",
+    "confirmations": "safety, booking, and expert confirmation items"
+  }
+}

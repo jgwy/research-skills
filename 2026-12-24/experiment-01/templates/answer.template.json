@@ -1,0 +1,75 @@
+{
+  "_comment": "TEMPLATE ONLY (invented placeholders). Split across answer_1.json (plan core) and answer_2.json (revision, basis, risks, confirmations, exceptions, contract).",
+  "summary": "One crisp paragraph: final plan ID, ledger total cost & makespan (with optimal_or_best booking status), key defect fixed in each candidate version, MDE/power note, top risk + fallback, and blocking confirmations.",
+  "status": {"state": "complete", "reason": "all contract fields answered from inputs; list any open confirmations or missing prices"},
+  "hypotheses": [
+    {
+      "id": "H1",
+      "statement": "Test arm increases readout R by >= 20% vs process-matched comparator",
+      "null": "no difference in R between arms",
+      "direction": "greater",
+      "test": "paired t-test (blocked by batch), two-sided alpha 0.05, n = 3 independent batches",
+      "source": "source.pdf p1",
+      "quote": "<5-25 exact words or silent>"
+    }
+  ],
+  "variables": [
+    {"name": "temp_C", "role": "independent", "operational_definition": "controller setpoint", "measurement": "calibrated probe", "unit": "C", "levels_or_range": [40, 50, 60], "source": "ranges.json:$.temp_C"},
+    {"name": "R", "role": "dependent", "operational_definition": "baseline-subtracted peak ratio", "measurement": "instrument Z readout", "unit": "a.u.", "levels_or_range": "0-10 linear range", "source": "source.pdf p2"},
+    {"name": "batch", "role": "confounder", "operational_definition": "independent preparation lot", "measurement": "lot ID", "unit": "-", "levels_or_range": "3 independent lots", "source": "source.pdf p2"}
+  ],
+  "controls": [
+    {"id": "C1", "type": "blank", "what_it_rules_out": "background signal & solvent interference", "implementation": "1 blank run per session (step S3)", "source": "source.pdf p2"},
+    {"id": "C2", "type": "positive", "what_it_rules_out": "assay/instrument insensitivity or failure", "implementation": "1 reference standard per session (step S3)", "source": "source.pdf p2"},
+    {"id": "C3", "type": "process_matched", "what_it_rules_out": "conditioning/handling artifacts unrelated to tested factor", "implementation": "identical preparation without active factor (3 batches)", "source": "source.pdf p2"}
+  ],
+  "statistics_power": {
+    "design": "paired across 3 independent batches",
+    "test": "two-sided paired t-test, alpha=0.05",
+    "n_per_arm": 3,
+    "power_or_mde": "computed via plan_stats.py",
+    "randomization_blinding": "seeded random run order; blinded peak integration",
+    "source": "plan_stats.py"
+  },
+  "steps": [
+    {"id": "S1", "action": "prepare 3 independent batches + process-matched controls", "equipment_or_material": "REAGENT-1", "parameters": "temp_C=50 C, dwell_h=4 h", "duration": "4 h", "depends_on": [], "parallel_with": [], "control_runs": "3 process-matched", "source": "terms.json:$.equipment[0]"}
+  ],
+  "parameters": [
+    {"name": "temp_C", "value": 50, "unit": "C", "allowed_domain": "[40, 50, 60]", "basis": "contract", "out_of_range_action": "abort run and recalibrate controller", "source": "ranges.json:$.temp_C"}
+  ],
+  "resources": [
+    {"item": "INSTR-1", "spec": "range from contract", "qty": "6 h", "status": "bookable", "substitutable": "no", "source": "terms.json:$.equipment[0]"}
+  ],
+  "readouts": [
+    {"readout": "R", "method": "instrument Z integration", "acceptance_criterion": "replicate CV <= 10%; blank < 10% signal", "decision": "repeat batch if QC fails", "source": "source.pdf p2"}
+  ],
+  "schedule": [
+    {"day": "1 (Mon)", "actions": "order REAGENT-1 (lead 2 d)", "instrument_hours": {"INSTR-1": 0}, "labor_h": 1, "waiting_for": "REAGENT-1 delivery", "source": "plan_ledger.md"}
+  ],
+  "time_cost": {"final_plan_id": "FINAL", "total_cost": "<from ledger>", "makespan": "<from ledger>", "makespan_basis": "<from ledger>", "critical_path": "<from ledger>", "ledger": "plan_ledger.md", "note": "matches computed plan_ledger.md"},
+  "revision": [
+    {"version": "v1", "issue": "parameter outside domain / missing control", "quote": "<exact words from v1 or silent>", "evidence": "draft_v1.md L5 vs ranges.json", "fix_in_final": "clamped to nearest allowed value and added costed control runs", "source": "plan_ledger.md"}
+  ],
+  "basis": [
+    {"design_choice": "temp_C=50 C", "basis": "source", "source": "source.pdf p2"}
+  ],
+  "risks": [
+    {"failure_mode": "no signal above blank", "detection_criterion": "positive control < 3x blank SD", "consequence": "session invalidated", "mitigation": "include positive control in run 1", "stop_loss": "halt after 1 failed pilot session", "fallback": "re-check reagent stock or switch to backup readout", "source": "source.pdf p2"}
+  ],
+  "confirmations": [
+    {"item": "SDS hazard review for REAGENT-1", "type": "safety", "why": "SDS absent from inputs", "owner_role": "lab safety officer", "blocking": true, "source": "rates.csv L2"}
+  ],
+  "assumptions": [
+    {"assumption": "contract rates and booking windows are prospective planning inputs, not real vendor quotes or safety approvals", "impact": "costs/dates update once confirmed", "source": "case.json"}
+  ],
+  "uncertainty": [
+    {"item": "power limited by budget-capped n=3", "why": "only 3 batches fit window", "effect": "reports MDE from plan_stats.py"}
+  ],
+  "missing_information": [
+    {"item": "unit price of optional backup reagent", "needed_for": "fallback budget", "how_to_obtain": "request vendor quote", "source": "rates.csv (absent)"}
+  ],
+  "change_log": [
+    {"version": "v2-final", "change": "initial complete plan", "reason": "computed ledger verified"}
+  ],
+  "contract": {"<output_contract field>": ["<section1>", "<section2>"]}
+}

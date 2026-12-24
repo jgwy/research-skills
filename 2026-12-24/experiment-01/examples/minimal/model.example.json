@@ -1,0 +1,69 @@
+{
+  "currency": "CNY",
+  "time_unit": "h",
+  "labor_unit": "h",
+  "resources": [
+    {
+      "id": "CHAMBER",
+      "unit": "h",
+      "unit_price": 10,
+      "status": "bookable",
+      "capacity": 100,
+      "exclusive": true,
+      "units": 1,
+      "windows": [[0, 120]],
+      "source": "example_contract.json:$.chamber"
+    },
+    {
+      "id": "FILMS",
+      "unit": "pack",
+      "unit_price": 30,
+      "status": "available",
+      "source": "example_contract.json:$.films"
+    },
+    {
+      "id": "LABOR",
+      "unit": "h",
+      "unit_price": 40,
+      "status": "available",
+      "exclusive": true,
+      "units": 1,
+      "windows": [[0, 6], [98, 114]],
+      "source": "example_contract.json:$.labor"
+    }
+  ],
+  "parameters": [
+    {"name": "light_h", "unit": "h/day", "values": [8, 12, 16], "required": true, "source": "example_domains.json:$.light_h"}
+  ],
+  "constraints": [
+    {"id": "BUDGET", "metric": "total_cost", "op": "<=", "value": 1900, "hard": true, "source": "case.example.json:$.task_instruction"},
+    {"id": "DEADLINE", "metric": "makespan", "op": "<=", "value": 120, "hard": true, "source": "case.example.json:$.task_instruction"},
+    {"id": "POS_CTRL", "expr": "n_positive_control_runs >= 1", "hard": true, "source": "example_contract.json:$.controls"}
+  ],
+  "plans": [
+    {
+      "id": "V1",
+      "version": "v1",
+      "label": "submitted draft (flawed)",
+      "params": {"light_h": 20},
+      "quantities": {"n_independent_batches": 3, "n_positive_control_runs": 0},
+      "steps": [
+        {"id": "S1", "name": "mount coupons", "duration": 2, "labor": 0, "uses": [{"resource": "FILMS", "qty": 2}]},
+        {"id": "S2", "name": "observe coating", "after": ["S1"], "duration": 96, "uses": [{"resource": "CHAMBER", "qty": 96}]},
+        {"id": "S3", "name": "read transmission", "after": ["S2"], "duration": 3, "labor": 0, "uses": []}
+      ]
+    },
+    {
+      "id": "FINAL",
+      "version": "final",
+      "label": "revised feasible plan",
+      "params": {"light_h": 16},
+      "quantities": {"n_independent_batches": 3, "n_positive_control_runs": 1},
+      "steps": [
+        {"id": "S1", "name": "mount 3 coating batches + blank + reference coupon", "duration": 3, "labor": 3, "uses": [{"resource": "FILMS", "qty": 3}, {"resource": "LABOR", "qty": 3}]},
+        {"id": "S2", "name": "chamber exposure (unattended hold)", "after": ["S1"], "duration": 94, "uses": [{"resource": "CHAMBER", "qty": 94}]},
+        {"id": "S3", "name": "blinded transmittance readout incl. blank & ref", "after": ["S2"], "duration": 4, "labor": 4, "uses": [{"resource": "LABOR", "qty": 4}]}
+      ]
+    }
+  ]
+}
