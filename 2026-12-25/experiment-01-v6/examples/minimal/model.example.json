@@ -1,0 +1,112 @@
+{
+ "currency": "CNY",
+ "time_unit": "h",
+ "resources": [
+  {
+   "id": "CHAMBER",
+   "unit": "h",
+   "unit_price": 10,
+   "status": "bookable",
+   "capacity": 96,
+   "source": "example_contract.json:$.chamber"
+  },
+  {
+   "id": "SEEDS",
+   "unit": "pack",
+   "unit_price": 30,
+   "status": "available",
+   "source": "example_contract.json:$.seeds"
+  },
+  {
+   "id": "LABOR",
+   "unit": "h",
+   "unit_price": 40,
+   "status": "available",
+   "source": "example_contract.json:$.labor"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "light_h",
+   "unit": "h/day",
+   "values": [
+    8,
+    12,
+    16
+   ],
+   "source": "example_domains.json:$.light_h"
+  }
+ ],
+ "constraints": [
+  {
+   "id": "BUDGET",
+   "metric": "total_cost",
+   "op": "<=",
+   "value": 1900,
+   "source": "case.json:$.task_instruction"
+  },
+  {
+   "id": "DEADLINE",
+   "metric": "makespan",
+   "op": "<=",
+   "value": 120,
+   "source": "case.json:$.task_instruction"
+  }
+ ],
+ "plans": [
+  {
+   "id": "V1",
+   "version": "v1",
+   "params": {
+    "light_h": 12
+   },
+   "steps": [
+    {
+     "id": "S1",
+     "name": "sow 4 x 50 seeds",
+     "duration": 2,
+     "labor": 2,
+     "uses": [
+      {
+       "resource": "SEEDS",
+       "qty": 2
+      },
+      {
+       "resource": "LABOR",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "incubate",
+     "after": [
+      "S1"
+     ],
+     "duration": 96,
+     "uses": [
+      {
+       "resource": "CHAMBER",
+       "qty": 96
+      }
+     ]
+    },
+    {
+     "id": "S3",
+     "name": "count",
+     "after": [
+      "S2"
+     ],
+     "duration": 3,
+     "labor": 3,
+     "uses": [
+      {
+       "resource": "LABOR",
+       "qty": 3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
