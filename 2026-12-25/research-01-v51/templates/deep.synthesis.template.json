@@ -1,0 +1,101 @@
+{
+ "question": "<the case research question, verbatim>",
+ "mode": "offline_corpus | hybrid_live",
+ "subquestions": [
+  {
+   "id": "SQ1",
+   "text": "<independently searchable sub-question>",
+   "facets": {
+    "object": "",
+    "mechanism_or_variable": "",
+    "method": "",
+    "time_range": "",
+    "comparison": ""
+   },
+   "depends_on": [],
+   "order": 1,
+   "parallel_group": "A",
+   "search": {
+    "query": "<regex used with rk_find.py --plan>",
+    "scope": "<SID list or 'all'>",
+    "stop_rule": "<when to stop: e.g. all scoped sources checked once and table rows inspected>"
+   },
+   "status": "answered | partial | gap",
+   "answer": "<1-2 sentences with E ids>"
+  }
+ ],
+ "status": "complete | partial | cannot_determine",
+ "status_reason": "<what ran, what could not be answered and why>",
+ "summary": "<3-6 sentences: direct answer, confidence tier, main conflict, key abstention/boundary>",
+ "claims": [
+  {
+   "id": "C1",
+   "subquestion": "SQ1",
+   "text": "<one conclusion sentence matching strength; cite exact source:anchor>",
+   "evidence": [
+    "E1",
+    "E2"
+   ],
+   "outcome_terms": [
+    "<literal measured outcome name/abbreviation for cross-source coverage audit>"
+   ],
+   "label": "fact | inference | uncertain",
+   "strength": "established | suggestive | contested | insufficient",
+   "scope": "<population/material/condition/date bounding the claim>"
+  }
+ ],
+ "conflicts": [
+  {
+   "id": "K1",
+   "topic": "<what is disputed>",
+   "sides": [
+    {
+     "position": "<side A as stated by source>",
+     "evidence": [
+      "E1"
+     ]
+    },
+    {
+     "position": "<side B as stated by source>",
+     "evidence": [
+      "E2"
+     ]
+    }
+   ],
+   "explanation": "<differing design/condition/metric/time with both values, or 'unexplained'>",
+   "status": "explained | unresolved"
+  }
+ ],
+ "gaps": [
+  {
+   "id": "G1",
+   "text": "<specific missing evidence>",
+   "kind": "evidence_gap | unresolved_conflict | method_limit | scope",
+   "basis": "<which sub-question/field has no or weak rows; which sources were checked>",
+   "searched": "<regex re-run by rk_finalize.py over every source>",
+   "hits_explained": "<why any hits do not close the gap>"
+  }
+ ],
+ "uncertainty": [
+  {
+   "type": "bias | conflict | gap | insufficient_evidence | conflicting_evidence | missing_material | parse_failure | abstract_only | duplicate_version | cutoff_mismatch",
+   "item": "<what>",
+   "detail": "<why and how it bounds conclusions>"
+  }
+ ],
+ "cannot_determine": [
+  "<specific question/parameter/causal claim that supplied evidence cannot decide>"
+ ],
+ "exceptions": [
+  {
+   "kind": "no_fulltext | duplicate_version | parse_failure | off_topic | empty_search | tool_error | rate_limit | permission_denied | cutoff_mismatch",
+   "item": "<RID/SID/step>",
+   "detail": "<what happened>",
+   "action": "<exact recovery or abstention taken>"
+  }
+ ],
+ "human_review": [
+  "<highest-priority passage, table, conflict, or missing supplement for a human to verify>"
+ ],
+ "contract": {}
+}
