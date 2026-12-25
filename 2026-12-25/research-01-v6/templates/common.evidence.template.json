@@ -1,0 +1,13 @@
+{
+ "id": "E1",
+ "source": "<SID from rk_prepare.py table>",
+ "pid": "<exact anchor before | in digest, e.g. p2.4, L3, Field.17, ABS>",
+ "quote": "<6-25 consecutive words copied verbatim from that anchor; keep signs +/- and units>",
+ "field": "<consistent comparison field: design | object | setting | condition | effect | mechanism | limitation>",
+ "value": "<exact number + unit + condition + comparator as printed; keep hedges like may/suggests>",
+ "unit": "<normalized unit if numeric, e.g. %, km/s/Mpc, mg/L, or empty>",
+ "answers": "<sub-question id, e.g. SQ1>",
+ "direction": "increase | decrease | no_effect | mixed | n/a",
+ "strength": "strong | moderate | weak",
+ "note": "<page/table/figure context, preprint/abstract status, overlap note, or author caveat>"
+}
